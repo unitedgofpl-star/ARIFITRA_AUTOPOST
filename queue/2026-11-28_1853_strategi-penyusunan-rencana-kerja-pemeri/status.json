@@ -1,7 +1,7 @@
 {
   "instagram": {
-    "error": "HTTP 400 dari graph.instagram.com: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"APLC4vAF7VPKF2BNsSyNC4a\"}}",
-    "at": "2026-11-28T12:16:07.860318+00:00"
+    "error": "HTTP 400 dari graph.instagram.com: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AEqpfmzOYBABmRj8VcTmUKu\"}}",
+    "at": "2026-11-28T12:31:07.901274+00:00"
   },
   "threads": {
     "id": "17901118863676753",
