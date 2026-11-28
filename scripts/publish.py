@@ -64,7 +64,7 @@ def image_urls(folder, post):
 
 def post_instagram(post, urls):
     uid, tok = env("IG_USER_ID"), env("IG_TOKEN")
-    base = f"https://graph.instagram.com{V}"
+    base = f"https://graph.facebook.com{V}"
     alts = post.get("alt_text") or []
     kids = []
     for i, u in enumerate(urls):
