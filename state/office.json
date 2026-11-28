@@ -1,8 +1,9 @@
 {
  "agents": {
   "sinta": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "done",
+   "text": "Menunggu persetujuan",
+   "at": "2026-11-28T21:26+09:00"
   },
   "bagas": {
    "state": "done",
@@ -21,8 +22,8 @@
   },
   "ratna": {
    "state": "done",
-   "text": "Naskah siap",
-   "at": "2026-11-28T21:25+09:00"
+   "text": "Menunggu persetujuan",
+   "at": "2026-11-28T21:26+09:00"
   },
   "dewi": {
    "state": "done",
@@ -30,28 +31,28 @@
    "at": "2026-11-28T21:26+09:00"
   },
   "yoga": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-28T21:26+09:00"
   },
   "laras": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-28T21:26+09:00"
   },
   "fajar": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-28T21:26+09:00"
   },
   "maya": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-28T21:26+09:00"
   },
   "hendra": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-28T21:26+09:00"
   },
   "putri": {
@@ -60,6 +61,10 @@
   }
  },
  "log": [
+  {
+   "at": "28/11 21:26",
+   "text": "Draf 1128-2125 siap: Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa"
+  },
   {
    "at": "28/11 21:25",
    "text": "Produksi 1128-2125 dimulai"
@@ -105,7 +110,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-28T21:26:10+09:00",
+ "updated": "2026-11-28T21:26:15+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -118,5 +123,11 @@
    ]
   }
  ],
- "drafts": []
+ "drafts": [
+  {
+   "id": "1128-2125",
+   "topic": "Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa",
+   "at": "2026-11-28T21:26+09:00"
+  }
+ ]
 }

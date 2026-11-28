@@ -1,0 +1,104 @@
+{
+ "pilar": "ai",
+ "cover": {
+  "title": "KADES",
+  "badge": "TIPS AI DESA",
+  "red": "LAPORAN KAMPUNG SELESAI",
+  "navy": "LEBIH CEPAT DENGAN AI !",
+  "sub": "Atasi beban administrasi dan penyusunan draf perencanaan desa/kampung secara efisien."
+ },
+ "s2": {
+  "title": "PANDUAN AI:",
+  "pill": "SOLUSI ADMINISTRASI",
+  "pill2": "EFISIENSI TATA KELOLA",
+  "lead": "Manfaatkan teknologi untuk mempercepat penyusunan laporan perencanaan.",
+  "label": "Di antaranya:",
+  "items": [
+   "Selesaikan **laporan perencanaan** tepat waktu",
+   "Gunakan AI untuk **menyusun draf** awal",
+   "Ketik **prompt spesifik** sesuai regulasi",
+   "Lakukan **verifikasi manual** secara teliti",
+   "Tingkatkan **produktivitas layanan** publik"
+  ],
+  "note": "Teknologi hadir untuk membantu tugas administrasi aparat desa."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "PENGGUNAAN AI",
+  "line3": "BAGI APARAT DESA",
+  "lead": "Pastikan pemanfaatan kecerdasan buatan tetap sesuai dengan tata kelola.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Penyusunan draf laporan",
+   "Pemberdayaan perangkat",
+   "Efisiensi kerja harian",
+   "Verifikasi regulasi",
+   "Peningkatan pelayanan"
+  ],
+  "note": "Kualitas dokumen dan kepatuhan aturan tetap menjadi prioritas utama."
+ },
+ "s4": {
+  "title1": "PEMANFAATAN TEKNOLOGI",
+  "title2": "YANG TEPAT",
+  "pill": "BATASAN DAN ETIKA !",
+  "left": {
+   "head1": "YANG",
+   "head2": "DIANJURKAN",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "untuk menyusun draf awal laporan"
+    },
+    {
+     "b": "Manfaatkan",
+     "r": "untuk merapikan catatan rapat"
+    },
+    {
+     "b": "Saring",
+     "r": "hasil AI dengan aturan daerah"
+    }
+   ]
+  },
+  "right": {
+   "head1": "YANG",
+   "head2": "DIBATASI",
+   "items": [
+    {
+     "b": "Jangan",
+     "r": "serahkan keputusan mutlak pada AI"
+    },
+    {
+     "b": "Hindari",
+     "r": "mengunggah data rahasia daerah"
+    },
+    {
+     "b": "Jangan",
+     "r": "abaikan verifikasi regulasi"
+    },
+    {
+     "b": "Hindari",
+     "r": "penggunaan tanpa koreksi manual"
+    }
+   ]
+  },
+  "banner1": "KUNCI UTAMA: AI SEBAGAI ALAT BANTU",
+  "banner2": "KEPUTUSAN TETAP DI TANGAN APARAT !"
+ },
+ "s5": {
+  "title": "MULAI",
+  "pill": "LANGKAH NYATA",
+  "line2": "TINGKATKAN KINERJA",
+  "line3": "ADMINISTRASI KAMPUNG",
+  "label": "Siapkan:",
+  "items": [
+   "Catatan rapat desa/kampung",
+   "Data perencanaan yang akurat",
+   "Panduan tata kelola resmi",
+   "Perangkat digital pendukung",
+   "Semangat belajar teknologi"
+  ],
+  "box1": "Pelajari praktik baik digitalisasi administrasi.",
+  "box2": "Kunjungi toko digital kami untuk solusi administrasi",
+  "accent": "praktis !"
+ }
+}
