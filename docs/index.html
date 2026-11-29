@@ -40,7 +40,7 @@ code{background:#f1f3f7;border-radius:5px;padding:1px 5px;font-size:12.5px}
     <div class="card"><h2>Aktivitas terbaru</h2><ul id="log"><li class="t">Belum ada aktivitas.</li></ul></div>
     <div class="card"><h2>Draf menunggu persetujuan</h2><ul id="drafts"><li class="t">Tidak ada.</li></ul></div>
     <div class="card"><h2>Antrean terbit</h2><ul id="queue"><li class="t">Kosong.</li></ul></div>
-    <div class="card"><h2>Perintah dari Telegram</h2><ul><li><code>/produksi desa topik</code></li><li><code>/setuju ID</code> · <code>/revisi ID ...</code></li><li><code>/tugas hendra ...</code></li><li><code>/antrean</code> · <code>/kantor</code></li></ul></div>
+    <div class="card"><h2>Perintah dari Telegram</h2><ul><li><code>/produksi desa topik</code></li><li><code>/setuju ID</code> · <code>/revisi ID ...</code></li><li><code>/tugas hendra ...</code></li><li><code>/surat brief</code> · kirim PDF/Word/foto surat untuk dibalas</li><li><code>/antrean</code> · <code>/kantor</code></li></ul></div>
   </aside>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -50,6 +50,7 @@ code{background:#f1f3f7;border-radius:5px;padding:1px 5px;font-size:12.5px}
 const $=s=>document.querySelector(s);
 const SK={a:'#e3ad80',b:'#c68b5e',c:'#8d5a3b',d:'#6b4129',e:'#f0c39a'};
 const AG=[{id:'arif',n:'Pak Arif',r:'Direktur',room:'dir',sk:SK.b,h:'short',hc:'#151515',hero:1},
+{id:'ayu',n:'Ayu',r:'Sekretaris Naskah Dinas',room:'dir',sk:SK.e,h:'long',hc:'#2b1a10'},
 {id:'sinta',n:'Sinta',r:'Resepsionis & Manajer Jadwal',room:'lobby',sk:SK.e,h:'hijab',hc:'#1f6f8b'},{id:'bagas',n:'Bagas',r:'Analis Regulasi Desa',room:'redaksi',sk:SK.b,h:'short',hc:'#1b1b1b'},{id:'nadia',n:'Nadia',r:'Analis Tren AI untuk ASN',room:'redaksi',sk:SK.a,h:'long',hc:'#2a1a12'},{id:'rizky',n:'Rizky',r:'Penulis Naskah Carousel',room:'redaksi',sk:SK.d,h:'curly',hc:'#111'},{id:'ratna',n:'Bu Ratna',r:'Editor & Verifikator Fakta',room:'redaksi',sk:SK.b,h:'hijab',hc:'#7a2b3a',g:1},{id:'dewi',n:'Dewi',r:'Desainer Grafis',room:'studio',sk:SK.e,h:'bob',hc:'#3b2416'},{id:'yoga',n:'Yoga',r:'Manajer Instagram',room:'sosmed',sk:SK.a,h:'short',hc:'#222'},{id:'laras',n:'Laras',r:'Manajer Threads',room:'sosmed',sk:SK.e,h:'long',hc:'#4a2a18'},{id:'fajar',n:'Fajar',r:'Manajer Facebook',room:'sosmed',sk:SK.d,h:'curly',hc:'#0e0e0e'},{id:'maya',n:'Maya',r:'Community Manager',room:'sosmed',sk:SK.a,h:'hijab',hc:'#2f6b3a'},{id:'hendra',n:'Hendra',r:'Sales ASN Go Digital',room:'sales',sk:SK.b,h:'short',hc:'#1b1b1b'},{id:'putri',n:'Putri',r:'Analis Data & Growth',room:'sales',sk:SK.e,h:'bob',hc:'#1a1a1a'}];
 let data={agents:{}};
 function pick(id){const a=AG.find(x=>x.id===id);if(!a)return;$('#selCard').hidden=false;$('#selName').textContent=a.n+' · '+a.r;const s=(data.agents||{})[id]||{};$('#sel').textContent=(s.text||'Siaga')+(s.at?' ('+s.at.replace('T',' ').slice(0,16)+')':'')+(id==='arif'?'':'  —  Perintah: /tugas '+id+' …')}

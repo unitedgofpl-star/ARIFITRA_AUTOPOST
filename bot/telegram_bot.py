@@ -25,6 +25,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import brain  # noqa: E402
 import render  # noqa: E402
 import publish  # noqa: E402
+import naskah  # noqa: E402
+import seal  # noqa: E402
 
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 OWNER = os.environ.get("TELEGRAM_OWNER_ID", "").strip()
@@ -42,8 +44,9 @@ def _multipart(fields, files):
     out = []
     for k, v in fields.items():
         out += [f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n".encode(), str(v).encode(), b"\r\n"]
-    for k, (name, data) in files.items():
-        out += [f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"; filename=\"{name}\"\r\nContent-Type: image/jpeg\r\n\r\n".encode(), data, b"\r\n"]
+    for k, f in files.items():
+        name, data, ctype = (f + ("image/jpeg",))[:3]
+        out += [f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"; filename=\"{name}\"\r\nContent-Type: {ctype}\r\n\r\n".encode(), data, b"\r\n"]
     out.append(f"--{b}--\r\n".encode())
     return b"".join(out), f"multipart/form-data; boundary={b}"
 
@@ -85,6 +88,10 @@ def send_album(paths, caption):
             m["caption"] = caption[:1000]
         media.append(m)
     tg("sendMediaGroup", {"chat_id": OWNER, "media": json.dumps(media)}, files, timeout=120)
+
+
+def send_doc(name, data, ctype, caption=""):
+    tg("sendDocument", {"chat_id": OWNER, "caption": caption[:1000]}, {"document": (name, data, ctype)}, timeout=120)
 
 
 def file_bytes(file_id):
@@ -162,6 +169,183 @@ def git_sync(msg):
             return
         time.sleep(3)
     print("git push gagal")
+
+
+# ---------------- naskah dinas (Ayu) ----------------
+
+KOP_P, LOGO_P = STATE / "kop.enc", STATE / "logo.enc"
+KOP_KEYS = ["jenis", "b1", "b2", "b3", "alamat", "telp", "faks", "laman", "email", "kodepos", "tempat", "unit", "pola",
+            "mode", "an", "mid", "jabatan", "nama", "pangkat", "nip", "garis_bawah"]
+KOP_ALIAS = {"pemda": "b1", "instansi": "b2", "kota": "tempat", "kontak": "telp", "telepon": "telp", "faksimile": "faks", "posel": "email",
+             "pos_el": "email", "kode_pos": "kodepos", "kode_unit": "unit", "baris1": "b1", "baris2": "b2", "baris3": "b3"}
+KOP_DEFAULT = {"jenis": "opd", "b1": "PEMERINTAH KABUPATEN ....", "b2": "NAMA PERANGKAT DAERAH", "b3": "", "alamat": "Jalan ....",
+               "telp": "", "faks": "", "laman": "", "email": "", "kodepos": "", "tempat": "....", "unit": "....", "pola": "",
+               "mode": "def", "an": "", "mid": "", "jabatan": "KEPALA ....", "nama": "....", "pangkat": "", "nip": "", "garis_bawah": "ya"}
+DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+
+
+def load_kop():
+    if KOP_P.exists():
+        try:
+            return {**KOP_DEFAULT, **json.loads(seal.unseal(KOP_P.read_text()).decode())}
+        except Exception as e:
+            print("kop tidak terbaca:", e)
+    return dict(KOP_DEFAULT)
+
+
+def load_logo():
+    if LOGO_P.exists():
+        try:
+            return seal.unseal(LOGO_P.read_text()).decode()
+        except Exception:
+            return None
+    return None
+
+
+def kop_text(k):
+    return "\n".join(f"{x}: {k.get(x) or '-'}" for x in KOP_KEYS)
+
+
+def import_profil(data):
+    """Impor profil dari tombol 'Ekspor profil (.json)' di Generator Naskah Dinas (pemetaan longgar)."""
+    import base64
+    raw = json.loads(data.decode("utf-8-sig"))
+    if isinstance(raw, dict) and isinstance(raw.get("profiles"), list):
+        raw = raw["profiles"]
+    if isinstance(raw, list):
+        raw = raw[0] if raw else {}
+    flat = {}
+
+    def walk(o, pre=""):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                walk(v, f"{pre}{k}.".lower())
+        elif isinstance(o, (str, int, float)):
+            flat[pre[:-1]] = str(o)
+    walk(raw)
+    k = load_kop()
+    rules = [("type", "jenis"), ("jenis", "jenis"), ("b1", "b1"), ("b2", "b2"), ("b3", "b3"), ("alamat", "alamat"), ("telp", "telp"),
+             ("faks", "faks"), ("laman", "laman"), ("email", "email"), ("kodepos", "kodepos"), ("tempat", "tempat"), ("unit", "unit"),
+             ("pola", "pola"), ("underline", "garis_bawah")]
+    sign_rules = [("mode", "mode"), ("an", "an"), ("mid", "mid"), ("jab", "jabatan"), ("nama", "nama"), ("pangkat", "pangkat"), ("nip", "nip")]
+    got = []
+    for path, val in flat.items():
+        leaf = path.split(".")[-1].replace("p_", "").replace("s_", "")
+        signish = any(x in path for x in ("sign", "ttd", "s_"))
+        for src, dst in (sign_rules if signish else rules):
+            if leaf == src or leaf.endswith("_" + src):
+                if dst == "garis_bawah":
+                    val = "ya" if val.lower() in ("true", "1", "ya") else "tidak"
+                k[dst] = val
+                got.append(dst)
+        if "logo" in leaf and val.startswith("data:image"):
+            LOGO_P.write_text(seal.seal(val.split(",", 1)[1]))
+            got.append("logo")
+    if not got:
+        raise ValueError("File JSON ini tidak terbaca sebagai profil Generator Naskah Dinas.")
+    KOP_P.write_text(seal.seal(json.dumps(k, ensure_ascii=False)))
+    return k, sorted(set(got))
+
+
+def cmd_kop(args, m):
+    global dirty
+    doc = m.get("document") or {}
+    if doc and ((doc.get("file_name") or "").lower().endswith(".json") or doc.get("mime_type") == "application/json"):
+        k, got = import_profil(file_bytes(doc["file_id"]))
+        dirty = True
+        flush("Impor profil kop (terenkripsi)")
+        return send("Profil dari Generator Naskah Dinas berhasil diimpor (" + ", ".join(got) + ").\n\n" + kop_text(k)
+                    + "\n\nPeriksa isinya. Bagian yang belum pas bisa diubah dengan /kop nama_isian: nilai")
+    ph = m.get("photo")
+    if ph:
+        import base64
+        LOGO_P.write_text(seal.seal(base64.b64encode(file_bytes(ph[-1]["file_id"])).decode()))
+        dirty = True
+        flush("Simpan logo kop (terenkripsi)")
+        return send("Logo kop tersimpan (terenkripsi). Logo dipakai di PDF; di Word, sisipkan logo sendiri bila perlu.")
+    pairs = re.findall(r"^\s*(\w+)\s*[:=]\s*(.+?)\s*$", args, re.M)
+    if not pairs:
+        return send("Kop surat saat ini:\n\n" + kop_text(load_kop()) + "\n\nCARA TERCEPAT: di Generator Naskah Dinas, buka tab Instansi & Kop → Ekspor profil (.json), "
+                    "lalu kirim file .json itu ke chat ini dengan keterangan /kop.\n\nAtau isi manual, satu baris satu isian:\n"
+                    "/kop\njenis: opd\nb1: PEMERINTAH KABUPATEN KEPULAUAN YAPEN\nb2: DINAS PEMBERDAYAAN MASYARAKAT KAMPUNG\n"
+                    "alamat: Jalan ...., Serui, Papua\ntelp: ....\nemail: ....\ntempat: Serui\nunit: DPMK\n"
+                    "jabatan: KEPALA DINAS PEMBERDAYAAN MASYARAKAT KAMPUNG\nnama: ....\npangkat: Pembina Utama Muda\nnip: ....\n\n"
+                    "jenis: opd (logo kiri) / jab (kepala daerah, lambang di tengah) / desa. mode: def / an / anub / plt / plh. "
+                    "Logo: kirim gambar logo dengan keterangan /kop. Data kop disimpan terenkripsi.")
+    k = load_kop()
+    for key, val in pairs:
+        key = KOP_ALIAS.get(key.lower(), key.lower())
+        if key in KOP_KEYS:
+            k[key] = "" if val.strip() == "-" else val.strip()
+    KOP_P.write_text(seal.seal(json.dumps(k, ensure_ascii=False)))
+    dirty = True
+    flush("Simpan kop surat (terenkripsi)")
+    send("Kop surat diperbarui:\n\n" + kop_text(k))
+
+
+def kirim_naskah(L):
+    kop = load_kop()
+    kode, nama_kode = brain.pilih_kode(L)
+    L["nomor"] = naskah.nomor_dari(kop, kode, now_wit().year)
+    L["sifat"], L["lampiran"] = L.get("sifat") or "Biasa", L.get("lampiran") or "-"
+    L["kode_klasifikasi_saran"] = f"{kode} — {nama_kode}" if kode else "belum ditemukan, isi manual"
+    if not L.get("tanggal") or "...." in str(L.get("tanggal")):
+        L["tanggal"] = f"{kop.get('tempat') or '....'}, {now_wit().day} {brain.BULAN[now_wit().month - 1]} {now_wit().year}"
+    pdf = naskah.to_pdf(naskah.to_html(L, kop, load_logo()))
+    docx = naskah.to_docx(L, kop)
+    jenis = naskah.NAMA_JENIS.get(L.get("jenis"), "Naskah Dinas")
+    cek = "\n".join("• " + c for c in (L.get("catatan_cek") or [])) or "• Nomor surat dan kode klasifikasi"
+    ring = f"\nRingkasan surat masuk: {L['ringkasan_surat_masuk']}\n" if L.get("ringkasan_surat_masuk") else ""
+    send(f"Ayu · Sekretaris Naskah Dinas\n\nDraf {jenis} siap.\nHal: {L.get('hal') or '-'}\nNomor: {L.get('nomor') or '-'}\n"
+         f"Kode klasifikasi (dipilih dari 2.988 kode Permendagri 83/2022): {L.get('kode_klasifikasi_saran')}\n{ring}\nWajib dicek sebelum ditandatangani:\n{cek}"
+         + ("\n\nKop masih contoh. Atur sekali dengan /kop supaya surat berikutnya langsung memakai kop instansi Anda." if kop.get("b2") == KOP_DEFAULT["b2"] else ""))
+    base = f"{slug(L.get('hal') or jenis)}-{now_wit().strftime('%d%m-%H%M')}"
+    send_doc(base + ".docx", docx, DOCX, "Word — siap disunting")
+    send_doc(base + ".pdf", pdf, "application/pdf", "PDF — pratinjau")
+
+
+def cmd_surat(brief):
+    if not brief.strip():
+        return send("Tulis brief setelah /surat, contoh:\n/surat undangan rapat koordinasi penyaluran Dana Kampung tahap II untuk 20 kepala kampung, "
+                    "hari Kamis 4 Desember jam 09.00 WIT di aula kantor, ditandatangani Kepala Dinas")
+    send("Ayu mulai menyusun naskah dinas…")
+    setag(["ayu"], "on", "Menyusun naskah"); flush("Ayu bekerja")
+    L = brain.naskah_baru(brief, load_kop())
+    kirim_naskah(L)
+    setag(["ayu"], "done", "Naskah siap"); log("Ayu menyusun naskah dinas")
+
+
+def surat_masuk(msg):
+    """Ambil berkas surat dari pesan: (files untuk model, teks docx, nama)."""
+    doc, ph = msg.get("document"), msg.get("photo")
+    if ph:
+        return [("image/jpeg", file_bytes(ph[-1]["file_id"]))], "", "foto surat"
+    if doc:
+        mime, name = doc.get("mime_type") or "", doc.get("file_name") or "surat"
+        if (doc.get("file_size") or 0) > 19_000_000:
+            raise ValueError("Berkas lebih dari 20 MB; Telegram tidak mengizinkan bot mengunduhnya. Kirim versi yang lebih kecil atau foto halamannya.")
+        data = file_bytes(doc["file_id"])
+        if mime == "application/pdf" or name.lower().endswith(".pdf"):
+            return [("application/pdf", data)], "", name
+        if mime == DOCX or name.lower().endswith(".docx"):
+            return [], naskah.docx_text(data), name
+        if mime in ("image/jpeg", "image/png", "image/webp"):
+            return [(mime, data)], "", name
+        raise ValueError("Format belum didukung. Kirim PDF, Word (.docx), atau foto/gambar surat. File .doc lama: simpan dulu sebagai .docx atau PDF.")
+    return None, "", ""
+
+
+def cmd_balas(instruksi, m):
+    src = m if (m.get("document") or m.get("photo")) else (m.get("reply_to_message") or {})
+    files, teks, name = surat_masuk(src)
+    if files is None:
+        return send("Kirim surat yang mau dibalas (PDF, Word, atau foto) ke chat ini. Boleh tambahkan arahan di keterangan berkas, misalnya:\n"
+                    "\"setujui permohonan, narasumber dari Bidang Pemerintahan Kampung\"\n\nAtau balas (reply) berkas yang sudah terkirim dengan /balas arahan.")
+    send(f"Ayu membaca {name} dan menyusun surat balasan…")
+    setag(["ayu"], "on", "Membaca surat masuk"); flush("Ayu bekerja")
+    L = brain.naskah_balas(instruksi, load_kop(), files=files, teks=teks)
+    kirim_naskah(L)
+    setag(["ayu"], "done", "Balasan siap"); log("Ayu menyusun surat balasan")
 
 # ---------------- pekerjaan ----------------
 
@@ -316,6 +500,9 @@ COMMANDS = [
     ("buang", "Hapus draf: /buang ID"),
     ("batal", "Batalkan jadwal: /batal FOLDER"),
     ("terbitkan", "Jalankan robot posting sekarang"),
+    ("surat", "Ayu: buat naskah dinas dari brief"),
+    ("balas", "Ayu: balas surat (kirim PDF/Word/foto)"),
+    ("kop", "Atur kop & penandatangan surat"),
     ("tugas", "Perintah karyawan: /tugas nama pesan"),
     ("tim", "Daftar karyawan & keahliannya"),
     ("kantor", "Status tim + buka Kantor 3D"),
@@ -328,8 +515,9 @@ BTN = {
     "🚀 Terbitkan": "terbitkan", "🏢 Status Kantor": "kantor",
     "💰 Promo Produk": "promo", "📈 Strategi Growth": "growth",
     "👥 Tim": "tim", "❓ Bantuan": "bantuan",
+    "📝 Naskah Dinas": "surat", "📨 Balas Surat": "balas",
 }
-KEYBOARD = {"keyboard": [["🎨 Carousel Desa", "🤖 Carousel AI"], ["💡 Ide Konten", "📋 Antrean"],
+KEYBOARD = {"keyboard": [["📝 Naskah Dinas", "📨 Balas Surat"], ["🎨 Carousel Desa", "🤖 Carousel AI"], ["💡 Ide Konten", "📋 Antrean"],
                          ["🚀 Terbitkan", "🏢 Status Kantor"], ["💰 Promo Produk", "📈 Strategi Growth"],
                          ["👥 Tim", "❓ Bantuan"]],
             "resize_keyboard": True, "is_persistent": True, "input_field_placeholder": "Ketik perintah atau pilih tombol…"}
@@ -347,6 +535,7 @@ def show_menu():
          rk=KEYBOARD)
     send("Pintasan cepat:", kb=[
         [{"text": "🎨 Carousel Desa", "callback_data": "m:prod_desa"}, {"text": "🤖 Carousel AI", "callback_data": "m:prod_ai"}],
+        [{"text": "📝 Naskah Dinas", "callback_data": "m:surat"}, {"text": "📨 Balas Surat", "callback_data": "m:balas"}],
         [{"text": "📋 Antrean", "callback_data": "m:antrean"}, {"text": "🚀 Terbitkan", "callback_data": "m:terbitkan"}],
         [{"text": "💡 Ide Konten", "callback_data": "m:ide"}, {"text": "👥 Tim", "callback_data": "m:tim"}],
         [{"text": "🏢 Buka Kantor 3D", "url": PAGES}]])
@@ -376,12 +565,24 @@ def menu_action(key):
         return handle_message({"chat": {"id": int(OWNER)}, "text": "/kantor"})
     if key == "tim":
         return send(team_text())
+    if key == "surat":
+        return send("📝 Naskah Dinas — tulis brief dengan /surat, contoh:\n/surat surat dinas permohonan data profil kampung kepada seluruh Kepala Distrik, batas waktu 10 Desember\n\n"
+                    "Ayu akan mengirim draf Word + PDF. Atur kop instansi sekali dengan /kop.")
+    if key == "balas":
+        return cmd_balas("", {})
     return send(HELP, rk=KEYBOARD)
 
 HELP = """Kantor ASN Go Digital — perintah:
 
 /menu — tampilkan papan tombol (paling mudah)
 /tim — daftar karyawan
+
+NASKAH DINAS (Ayu)
+/surat brief — buat draf naskah dinas (Word + PDF)
+/balas arahan — balas surat: kirim PDF/Word/foto surat, atau reply berkasnya
+/kop — atur kop & penandatangan (disimpan terenkripsi)
+
+KONTEN
 
 /produksi [desa|ai] [jual:naskah|cat|tidak] topik
   Tim membuat carousel 5 slide + caption. Balas (reply) sebuah berita/pasal dengan /produksi supaya dijadikan bahan riset. Kirim foto dengan caption /produksi untuk jadi sampul.
@@ -403,6 +604,11 @@ def handle_message(m):
     rtext = (reply.get("text") or reply.get("caption") or "").strip()
     if text in BTN:
         return menu_action(BTN[text])
+    d0 = m.get("document") or {}
+    if d0 and ((d0.get("file_name") or "").lower().endswith(".json") or d0.get("mime_type") == "application/json"):
+        return cmd_kop("", m)
+    if (m.get("document") or (m.get("photo") and not text.startswith("/"))) and not text.startswith(("/produksi", "/kop")):
+        return cmd_balas(text.replace("/balas", "", 1).strip(), m)
     if not text.startswith("/"):
         ctx = rtext or office.get("last_reply", "")
         if re.search(r"(jadwal|posting|post|terbit|carousel|karosel|caraosel|konten|buat|bikin|produksi|antrean|antrian|draf)", text, re.I):
@@ -429,8 +635,8 @@ def handle_message(m):
             if rtext.startswith(f"{n} · "):
                 agent = k
         return do_task(agent, text, rtext or None)
-    cmd, _, args = text.partition(" ")
-    cmd = cmd.split("@")[0].lower()
+    first, _, args = text.partition(" ") if " " in text.split("\n", 1)[0] else text.partition("\n")
+    cmd = first.split("@")[0].lower()
     parts = args.split()
     if cmd in ("/start", "/menu"):
         show_menu()
@@ -438,6 +644,12 @@ def handle_message(m):
         send(HELP, kb=[[{"text": "Buka Kantor 3D", "url": PAGES}]])
     elif cmd == "/tim":
         send(team_text())
+    elif cmd == "/surat":
+        cmd_surat(args + (f"\n\nKonteks dari pesan yang dibalas:\n{rtext}" if rtext else ""))
+    elif cmd == "/balas":
+        cmd_balas(args, m)
+    elif cmd == "/kop":
+        cmd_kop(args, m)
     elif cmd == "/id":
         send(f"Chat ID Anda: {m['chat']['id']}")
     elif cmd == "/produksi":
@@ -489,7 +701,7 @@ def do_task(agent, task, ctx):
     setag([agent], "on", "Mengerjakan tugas"); flush(f"{n} bekerja")
     out = brain.agent_task(agent, task, ctx)
     office["last_reply"] = f"{n}: {out}"[:3000]
-    setag([agent], "done", "Tugas selesai"); log(f"{n}: {task[:60]}")
+    setag([agent], "done", "Tugas selesai"); log(f"{n} menyelesaikan tugas")
     send(f"{n} · {r}\n\n{out}")
 
 
@@ -541,9 +753,14 @@ def main():
     STATE.mkdir(exist_ok=True)
     set_menu()
     upd = os.environ.get("UPDATE_JSON", "").strip()
+    ep = os.environ.get("GITHUB_EVENT_PATH", "")
+    if not upd and ep and os.path.exists(ep):
+        upd = ((json.load(open(ep, encoding="utf-8")).get("inputs") or {}).get("update") or "").strip()
+    if upd.startswith("v1."):
+        upd = seal.unseal(upd).decode()
     if upd:  # mode utama: dibangunkan Cloudflare untuk satu pesan
         u = json.loads(upd)
-        print("Memproses pesan", u.get("update_id"))
+        print("Memproses 1 pesan")
         safe(u)
         if dirty:
             flush()

@@ -36,6 +36,7 @@ AGENTS = {
     "fajar": ("Fajar", "Manajer Facebook", "Kamu mengelola Facebook, Halaman, dan grup perangkat desa."),
     "maya": ("Maya", "Community Manager", "Kamu membalas komentar dan DM dengan ramah, mengarahkan calon pembeli ke WhatsApp aktivasi."),
     "hendra": ("Hendra", "Sales ASN Go Digital", "Kamu sales produk digital ASN Go Digital: funnel konten ke lynk.id ke WhatsApp, soft-selling, promo."),
+    "ayu": ("Ayu", "Sekretaris Naskah Dinas", "Kamu sekretaris yang menyusun naskah dinas sesuai Permendagri 1/2023 (tata naskah dinas) dan kode klasifikasi arsip Permendagri 83/2022, untuk OPD, kepala daerah, dan pemerintah desa/kampung."),
     "putri": ("Putri", "Analis Data & Growth", "Kamu membaca insight (jangkauan, simpan, bagikan, follower) dan memberi keputusan konten berikutnya."),
 }
 
@@ -51,79 +52,37 @@ def _post(url, body, headers):
         raise RuntimeError(f"API {e.code}: {e.read().decode(errors='replace')[:300]}") from None
 
 
-_MODELS = []
-
-
-def gemini_models(key):
-    """Daftar model Gemini 'flash' yang tersedia untuk kunci ini (terbaru dulu, lalu versi lite sebagai cadangan)."""
-    if _MODELS:
-        return _MODELS
-    names = []
-    try:
-        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": key})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            for m in json.loads(r.read().decode()).get("models", []):
-                n = m["name"].split("/")[-1]
-                if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in n and \
-                        not any(x in n for x in ("image", "tts", "audio", "live", "embed", "thinking", "exp")):
-                    names.append(n)
-    except Exception as e:
-        print("Gagal membaca daftar model Gemini:", e)
-
-    def rank(n):
-        v = re.findall(r"(\d+(?:\.\d+)?)", n)
-        return (float(v[0]) if v else 0, "lite" not in n, "preview" not in n)
-    names = sorted(set(names), key=rank, reverse=True)
-    order = [n for n in names if "lite" not in n][:3] + [n for n in names if "lite" in n][:2]
-    pref = os.environ.get("GEMINI_MODEL", "").strip()
-    if pref:
-        order.insert(0, pref)
-    order += ["gemini-flash-latest", "gemini-flash-lite-latest"]
-    _MODELS.extend(dict.fromkeys(order))
-    print("Urutan model Gemini:", ", ".join(_MODELS))
-    return _MODELS
-
-
-def llm(prompt, big=False, want_json=False):
+def llm(prompt, big=False, want_json=False, files=None):
+    """files: daftar (mime, bytes) — PDF atau gambar surat, dibaca langsung oleh model."""
+    import base64
+    files = files or []
     key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
     if key:
         model = os.environ.get("CLAUDE_MODEL_BIG" if big else "CLAUDE_MODEL", "").strip() or "claude-sonnet-5-5"
+        content = []
+        for mime, data in files:
+            b = base64.b64encode(data).decode()
+            content.append({"type": "document", "source": {"type": "base64", "media_type": mime, "data": b}} if mime == "application/pdf"
+                           else {"type": "image", "source": {"type": "base64", "media_type": mime, "data": b}})
+        content.append({"type": "text", "text": prompt})
         r = _post("https://api.anthropic.com/v1/messages",
-                  {"model": model, "max_tokens": 4000, "messages": [{"role": "user", "content": prompt}]},
+                  {"model": model, "max_tokens": 4000, "messages": [{"role": "user", "content": content}]},
                   {"x-api-key": key, "anthropic-version": "2023-06-01"})
         return "".join(b.get("text", "") for b in r.get("content", []))
     gkey = os.environ.get("GEMINI_API_KEY", "").strip()
-    errs = []
     if gkey:
+        model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.8-flash"
         cfg = {"responseMimeType": "application/json"} if want_json else {}
-        for model in gemini_models(gkey):  # model hilang/kuota habis/sibuk → coba model berikutnya
-            try:
-                r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                          {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg},
-                          {"x-goog-api-key": gkey})
-                return "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
-            except Exception as e:
-                msg = str(e)
-                errs.append(f"{model}: {msg[:80]}")
-                if not re.search(r"API (404|429|500|503|504)|timed out|candidates", msg):
-                    raise
-                print("Gemini gagal, coba model lain →", model, msg[:120])
-    qkey = os.environ.get("GROQ_API_KEY", "").strip()
-    if qkey:  # cadangan gratis
-        r = _post("https://api.groq.com/openai/v1/chat/completions",
-                  {"model": os.environ.get("GROQ_MODEL", "").strip() or "llama-3.3-70b-versatile",
-                   "messages": [{"role": "user", "content": prompt}], "temperature": 0.7,
-                   **({"response_format": {"type": "json_object"}} if want_json else {})},
-                  {"Authorization": f"Bearer {qkey}"})
-        return r["choices"][0]["message"]["content"]
-    if errs:
-        raise RuntimeError("Kuota/model Gemini sedang habis semua. Coba lagi beberapa saat, atau tambahkan secret GROQ_API_KEY "
-                           "(gratis di console.groq.com) sebagai cadangan. Detail: " + " | ".join(errs[-3:]))
+        parts = [{"inline_data": {"mime_type": mime, "data": base64.b64encode(data).decode()}} for mime, data in files] + [{"text": prompt}]
+        r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                  {"contents": [{"role": "user", "parts": parts}], "generationConfig": cfg},
+                  {"x-goog-api-key": gkey})
+        return "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
     raise RuntimeError("Belum ada otak: isi secret ANTHROPIC_API_KEY (Claude) atau GEMINI_API_KEY (gratis).")
 
 
-def ask_json(prompt, big=False):
-    txt = llm(prompt, big=big, want_json=True)
+def ask_json(prompt, big=False, files=None):
+    txt = llm(prompt, big=big, want_json=True, files=files)
     m = re.search(r"\{[\s\S]*\}", txt)
     return json.loads(m.group(0) if m else txt)
 
@@ -204,3 +163,112 @@ def intent(text, ctx=""):
         "Untuk produksi, isi topik selengkap mungkin (salin judul ide dari konteks bila merujuk nomor). Bila ada beberapa ide diminta, ambil yang pertama disebut.\n"
         "waktu: tanggal-jam tayang yang diminta dalam format YYYY-MM-DD HH:MM (zona WIT), atau 'sekarang', atau kosong bila tidak disebut. 'pagi' tanpa jam = 07:30, 'sore' = 16:30, 'malam' = 19:30.\n"
         'Balas HANYA JSON: {"aksi":"produksi|setujui|terbitkan|antrean|obrolan","pilar":"desa|ai|","topik":"","waktu":""}')
+
+
+NASKAH_RULES = (
+    "Pedoman: tata naskah dinas Permendagri 1/2023 dan klasifikasi arsip Permendagri 83/2022. Bahasa Indonesia baku, santun, ringkas, kalimat efektif. "
+    "Jenis yang tersedia: surat_dinas, undangan, nota_dinas, surat_tugas, surat_edaran, surat_keterangan, surat_pengantar, spmt. "
+    "Jangan mengarang nomor surat: tulis pola dengan titik-titik, mis. '000.1.2/....../DPMK/2026', dengan bagian depan berupa SARAN kode klasifikasi. "
+    "Jangan mengarang nama orang, NIP, nomor peraturan, tanggal rapat, atau angka anggaran yang tidak ada di brief/surat masuk: pakai '....' sebagai isian. "
+    "Tembusan tidak memuat kata 'arsip' maupun 'sebagai laporan'. Penandatangan kepala daerah tanpa NIP. "
+    "Kewenangan penandatangan (ttd.mode): def (pejabat definitif), an (atas nama: isi ttd.an, mis. 'Bupati Kepulauan Yapen'), "
+    "anub (a.n. ... u.b.: isi ttd.an dan ttd.mid, mis. 'Sekretaris Daerah'), plt, plh — pakai def kecuali brief menyebut lain. Isi kepada dengan pola: ['Yth. <jabatan tujuan>', 'di', '<tempat>']. "
+    "Untuk undangan isi 'rincian' dengan Hari/Tanggal, Waktu, Tempat, Acara. Untuk surat tugas isi 'dasar', 'rincian' (Nama, NIP, Pangkat/Golongan, Jabatan), dan 'untuk'. "
+    "Untuk nota dinas isi 'kepada_nota' dan 'dari'. Tanggal surat: '<tempat dari data instansi>, <tanggal hari ini, nama bulan ditulis huruf>'."
+)
+NASKAH_SCHEMA = (
+    '{"jenis":"surat_dinas|undangan|nota_dinas|surat_tugas|surat_edaran|surat_keterangan|surat_pengantar|spmt",'
+    '"kata_kunci_klasifikasi":["2-4 kata kunci pokok surat untuk mencari kode klasifikasi arsip, mis. rapat, dana desa, cuti"],"sifat":"Biasa|Segera|Penting|Rahasia","lampiran":"-","hal":"",'
+    '"tanggal":"","kepada":["Yth. ...","di","..."],"kepada_nota":"","dari":"","dasar":[],"isi":["paragraf pembuka","paragraf isi"],'
+    '"rincian":[{"label":"","nilai":""}],"untuk":[],"penutup":"Demikian ...","tembusan":[],'
+    '"ttd":{"mode":"def","an":"","mid":"","jabatan":"","nama":"","pangkat":"","nip":""},"ringkasan_surat_masuk":"","catatan_cek":["hal yang wajib dicek/dilengkapi sebelum ditandatangani"]}'
+)
+
+
+def _kop_ctx(kop):
+    return ("Data instansi pengirim: " + json.dumps({k: v for k, v in kop.items() if k != "logo"}, ensure_ascii=False)
+            + ". Pakai jabatan penandatangan ini kecuali brief meminta lain.")
+
+
+def naskah_baru(brief, kop):
+    now = datetime.now(WIT)
+    return ask_json(
+        f"Kamu Ayu, Sekretaris Naskah Dinas. {NASKAH_RULES}\n{_kop_ctx(kop)}\nHari ini {tgl(now)}.\n"
+        f"Brief dari Pak Arif:\n{brief}\n\nSusun draf naskah dinas yang paling tepat untuk brief ini. Balas HANYA JSON:\n{NASKAH_SCHEMA}", big=True)
+
+
+def naskah_balas(instruksi, kop, files=None, teks=""):
+    now = datetime.now(WIT)
+    return ask_json(
+        f"Kamu Ayu, Sekretaris Naskah Dinas. {NASKAH_RULES}\n{_kop_ctx(kop)}\nHari ini {tgl(now)}.\n"
+        "Terlampir SURAT MASUK. Baca seluruhnya: identifikasi pengirim, nomor, tanggal, hal, dan apa yang diminta. "
+        "Lalu susun SURAT BALASAN dari instansi kami yang menanggapi semua permintaannya, dengan paragraf pembuka pola "
+        "'Menindaklanjuti surat Bapak/Ibu/Saudara Nomor ... tanggal ... hal ..., dengan hormat kami sampaikan ...'. "
+        "Tujukan balasan kepada pengirim surat masuk. Isi 'ringkasan_surat_masuk' dalam 2-3 kalimat.\n"
+        + (f"Teks surat masuk:\n{teks[:12000]}\n" if teks else "")
+        + f"Arahan Pak Arif untuk isi balasan: {instruksi or '(tidak ada; tanggapi secara wajar dan positif sesuai kewenangan instansi, dengan isian .... bila perlu keputusan pimpinan)'}\n"
+        f"Balas HANYA JSON:\n{NASKAH_SCHEMA}", big=True, files=files)
+
+
+# ---------------- kode klasifikasi arsip (Permendagri 83/2022, 2.988 kode) ----------------
+KKA = json.load(open(os.path.join(os.path.dirname(__file__), "kka.json"), encoding="utf-8"))
+KKA_MAP = dict((k, n) for k, n in KKA)
+_STOP = set("dan atau yang untuk dari dengan pada dalam kepada surat dinas tentang hal perihal kami bapak saudara mohon tahun nomor serta oleh atas".split())
+
+
+def kka_cari(teks, n=30):
+    toks = [t for t in re.findall(r"[a-z0-9]+", (teks or "").lower()) if len(t) >= 4 and t not in _STOP]
+    if not toks:
+        return []
+    scored = []
+    for kode, nama in KKA:
+        low = nama.lower()
+        sc = sum(2 if re.search(r"\b" + re.escape(t), low) else 0 for t in toks)
+        if sc:
+            scored.append((sc + kode.count(".") * 0.3, kode, nama))
+    scored.sort(key=lambda x: -x[0])
+    return [(k, nm) for _, k, nm in scored[:n]]
+
+
+def _skor(nama, toks):
+    low = nama.lower()
+    return sum(2 if re.search(r"\b" + re.escape(t), low) else 0 for t in toks)
+
+
+def pilih_kode(L):
+    """Pilih kode klasifikasi dari daftar resmi (2 tahap: kelompok → kode). Kembalikan (kode, nama) atau (None, None)."""
+    kws = [k for k in (L.get("kata_kunci_klasifikasi") or []) if k]
+    ringkas = f"Hal: {L.get('hal')}. Kata kunci: {', '.join(kws)}. Isi: {' '.join(L.get('isi') or [])[:600]}"
+    toks = [t for t in re.findall(r"[a-z0-9]+", (" ".join(kws) + " " + (L.get("hal") or "")).lower()) if len(t) >= 4 and t not in _STOP]
+    heads = [(k, n) for k, n in KKA if k.count(".") <= 1]
+    try:
+        r = ask_json("Klasifikasi arsip Permendagri 83/2022. Pilih 1-2 KELOMPOK yang paling sesuai untuk surat ini.\n"
+                     f"{ringkas}\n\nKelompok:\n" + "\n".join(f"{k} | {n}" for k, n in heads)
+                     + '\n\nBalas HANYA JSON: {"kelompok":["kode kelompok"]}')
+        groups = [g for g in (r.get("kelompok") or []) if g in KKA_MAP][:2]
+    except Exception as e:
+        print("pilih kelompok gagal:", e)
+        groups = []
+    cands, seen = [], set()
+    for g in groups:
+        kids = [(k, n) for k, n in KKA if k.startswith(g + ".")]
+        kids.sort(key=lambda kn: -_skor(kn[1], toks))
+        for c in kids[:40]:
+            if c[0] not in seen:
+                seen.add(c[0]); cands.append(c)
+    for c in kka_cari(" ".join(kws) + " " + (L.get("hal") or ""), 15):
+        if c[0] not in seen:
+            seen.add(c[0]); cands.append(c)
+    if not cands:
+        return None, None
+    daftar = "\n".join(f"{k} | {nm[:140]}" for k, nm in cands)
+    try:
+        r = ask_json("Pilih SATU kode klasifikasi arsip (Permendagri 83/2022) yang paling tepat untuk surat ini, HANYA dari daftar kandidat. "
+                     f"Pilih kode serinci mungkin yang sesuai pokok masalah surat (bukan sekadar jenis kegiatannya).\n{ringkas}\n\nKandidat:\n{daftar}\n\n"
+                     'Balas HANYA JSON: {"kode":"kode persis dari daftar","alasan":"satu kalimat"}')
+        k = str(r.get("kode", "")).strip()
+        if k in KKA_MAP:
+            return k, KKA_MAP[k]
+    except Exception as e:
+        print("pilih kode gagal:", e)
+    return cands[0]
