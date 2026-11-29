@@ -63,7 +63,7 @@ def tg(method, params=None, files=None, timeout=60):
         return None
 
 
-def send(text, kb=None, chat=None):
+def send(text, kb=None, chat=None, rk=None):
     chat = chat or OWNER
     text = text or "(kosong)"
     chunks = [text[i:i + 3900] for i in range(0, len(text), 3900)]
@@ -71,6 +71,8 @@ def send(text, kb=None, chat=None):
         p = {"chat_id": chat, "text": c, "disable_web_page_preview": True}
         if kb and i == len(chunks) - 1:
             p["reply_markup"] = {"inline_keyboard": kb}
+        elif rk and i == len(chunks) - 1:
+            p["reply_markup"] = rk
         tg("sendMessage", p)
 
 
@@ -305,7 +307,81 @@ def run_publish(manual=False):
     except urllib.error.HTTPError as e:
         send(f"Gagal menjalankan Robot Posting (kode {e.code}). Pastikan telegram.yml punya izin actions: write.")
 
+COMMANDS = [
+    ("menu", "Tampilkan menu tombol"),
+    ("produksi", "Buat carousel: /produksi desa|ai topik"),
+    ("antrean", "Lihat draf & jadwal terbit"),
+    ("setuju", "Setujui draf: /setuju ID [jam]"),
+    ("revisi", "Revisi draf: /revisi ID instruksi"),
+    ("buang", "Hapus draf: /buang ID"),
+    ("batal", "Batalkan jadwal: /batal FOLDER"),
+    ("terbitkan", "Jalankan robot posting sekarang"),
+    ("tugas", "Perintah karyawan: /tugas nama pesan"),
+    ("tim", "Daftar karyawan & keahliannya"),
+    ("kantor", "Status tim + buka Kantor 3D"),
+    ("bantuan", "Panduan lengkap"),
+]
+
+BTN = {
+    "🎨 Carousel Desa": "prod_desa", "🤖 Carousel AI": "prod_ai",
+    "💡 Ide Konten": "ide", "📋 Antrean": "antrean",
+    "🚀 Terbitkan": "terbitkan", "🏢 Status Kantor": "kantor",
+    "💰 Promo Produk": "promo", "📈 Strategi Growth": "growth",
+    "👥 Tim": "tim", "❓ Bantuan": "bantuan",
+}
+KEYBOARD = {"keyboard": [["🎨 Carousel Desa", "🤖 Carousel AI"], ["💡 Ide Konten", "📋 Antrean"],
+                         ["🚀 Terbitkan", "🏢 Status Kantor"], ["💰 Promo Produk", "📈 Strategi Growth"],
+                         ["👥 Tim", "❓ Bantuan"]],
+            "resize_keyboard": True, "is_persistent": True, "input_field_placeholder": "Ketik perintah atau pilih tombol…"}
+
+
+def set_menu():
+    """Daftarkan perintah ke tombol Menu Telegram (sekali per putaran, ringan)."""
+    tg("setMyCommands", {"commands": [{"command": c, "description": d} for c, d in COMMANDS]})
+    tg("setChatMenuButton", {"menu_button": {"type": "commands"}})
+
+
+def show_menu():
+    send("Menu Kantor ASN Go Digital\n\nPilih tombol di bawah, atau ketik bebas, misalnya:\n"
+         "• buatkan postingan tentang BUMKam, tayang besok jam 07.30\n• setujui\n• terbitkan sekarang",
+         rk=KEYBOARD)
+    send("Pintasan cepat:", kb=[
+        [{"text": "🎨 Carousel Desa", "callback_data": "m:prod_desa"}, {"text": "🤖 Carousel AI", "callback_data": "m:prod_ai"}],
+        [{"text": "📋 Antrean", "callback_data": "m:antrean"}, {"text": "🚀 Terbitkan", "callback_data": "m:terbitkan"}],
+        [{"text": "💡 Ide Konten", "callback_data": "m:ide"}, {"text": "👥 Tim", "callback_data": "m:tim"}],
+        [{"text": "🏢 Buka Kantor 3D", "url": PAGES}]])
+
+
+def team_text():
+    return "Tim Kantor Lantai 2 (perintah: /tugas nama pesan)\n\n" + "\n".join(
+        f"• {k} — {n}, {r}" for k, (n, r, _) in brain.AGENTS.items())
+
+
+def menu_action(key):
+    if key == "prod_desa":
+        return produce("desa", "", None)
+    if key == "prod_ai":
+        return produce("ai", "", None)
+    if key == "ide":
+        return do_task("bagas", "Beri 5 ide carousel minggu ini: 3 tentang regulasi/tata kelola desa-kampung dan 2 tentang AI untuk ASN. Nomori 1-5, satu baris per ide, plus alasan singkat.", None)
+    if key == "promo":
+        return do_task("hendra", "Tulis 1 caption soft-selling singkat untuk produk ASN Go Digital yang paling cocok minggu ini, siap tempel di Instagram story.", None)
+    if key == "growth":
+        return do_task("putri", "Beri 5 langkah konkret minggu ini untuk menaikkan follower dan engagement @arifitra_muhammad.", None)
+    if key == "antrean":
+        return handle_message({"chat": {"id": int(OWNER)}, "text": "/antrean"})
+    if key == "terbitkan":
+        return run_publish(manual=True)
+    if key == "kantor":
+        return handle_message({"chat": {"id": int(OWNER)}, "text": "/kantor"})
+    if key == "tim":
+        return send(team_text())
+    return send(HELP, rk=KEYBOARD)
+
 HELP = """Kantor ASN Go Digital — perintah:
+
+/menu — tampilkan papan tombol (paling mudah)
+/tim — daftar karyawan
 
 /produksi [desa|ai] [jual:naskah|cat|tidak] topik
   Tim membuat carousel 5 slide + caption. Balas (reply) sebuah berita/pasal dengan /produksi supaya dijadikan bahan riset. Kirim foto dengan caption /produksi untuk jadi sampul.
@@ -325,6 +401,8 @@ def handle_message(m):
     text = (m.get("text") or m.get("caption") or "").strip()
     reply = m.get("reply_to_message") or {}
     rtext = (reply.get("text") or reply.get("caption") or "").strip()
+    if text in BTN:
+        return menu_action(BTN[text])
     if not text.startswith("/"):
         ctx = rtext or office.get("last_reply", "")
         if re.search(r"(jadwal|posting|post|terbit|carousel|karosel|caraosel|konten|buat|bikin|produksi|antrean|antrian|draf)", text, re.I):
@@ -354,8 +432,12 @@ def handle_message(m):
     cmd, _, args = text.partition(" ")
     cmd = cmd.split("@")[0].lower()
     parts = args.split()
-    if cmd in ("/start", "/bantuan", "/help"):
+    if cmd in ("/start", "/menu"):
+        show_menu()
+    elif cmd in ("/bantuan", "/help"):
         send(HELP, kb=[[{"text": "Buka Kantor 3D", "url": PAGES}]])
+    elif cmd == "/tim":
+        send(team_text())
     elif cmd == "/id":
         send(f"Chat ID Anda: {m['chat']['id']}")
     elif cmd == "/produksi":
@@ -416,6 +498,8 @@ def handle_callback(cb):
         return
     tg("answerCallbackQuery", {"callback_query_id": cb["id"]})
     act, _, did = cb.get("data", "").partition(":")
+    if act == "m":
+        return menu_action(did)
     if act == "ok":
         approve(did)
     elif act == "now":
@@ -455,6 +539,7 @@ def main():
     if not TOKEN:
         sys.exit("TELEGRAM_BOT_TOKEN belum diisi.")
     STATE.mkdir(exist_ok=True)
+    set_menu()
     upd = os.environ.get("UPDATE_JSON", "").strip()
     if upd:  # mode utama: dibangunkan Cloudflare untuk satu pesan
         u = json.loads(upd)
