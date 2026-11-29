@@ -1,0 +1,100 @@
+{
+ "pilar": "desa",
+ "cover": {
+  "title": "BUMDES",
+  "badge": "KADES WAJIB PAHAM!",
+  "red": "BUMDES BUKAN SEKADAR",
+  "navy": "FORMALITAS ADMINISTRASI!",
+  "sub": "Strategi mengelola BUMDes atau BUMKam agar jadi motor penggerak ekonomi yang mandiri dan transparan."
+ },
+ "s2": {
+  "title": "STRATEGI KEUANGAN:",
+  "pill": "PENGELOLAAN USAHA",
+  "pill2": "TRANSARANSI DAN AKUNTABILITAS",
+  "lead": "Pastikan unit bisnis desa atau kampung berjalan efektif dan sesuai aturan.",
+  "label": "Di antaranya:",
+  "items": [
+   "Lakukan **evaluasi usaha** berkala sesuai potensi lokal",
+   "Pisahkan **manajemen usaha** dengan keuangan desa",
+   "Gunakan **musyawarah desa** untuk laporan terbuka",
+   "Tingkatkan **kapasitas pengurus** lewat pelatihan",
+   "Bangun **kemitraan strategis** untuk perluasan pasar"
+  ],
+  "note": "Selalu patuhi regulasi yang berlaku agar terhindar dari masalah hukum."
+ },
+ "s3": {
+  "title": "PRINSIP TATA KELA:",
+  "line2": "BERKELANJUTAN DAN",
+  "line3": "BERDAYA SAING TINGGI",
+  "lead": "Fokuskan pengelolaan pada kemandirian ekonomi jangka panjang.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Potensi lokal warga",
+   "Transparansi dana",
+   "Kepatuhan hukum",
+   "Kapasitas pengurus",
+   "Kemitraan usaha"
+  ],
+  "note": "Periksa kembali kesesuaian laporan dengan standar akuntansi keuangan."
+ },
+ "s4": {
+  "title1": "STRATEGI PENGELOLAAN",
+  "title2": "BUMDES/BUMKAM",
+  "pill": "PAHAMI LANGKAHNYA!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PERENCANAAN",
+   "items": [
+    {
+     "b": "Evaluasi",
+     "r": "sesuaikan dengan potensi lokal"
+    },
+    {
+     "b": "Pisahkan",
+     "r": "manajemen dan keuangan desa"
+    },
+    {
+     "b": "Gunakan",
+     "r": "musyawarah untuk laporan"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PENGEMBANGAN USAHA",
+   "items": [
+    {
+     "b": "Tingkatkan",
+     "r": "kapasitas pengurus pelatihan"
+    },
+    {
+     "b": "Bangun",
+     "r": "kemitraan pihak ketiga"
+    },
+    {
+     "b": "Patuhi",
+     "r": "regulasi yang berlaku"
+    }
+   ]
+  },
+  "banner1": "Wujudkan kemandirian ekonomi desa",
+  "banner2": "Transparan dan akuntabel selalu!"
+ },
+ "s5": {
+  "title": "PENUTUP",
+  "pill": "CATATAN PENTING",
+  "line2": "MARI WUJUDKAN BUMDES",
+  "line3": "YANG LEBIH MANDIRI",
+  "label": "Siapkan:",
+  "items": [
+   "Data keuangan akurat",
+   "Laporan musyawarah",
+   "Rencana kemitraan",
+   "Regulasi terbaru",
+   "Evaluasi rutin"
+  ],
+  "box1": "Gunakan alat bantu digital untuk pencatatan lebih cepat",
+  "box2": "Butuh draf naskah dinas siap pakai? Cek koleksi dokumen di",
+  "accent": "profil kami!"
+ }
+}
