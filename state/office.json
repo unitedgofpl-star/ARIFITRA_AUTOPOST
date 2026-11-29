@@ -60,12 +60,16 @@
    "text": "Siaga"
   },
   "ayu": {
-   "state": "on",
-   "text": "Menyusun naskah",
+   "state": "done",
+   "text": "Naskah siap",
    "at": "2026-11-29T23:03+09:00"
   }
  },
  "log": [
+  {
+   "at": "29/11 23:03",
+   "text": "Ayu menyusun naskah dinas"
+  },
   {
    "at": "29/11 20:50",
    "text": "Draf 1129-2050 siap: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI"
@@ -131,7 +135,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-29T23:03:41+09:00",
+ "updated": "2026-11-29T23:03:50+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
