@@ -5,24 +5,22 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-11-30T06:57+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-11-30T06:59+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-11-30T06:57+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-11-30T06:59+09:00"
   },
   "rizky": {
    "state": "idle",
-   "text": "Terkendala",
-   "at": "2026-11-30T06:57+09:00"
+   "text": "Siaga"
   },
   "ratna": {
    "state": "idle",
-   "text": "Terkendala",
-   "at": "2026-11-30T06:57+09:00"
+   "text": "Siaga"
   },
   "dewi": {
    "state": "idle",
@@ -58,6 +56,10 @@
   }
  },
  "log": [
+  {
+   "at": "30/11 06:59",
+   "text": "Produksi 1130-0659 dimulai"
+  },
   {
    "at": "30/11 06:57",
    "text": "Produksi 1130-0657 dimulai"
@@ -139,7 +141,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-30T06:57:47+09:00",
+ "updated": "2026-11-30T06:59:48+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
