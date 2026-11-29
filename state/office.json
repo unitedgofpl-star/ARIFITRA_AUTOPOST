@@ -2,57 +2,57 @@
  "agents": {
   "sinta": {
    "state": "done",
-   "text": "Tugas selesai",
-   "at": "2026-11-29T23:39+09:00"
+   "text": "Terjadwal 30/11 06:54",
+   "at": "2026-11-30T06:54+09:00"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T20:50+09:00"
   },
   "putri": {
@@ -60,12 +60,16 @@
    "text": "Siaga"
   },
   "ayu": {
-   "state": "done",
-   "text": "Naskah siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-29T23:03+09:00"
   }
  },
  "log": [
+  {
+   "at": "30/11 06:54",
+   "text": "Disetujui: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI → 30/11 06:54 WIT"
+  },
   {
    "at": "29/11 23:39",
    "text": "Sinta menyelesaikan tugas"
@@ -139,7 +143,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-29T23:39:44+09:00",
+ "updated": "2026-11-30T06:54:16+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -162,14 +166,15 @@
     "threads",
     "facebook_page"
    ]
-  }
- ],
- "drafts": [
+  },
   {
-   "id": "1129-2050",
+   "folder": "2026-11-30_0654_cara-cepat-menyusun-kerangka-acuan-kerja",
+   "publish_at": "2026-11-30T06:54:16+09:00",
    "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-   "at": "2026-11-29T20:50+09:00"
+   "status": "terjadwal",
+   "done": []
   }
  ],
+ "drafts": [],
  "last_reply": "Sinta: Siap, Pak Arif! Hari ini Minggu, 29 November 2026. Saya Sinta dari Kantor Virtual ASN Go Digital lantai 2 siap membantu Bapak mengelola kalender konten, jam tayang, dan antrean terbit untuk Instagram, Threads, dan Facebook @arifitra_muhammad.\n\nSebagai pengingat, saya tidak bisa membuat, menjadwalkan, atau menerbitkan postingan sendiri. Jika Bapak ingin postingan dibuat atau dijadwalkan, cukup ketik format seperti ini:\nbuatkan postingan tentang <topik> besok jam 07.30\nNanti tim produksi yang akan mengerjakannya. Saya juga tidak bisa membuka internet, jadi jika butuh data atau regulasi terbaru, silakan tempelkan teks sumbernya di sini agar akurat dan aman dari salah sebut pasal atau nomor tahun.\n\nSilakan sampaikan instruksi atau materi apa yang ingin kita antrekan untuk pekan ini, Pak Arif!"
 }
