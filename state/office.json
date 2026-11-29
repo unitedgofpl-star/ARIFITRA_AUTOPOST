@@ -31,19 +31,19 @@
    "at": "2026-11-29T20:50+09:00"
   },
   "yoga": {
-   "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "state": "on",
+   "text": "Menerbitkan",
+   "at": "2026-11-30T06:54+09:00"
   },
   "laras": {
-   "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "state": "on",
+   "text": "Menerbitkan",
+   "at": "2026-11-30T06:54+09:00"
   },
   "fajar": {
-   "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "state": "on",
+   "text": "Menerbitkan",
+   "at": "2026-11-30T06:54+09:00"
   },
   "maya": {
    "state": "idle",
@@ -143,7 +143,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-30T06:54:16+09:00",
+ "updated": "2026-11-30T06:54:20+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
