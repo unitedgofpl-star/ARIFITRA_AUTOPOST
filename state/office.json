@@ -1,59 +1,50 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "Terjadwal 30/11 06:54",
-   "at": "2026-11-30T06:54+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "bagas": {
-   "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-11-30T06:57+09:00"
   },
   "nadia": {
-   "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-11-30T06:57+09:00"
   },
   "rizky": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "text": "Siaga"
   },
   "ratna": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "text": "Siaga"
   },
   "dewi": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "text": "Siaga"
   },
   "yoga": {
-   "state": "on",
-   "text": "Menerbitkan",
-   "at": "2026-11-30T06:54+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "laras": {
-   "state": "on",
-   "text": "Menerbitkan",
-   "at": "2026-11-30T06:54+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "fajar": {
-   "state": "on",
-   "text": "Menerbitkan",
-   "at": "2026-11-30T06:54+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "maya": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "text": "Siaga"
   },
   "hendra": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T20:50+09:00"
+   "text": "Siaga"
   },
   "putri": {
    "state": "idle",
@@ -61,11 +52,14 @@
   },
   "ayu": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-29T23:03+09:00"
+   "text": "Siaga"
   }
  },
  "log": [
+  {
+   "at": "30/11 06:57",
+   "text": "Produksi 1130-0657 dimulai"
+  },
   {
    "at": "30/11 06:54",
    "text": "Disetujui: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI → 30/11 06:54 WIT"
@@ -143,7 +137,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-30T06:54:20+09:00",
+ "updated": "2026-11-30T06:57:39+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -171,8 +165,12 @@
    "folder": "2026-11-30_0654_cara-cepat-menyusun-kerangka-acuan-kerja",
    "publish_at": "2026-11-30T06:54:16+09:00",
    "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-   "status": "terjadwal",
-   "done": []
+   "status": "terbit",
+   "done": [
+    "instagram",
+    "threads",
+    "facebook_page"
+   ]
   }
  ],
  "drafts": [],
