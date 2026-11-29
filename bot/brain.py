@@ -51,6 +51,39 @@ def _post(url, body, headers):
         raise RuntimeError(f"API {e.code}: {e.read().decode(errors='replace')[:300]}") from None
 
 
+_MODELS = []
+
+
+def gemini_models(key):
+    """Daftar model Gemini 'flash' yang tersedia untuk kunci ini (terbaru dulu, lalu versi lite sebagai cadangan)."""
+    if _MODELS:
+        return _MODELS
+    names = []
+    try:
+        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": key})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            for m in json.loads(r.read().decode()).get("models", []):
+                n = m["name"].split("/")[-1]
+                if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in n and \
+                        not any(x in n for x in ("image", "tts", "audio", "live", "embed", "thinking", "exp")):
+                    names.append(n)
+    except Exception as e:
+        print("Gagal membaca daftar model Gemini:", e)
+
+    def rank(n):
+        v = re.findall(r"(\d+(?:\.\d+)?)", n)
+        return (float(v[0]) if v else 0, "lite" not in n, "preview" not in n)
+    names = sorted(set(names), key=rank, reverse=True)
+    order = [n for n in names if "lite" not in n][:3] + [n for n in names if "lite" in n][:2]
+    pref = os.environ.get("GEMINI_MODEL", "").strip()
+    if pref:
+        order.insert(0, pref)
+    order += ["gemini-flash-latest", "gemini-flash-lite-latest"]
+    _MODELS.extend(dict.fromkeys(order))
+    print("Urutan model Gemini:", ", ".join(_MODELS))
+    return _MODELS
+
+
 def llm(prompt, big=False, want_json=False):
     key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
     if key:
@@ -60,13 +93,32 @@ def llm(prompt, big=False, want_json=False):
                   {"x-api-key": key, "anthropic-version": "2023-06-01"})
         return "".join(b.get("text", "") for b in r.get("content", []))
     gkey = os.environ.get("GEMINI_API_KEY", "").strip()
+    errs = []
     if gkey:
-        model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.8-flash"
         cfg = {"responseMimeType": "application/json"} if want_json else {}
-        r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                  {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg},
-                  {"x-goog-api-key": gkey})
-        return "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+        for model in gemini_models(gkey):  # model hilang/kuota habis/sibuk → coba model berikutnya
+            try:
+                r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                          {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg},
+                          {"x-goog-api-key": gkey})
+                return "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+            except Exception as e:
+                msg = str(e)
+                errs.append(f"{model}: {msg[:80]}")
+                if not re.search(r"API (404|429|500|503|504)|timed out|candidates", msg):
+                    raise
+                print("Gemini gagal, coba model lain →", model, msg[:120])
+    qkey = os.environ.get("GROQ_API_KEY", "").strip()
+    if qkey:  # cadangan gratis
+        r = _post("https://api.groq.com/openai/v1/chat/completions",
+                  {"model": os.environ.get("GROQ_MODEL", "").strip() or "llama-3.3-70b-versatile",
+                   "messages": [{"role": "user", "content": prompt}], "temperature": 0.7,
+                   **({"response_format": {"type": "json_object"}} if want_json else {})},
+                  {"Authorization": f"Bearer {qkey}"})
+        return r["choices"][0]["message"]["content"]
+    if errs:
+        raise RuntimeError("Kuota/model Gemini sedang habis semua. Coba lagi beberapa saat, atau tambahkan secret GROQ_API_KEY "
+                           "(gratis di console.groq.com) sebagai cadangan. Detail: " + " | ".join(errs[-3:]))
     raise RuntimeError("Belum ada otak: isi secret ANTHROPIC_API_KEY (Claude) atau GEMINI_API_KEY (gratis).")
 
 
