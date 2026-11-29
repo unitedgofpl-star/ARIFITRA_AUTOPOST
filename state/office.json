@@ -1,58 +1,58 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "Terjadwal 29/11 08:30",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:27+09:00"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-11-28T21:25+09:00"
+   "state": "on",
+   "text": "Mengerjakan tugas",
+   "at": "2026-11-29T20:38+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:25+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:25+09:00"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:26+09:00"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:26+09:00"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:26+09:00"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:26+09:00"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:26+09:00"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:26+09:00"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-11-28T21:26+09:00"
   },
   "putri": {
@@ -114,14 +114,15 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-28T21:27:17+09:00",
+ "updated": "2026-11-29T20:38:12+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
    "publish_at": "2026-11-28T18:53:38+09:00",
    "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-   "status": "gagal sebagian",
+   "status": "terbit",
    "done": [
+    "instagram",
     "threads",
     "facebook_page"
    ]
@@ -130,8 +131,12 @@
    "folder": "2026-11-29_0830_membuat-draf-laporan-perencanaan-kampung",
    "publish_at": "2026-11-29T08:30:00+09:00",
    "topic": "Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa",
-   "status": "terjadwal",
-   "done": []
+   "status": "terbit",
+   "done": [
+    "instagram",
+    "threads",
+    "facebook_page"
+   ]
   }
  ],
  "drafts": []
