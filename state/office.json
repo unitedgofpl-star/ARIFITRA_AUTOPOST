@@ -1,8 +1,9 @@
 {
  "agents": {
   "sinta": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "done",
+   "text": "Menunggu persetujuan",
+   "at": "2026-11-29T20:50+09:00"
   },
   "bagas": {
    "state": "done",
@@ -21,7 +22,7 @@
   },
   "ratna": {
    "state": "done",
-   "text": "Naskah siap",
+   "text": "Menunggu persetujuan",
    "at": "2026-11-29T20:50+09:00"
   },
   "dewi": {
@@ -30,28 +31,28 @@
    "at": "2026-11-29T20:50+09:00"
   },
   "yoga": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-29T20:50+09:00"
   },
   "laras": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-29T20:50+09:00"
   },
   "fajar": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-29T20:50+09:00"
   },
   "maya": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-29T20:50+09:00"
   },
   "hendra": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-11-29T20:50+09:00"
   },
   "putri": {
@@ -60,6 +61,10 @@
   }
  },
  "log": [
+  {
+   "at": "29/11 20:50",
+   "text": "Draf 1129-2050 siap: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI"
+  },
   {
    "at": "29/11 20:50",
    "text": "Produksi 1129-2050 dimulai"
@@ -121,7 +126,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-29T20:50:45+09:00",
+ "updated": "2026-11-29T20:50:50+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -146,6 +151,12 @@
    ]
   }
  ],
- "drafts": [],
+ "drafts": [
+  {
+   "id": "1129-2050",
+   "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
+   "at": "2026-11-29T20:50+09:00"
+  }
+ ],
  "last_reply": "Bagas: 1. Cara Menyusun RKP Desa/Kampung Sesuai Regulasi Terbaru: Panduan praktis bagi pemerintah desa memahami tahapan perencanaan tanpa melanggar aturan. (PERLU CEK KE JDIH)\n\n2. Pengelolaan Dana Desa/ADD untuk Prioritas Ketahanan Pangan: Membantu perangkat desa memahami batas penggunaan anggaran agar sesuai ketentuan. (PERLU CEK KE JDIH)\n\n3. Mekanisme Pendirian dan Pelaporan BUMDes/BUMKam: Panduan legalitas dasar agar badan usaha milik desa/kampung berjalan sesuai koridor hukum. (PERLU CEK KE JDIH)\n\n4. Cara ASN Daerah Menyusun Laporan Kinerja Lebih Cepat dengan AI: Memanfaatkan teknologi AI untuk merangkum dokumen dan menyusun laporan tanpa melanggar kerahasiaan data.\n\n5. AI untuk Perangkat Desa: Cara Membuat Surat Keputusan (SK) dan Undangan Rapat dalam Hitungan Menit: Memperkenalkan efisiensi kerja administrasi desa menggunakan generator teks berbasis AI."
 }

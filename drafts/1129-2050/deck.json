@@ -1,0 +1,100 @@
+{
+ "pilar": "ai",
+ "cover": {
+  "title": "PERANGKAT DESA",
+  "badge": "WAJIB TAHU!",
+  "red": "BIKIN KAK DESA JADI",
+  "navy": "LEBIH CEPAT DENGAN AI",
+  "sub": "Sering lembur menyusun Kerangka Acuan Kerja dari nol? Pelajari cara praktisnya di sini."
+ },
+ "s2": {
+  "title": "TIPS PRAKTIS:",
+  "pill": "KECERDASAN BUATAN",
+  "pill2": "UNTUK PERENCANAAN DESA",
+  "lead": "Gunakan teknologi untuk menyusun dokumen administrasi secara lebih efisien.",
+  "label": "Di antaranya:",
+  "items": [
+   "Pahami **struktur KAK** dari latar belakang hingga rincian",
+   "Gunakan AI sebagai **asisten penulisan** draf awal",
+   "Masukkan **prompt spesifik** konteks pemberdayaan",
+   "Lakukan **penyuntingan mandiri** sesuai lapangan",
+   "Pastikan **kesesuaian aturan** daerah setempat"
+  ],
+  "note": "Catatan: Selalu sesuaikan hasil AI dengan kondisi riil."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA KAK:",
+  "line2": "ADMINISTRASI DESA",
+  "line3": "YANG TEPAT GUNA",
+  "lead": "Penyusunan dokumen perencanaan harus sistematis dan dapat dipertanggungjawabkan.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Pemahaman struktur dasar",
+   "Perumusan kalimat awal",
+   "Penyusunan rincian kegiatan",
+   "Penyuntingan mandiri draf",
+   "Kepatuhan aturan daerah"
+  ],
+  "note": "Pastikan istilah teknis perencanaan desa sudah sesuai aturan."
+ },
+ "s4": {
+  "title1": "CARA KONVENSIONAL",
+  "title2": "CARA DENGAN AI",
+  "pill": "LEBIH EFISIEN!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PROSES BIASA",
+   "items": [
+    {
+     "b": "Menulis",
+     "r": "dari lembar kosong"
+    },
+    {
+     "b": "Mencari",
+     "r": "referensi lama"
+    },
+    {
+     "b": "Menyusun",
+     "r": "kalimat manual"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PEMANFAATAN AI",
+   "items": [
+    {
+     "b": "Membuat",
+     "r": "draf awal cepat"
+    },
+    {
+     "b": "Merumuskan",
+     "r": "poin kegiatan"
+    },
+    {
+     "b": "Menyesuaikan",
+     "r": "kebutuhan riil"
+    }
+   ]
+  },
+  "banner1": "Hemat waktu penyusunan dokumen",
+  "banner2": "Tingkatkan kualitas program desa!"
+ },
+ "s5": {
+  "title": "MARI MULAI",
+  "pill": "LANGKAH NYATA",
+  "line2": "TINGKATKAN KINERJA",
+  "line3": "ADMINISTRASI PEMERINTAHAN",
+  "label": "Siapkan:",
+  "items": [
+   "Komputer atau gawai",
+   "Koneksi internet stabil",
+   "Data kegiatan desa",
+   "Akses alat bantu AI",
+   "Semangat belajar baru"
+  ],
+  "box1": "Manfaatkan Generator Naskah Dinas dari ASN Go Digital.",
+  "box2": "Dapatkan kemudahan administrasi program desa sekarang juga",
+  "accent": "SEGERA DAPATKAN!"
+ }
+}
