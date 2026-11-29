@@ -2,58 +2,49 @@
  "agents": {
   "sinta": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:27+09:00"
+   "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Tugas selesai",
-   "at": "2026-11-29T20:38+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-11-29T20:50+09:00"
   },
   "nadia": {
-   "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:25+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-11-29T20:50+09:00"
   },
   "rizky": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:25+09:00"
+   "text": "Siaga"
   },
   "ratna": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:26+09:00"
+   "text": "Siaga"
   },
   "dewi": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:26+09:00"
+   "text": "Siaga"
   },
   "yoga": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:26+09:00"
+   "text": "Siaga"
   },
   "laras": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:26+09:00"
+   "text": "Siaga"
   },
   "fajar": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:26+09:00"
+   "text": "Siaga"
   },
   "maya": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:26+09:00"
+   "text": "Siaga"
   },
   "hendra": {
    "state": "idle",
-   "text": "Siaga",
-   "at": "2026-11-28T21:26+09:00"
+   "text": "Siaga"
   },
   "putri": {
    "state": "idle",
@@ -61,6 +52,10 @@
   }
  },
  "log": [
+  {
+   "at": "29/11 20:50",
+   "text": "Produksi 1129-2050 dimulai"
+  },
   {
    "at": "29/11 20:38",
    "text": "Bagas: Beri 5 ide carousel minggu ini: 3 tentang regulasi/tata kelo"
@@ -118,7 +113,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-29T20:38:15+09:00",
+ "updated": "2026-11-29T20:50:29+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
