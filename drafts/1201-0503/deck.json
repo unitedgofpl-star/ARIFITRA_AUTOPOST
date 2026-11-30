@@ -1,0 +1,135 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village office desk",
+  "working on laptop",
+  "village map document",
+  "typing on keyboard",
+  "printed village report"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "WAJIB PAHAM",
+  "red": "DOKUMEN KAMPUNG",
+  "navy": "SEGERA RAMPUNG",
+  "sub": "Panduan praktis menyusun rencana kerja akhir tahun secara tepat dan sesuai regulasi."
+ },
+ "s2": {
+  "title": "LANGKAH KAMPUNG:",
+  "pill": "EVALUASI AKHIR TAHUN",
+  "pill2": "TAHAPAN PENYUSUNAN DOKUMEN",
+  "lead": "Pastikan seluruh proses perencanaan berjalan sesuai dengan ketentuan teknis yang berlaku.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Evaluasi capaian** program dan kegiatan tahun berjalan",
+   "**Libatkan warga** melalui musyawarah untuk jaring aspirasi",
+   "**Selaraskan program** prioritas dengan kebijakan daerah",
+   "**Pastikan draf** dokumen terdokumentasi dengan baik",
+   "**Manfaatkan teknologi** untuk percepat penyusunan laporan"
+  ],
+  "note": "Periksa kembali jadwal musyawarah sesuai ketentuan daerah."
+ },
+ "s3": {
+  "title": "FOKUS PERENCANAAN:",
+  "line2": "DANA DESA DAN ADD",
+  "line3": "KAMPUNG MANDIRI",
+  "lead": "Ketepatan waktu penyusunan menentukan kelanjutan program pembangunan di kampung.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Capaian program tahun lalu",
+   "Aspirasi warga kampung",
+   "Prioritas Dana Desa",
+   "Format naskah dinas",
+   "Koordinasi pendamping"
+  ],
+  "note": "Konsultasikan kendala teknis dengan pihak kecamatan secara berkala."
+ },
+ "s4": {
+  "title1": "STRATEGI PENYUSUNAN",
+  "title2": "DOKUMEN KAMPUNG",
+  "pill": "TINDAKAN TEPAT !",
+  "left": {
+   "head1": "YANG",
+   "head2": "DISELESAIKAN",
+   "items": [
+    {
+     "b": "Evaluasi",
+     "r": "capaian program tahun berjalan"
+    },
+    {
+     "b": "Rangkum",
+     "r": "hasil musyawarah warga"
+    },
+    {
+     "b": "Susun",
+     "r": "draf dokumen perencanaan"
+    }
+   ]
+  },
+  "right": {
+   "head1": "YANG",
+   "head2": "DIHINDARI",
+   "items": [
+    {
+     "b": "Tunda",
+     "r": "jadwal musyawarah warga"
+    },
+    {
+     "b": "Abaikan",
+     "r": "regulasi dana desa"
+    },
+    {
+     "b": "Lewati",
+     "r": "koordinasi kecamatan"
+    },
+    {
+     "b": "Tolak",
+     "r": "masukan pendamping"
+    }
+   ]
+  },
+  "banner1": "DOKUMEN TEPAT WAKTU",
+  "banner2": "KAMPUNG MAJU BERKELANJUTAN !"
+ },
+ "s5": {
+  "title": "SIAPKAN",
+  "pill": "DOKUMEN AKHIR",
+  "line2": "TAHUN SEKARANG",
+  "line3": "UNTUK KAMPUNG MAJU",
+  "label": "Siapkan:",
+  "items": [
+   "Data capaian program",
+   "Hasil musyawarah",
+   "Draf perencanaan",
+   "Laporan keuangan",
+   "Catatan koordinasi"
+  ],
+  "box1": "Gunakan generator naskah untuk percepat administrasi.",
+  "box2": "Hubungi WhatsApp admin untuk info generator naskah dinas",
+  "accent": "segera !"
+ },
+ "gaya": [
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "village office desk"
+  },
+  {
+   "q": "working on laptop"
+  },
+  {
+   "q": "village map document"
+  },
+  {
+   "q": "typing on keyboard"
+  },
+  {
+   "q": "printed village report"
+  }
+ ]
+}

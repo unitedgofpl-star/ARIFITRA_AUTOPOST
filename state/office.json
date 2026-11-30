@@ -1,8 +1,9 @@
 {
  "agents": {
   "sinta": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "done",
+   "text": "Menunggu persetujuan",
+   "at": "2026-12-01T05:03+09:00"
   },
   "bagas": {
    "state": "done",
@@ -21,7 +22,7 @@
   },
   "ratna": {
    "state": "done",
-   "text": "Naskah siap",
+   "text": "Menunggu persetujuan",
    "at": "2026-12-01T05:03+09:00"
   },
   "dewi": {
@@ -30,28 +31,28 @@
    "at": "2026-12-01T05:03+09:00"
   },
   "yoga": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-12-01T05:03+09:00"
   },
   "laras": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-12-01T05:03+09:00"
   },
   "fajar": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-12-01T05:03+09:00"
   },
   "maya": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-12-01T05:03+09:00"
   },
   "hendra": {
-   "state": "on",
-   "text": "Menulis caption",
+   "state": "done",
+   "text": "Caption siap",
    "at": "2026-12-01T05:03+09:00"
   },
   "putri": {
@@ -64,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "01/12 05:03",
+   "text": "Draf 1201-0503 siap: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun"
+  },
   {
    "at": "01/12 05:03",
    "text": "Produksi 1201-0503 dimulai"
@@ -179,13 +184,9 @@
   {
    "at": "30/11 06:57",
    "text": "Produksi 1130-0657 dimulai"
-  },
-  {
-   "at": "30/11 06:54",
-   "text": "Disetujui: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI → 30/11 06:54 WIT"
   }
  ],
- "updated": "2026-12-01T05:03:16+09:00",
+ "updated": "2026-12-01T05:03:21+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -286,6 +287,11 @@
    "id": "1201-0232",
    "topic": "Kunci Sahnya Surat Dinas: Memahami Perbedaan Atas Nama (a.n.) dan Untuk Beliau (u.b.)",
    "at": "2026-12-01T02:33+09:00"
+  },
+  {
+   "id": "1201-0503",
+   "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
+   "at": "2026-12-01T05:03+09:00"
   }
  ],
  "last_reply": "Sinta: Siap, Pak Arif! Hari ini Minggu, 29 November 2026. Saya Sinta dari Kantor Virtual ASN Go Digital lantai 2 siap membantu Bapak mengelola kalender konten, jam tayang, dan antrean terbit untuk Instagram, Threads, dan Facebook @arifitra_muhammad.\n\nSebagai pengingat, saya tidak bisa membuat, menjadwalkan, atau menerbitkan postingan sendiri. Jika Bapak ingin postingan dibuat atau dijadwalkan, cukup ketik format seperti ini:\nbuatkan postingan tentang <topik> besok jam 07.30\nNanti tim produksi yang akan mengerjakannya. Saya juga tidak bisa membuka internet, jadi jika butuh data atau regulasi terbaru, silakan tempelkan teks sumbernya di sini agar akurat dan aman dari salah sebut pasal atau nomor tahun.\n\nSilakan sampaikan instruksi atau materi apa yang ingin kita antrekan untuk pekan ini, Pak Arif!",
@@ -332,10 +338,10 @@
      },
      {
       "jam": "21:30",
-      "topik": "",
-      "status": "kosong",
+      "topik": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
+      "status": "draf",
       "folder": "",
-      "id": ""
+      "id": "1201-0503"
      }
     ]
    },
