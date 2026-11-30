@@ -1,59 +1,50 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "Terjadwal 30/11 14:34",
-   "at": "2026-11-30T14:34+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-11-30T14:33+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-12-01T02:32+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-11-30T14:33+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-12-01T02:32+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
-   "at": "2026-11-30T14:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
-   "at": "2026-11-30T14:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
-   "at": "2026-11-30T14:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "yoga": {
    "state": "idle",
-   "text": "Terkendala",
-   "at": "2026-11-30T14:34+09:00"
+   "text": "Siaga"
   },
   "laras": {
    "state": "idle",
-   "text": "Terkendala",
-   "at": "2026-11-30T14:34+09:00"
+   "text": "Siaga"
   },
   "fajar": {
    "state": "idle",
-   "text": "Terkendala",
-   "at": "2026-11-30T14:34+09:00"
+   "text": "Siaga"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-11-30T14:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-11-30T14:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "putri": {
    "state": "idle",
@@ -65,6 +56,10 @@
   }
  },
  "log": [
+  {
+   "at": "01/12 02:32",
+   "text": "Produksi 1201-0232 dimulai"
+  },
   {
    "at": "30/11 14:34",
    "text": "Disetujui: Strategi Pengelolaan BUMDes atau BUMKam yang Efektif untuk Pendapatan Asli Kampung → 30/11 14:34 WIT"
@@ -182,7 +177,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-30T15:00:44+09:00",
+ "updated": "2026-12-01T02:32:54+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -232,8 +227,10 @@
    "folder": "2026-11-30_1630_transparansi-pengelolaan-bumkam-untuk-ke",
    "publish_at": "2026-11-30T16:30:00+09:00",
    "topic": "Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung",
-   "status": "terjadwal",
-   "done": []
+   "status": "gagal sebagian",
+   "done": [
+    "threads"
+   ]
   }
  ],
  "drafts": [
@@ -243,5 +240,118 @@
    "at": "2026-11-30T07:00+09:00"
   }
  ],
- "last_reply": "Sinta: Siap, Pak Arif! Hari ini Minggu, 29 November 2026. Saya Sinta dari Kantor Virtual ASN Go Digital lantai 2 siap membantu Bapak mengelola kalender konten, jam tayang, dan antrean terbit untuk Instagram, Threads, dan Facebook @arifitra_muhammad.\n\nSebagai pengingat, saya tidak bisa membuat, menjadwalkan, atau menerbitkan postingan sendiri. Jika Bapak ingin postingan dibuat atau dijadwalkan, cukup ketik format seperti ini:\nbuatkan postingan tentang <topik> besok jam 07.30\nNanti tim produksi yang akan mengerjakannya. Saya juga tidak bisa membuka internet, jadi jika butuh data atau regulasi terbaru, silakan tempelkan teks sumbernya di sini agar akurat dan aman dari salah sebut pasal atau nomor tahun.\n\nSilakan sampaikan instruksi atau materi apa yang ingin kita antrekan untuk pekan ini, Pak Arif!"
+ "last_reply": "Sinta: Siap, Pak Arif! Hari ini Minggu, 29 November 2026. Saya Sinta dari Kantor Virtual ASN Go Digital lantai 2 siap membantu Bapak mengelola kalender konten, jam tayang, dan antrean terbit untuk Instagram, Threads, dan Facebook @arifitra_muhammad.\n\nSebagai pengingat, saya tidak bisa membuat, menjadwalkan, atau menerbitkan postingan sendiri. Jika Bapak ingin postingan dibuat atau dijadwalkan, cukup ketik format seperti ini:\nbuatkan postingan tentang <topik> besok jam 07.30\nNanti tim produksi yang akan mengerjakannya. Saya juga tidak bisa membuka internet, jadi jika butuh data atau regulasi terbaru, silakan tempelkan teks sumbernya di sini agar akurat dan aman dari salah sebut pasal atau nomor tahun.\n\nSilakan sampaikan instruksi atau materi apa yang ingin kita antrekan untuk pekan ini, Pak Arif!",
+ "jadwal": {
+  "hari": [
+   {
+    "tanggal": "2026-12-01",
+    "label": "Selasa, 1 Desember 2026",
+    "items": [
+     {
+      "jam": "08:00",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "11:00",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "13:30",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "16:30",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "19:30",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "21:30",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     }
+    ]
+   },
+   {
+    "tanggal": "2026-12-02",
+    "label": "Rabu, 2 Desember 2026",
+    "items": [
+     {
+      "jam": "08:00",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "11:00",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "13:30",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "16:30",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "19:30",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     },
+     {
+      "jam": "21:30",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
+      "id": ""
+     }
+    ]
+   }
+  ],
+  "autopilot": {
+   "aktif": true,
+   "mode": "otomatis",
+   "slot": [
+    "08:00",
+    "11:00",
+    "13:30",
+    "16:30",
+    "19:30",
+    "21:30"
+   ],
+   "produksi": "05:00"
+  }
+ }
 }
