@@ -1,0 +1,131 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office desk calendar",
+  "employee typing keyboard",
+  "stacked file folders",
+  "computer screen monitor",
+  "desk lamp paperwork"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "PANDUAN PRAKTIS",
+  "red": "TUNTASKAN SKP",
+  "navy": "AKHIR TAHUN",
+  "sub": "Panduan praktis merampungkan evaluasi kinerja dan Sasaran Kinerja Pegawai tanpa panik."
+ },
+ "s2": {
+  "title": "LANGKAH KINERJA:",
+  "pill": "PANDUAN PRAKTIS",
+  "pill2": "EVALUASI AKHIR TAHUN",
+  "lead": "Ikuti langkah sistematis ini untuk merampungkan evaluasi kinerja tanpa kendala.",
+  "label": "Di antaranya:",
+  "items": [
+   "Pahami kembali **target dan indikator** kinerja utama",
+   "Kumpulkan **bukti dukung** pelaksanaan tugas harian",
+   "Lakukan **koordinasi berkala** dengan atasan langsung",
+   "Manfaatkan **aplikasi e-kinerja** instansi daerah",
+   "Periksa kesesuaian **rencana aksi** dan realisasi"
+  ],
+  "note": "Pastikan seluruh dokumen tersusun rapi sebelum batas waktu penutupan."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA:",
+  "line2": "EVALUASI KINERJA",
+  "line3": "MENJELANG AKHIR TAHUN",
+  "lead": "Berikan perhatian penuh pada aspek krusial berikut agar penilaian objektif.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Target dan indikator utama",
+   "Dokumen eviden harian",
+   "Koordinasi atasan langsung",
+   "Pengunggahan e-kinerja",
+   "Kesesuaian rencana aksi"
+  ],
+  "note": "Kunci keberhasilan terletak pada ketelitian memeriksa data dukung."
+ },
+ "s4": {
+  "title1": "STRATEGI PENILAIAN",
+  "title2": "KEDISIPLINAN KERJA",
+  "pill": "HASIL MAKSIMAL!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PERSIAPAN",
+   "items": [
+    {
+     "b": "Pahami",
+     "r": "target kinerja utama"
+    },
+    {
+     "b": "Kumpulkan",
+     "r": "bukti dukung valid"
+    },
+    {
+     "b": "Koordinasi",
+     "r": "dengan atasan langsung"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PELAKSANAAN",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "aplikasi e-kinerja"
+    },
+    {
+     "b": "Periksa",
+     "r": "kesesuaian realisasi"
+    },
+    {
+     "b": "Tuntaskan",
+     "r": "target administrasi"
+    }
+   ]
+  },
+  "banner1": "Evaluasi kinerja tepat waktu",
+  "banner2": "Hindari kepanikan akhir tahun!"
+ },
+ "s5": {
+  "title": "PENUTUP",
+  "pill": "SIAPKAN DIRI",
+  "line2": "HADAPI EVALUASI",
+  "line3": "KINERJA TAHUN INI",
+  "label": "Siapkan:",
+  "items": [
+   "Dokumen Sasaran Kinerja Pegawai",
+   "Bukti dukung atau eviden",
+   "Catatan realisasi kerja",
+   "Koordinasi dengan atasan",
+   "Komitmen disiplin kerja"
+  ],
+  "box1": "Pastikan seluruh target terselesaikan dengan baik",
+  "box2": "capai hasil penilaian kinerja yang objektif demi",
+  "accent": "KARIER GEMILANG!"
+ },
+ "gaya": [
+  2,
+  1,
+  2,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office desk calendar"
+  },
+  {
+   "q": "employee typing keyboard"
+  },
+  {
+   "q": "stacked file folders"
+  },
+  {
+   "q": "computer screen monitor"
+  },
+  {
+   "q": "desk lamp paperwork"
+  }
+ ]
+}
