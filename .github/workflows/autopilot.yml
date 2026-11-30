@@ -1,0 +1,45 @@
+name: Autopilot Konten
+
+# Dibangunkan Robot Posting sekali sehari (jam produksi) atau dari Telegram: /autopilot jalan
+on:
+  workflow_dispatch:
+    inputs:
+      paksa:
+        description: "1 = isi slot kosong sekarang"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+
+jobs:
+  autopilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Siapkan git
+        run: |
+          git config user.name "kantor-asn-go-digital"
+          git config user.email "kantor-asn-go-digital@users.noreply.github.com"
+      - name: Buat konten harian
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_ID: ${{ secrets.TELEGRAM_OWNER_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          CLAUDE_MODEL_BIG: ${{ vars.CLAUDE_MODEL_BIG }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          PAGES_URL: ${{ vars.PAGES_URL }}
+        run: python bot/autopilot.py jalan "${{ github.event.inputs.paksa }}"
