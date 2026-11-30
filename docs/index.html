@@ -25,6 +25,10 @@ code{background:#f1f3f7;border-radius:5px;padding:1px 5px;font-size:12.5px}
 .btns{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .btns button{min-height:40px;padding:6px 12px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font:inherit;font-weight:800;cursor:pointer}
 #sel{font-size:14px}
+.tabs{float:right}.tabs button{font:inherit;font-size:12px;font-weight:800;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:2px 10px;margin-left:4px;cursor:pointer;min-height:28px}.tabs .on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.jam{font-weight:900;font-size:15px;color:var(--navy);margin-right:8px}.st{font-size:10.5px;font-weight:900;border-radius:99px;padding:1px 8px;margin-left:6px;color:#fff;white-space:nowrap}
+.st.terbit{background:#22b34c}.st.sebagian{background:#ff8a1f}.st.gagal{background:#d8232a}.st.terjadwal{background:var(--yel);color:var(--navy)}.st.draf{background:#7fa0d8}.st.kosong{background:#c3c9d6}
+#jadwal li{display:flex;align-items:baseline;gap:2px}#jadwal li .tp{flex:1}
 @media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}#o3{height:72vh}}
 </style>
 </head>
@@ -37,10 +41,11 @@ code{background:#f1f3f7;border-radius:5px;padding:1px 5px;font-size:12.5px}
   </section>
   <aside>
     <div class="card" id="selCard" hidden><h2 id="selName"></h2><div id="sel"></div></div>
+    <div class="card"><h2>Jadwal posting <span class="tabs"><button data-d="0" class="on">Hari ini</button><button data-d="1">Besok</button></span></h2><div class="t" id="apst"></div><ul id="jadwal"><li class="t">Memuat…</li></ul></div>
     <div class="card"><h2>Aktivitas terbaru</h2><ul id="log"><li class="t">Belum ada aktivitas.</li></ul></div>
     <div class="card"><h2>Draf menunggu persetujuan</h2><ul id="drafts"><li class="t">Tidak ada.</li></ul></div>
     <div class="card"><h2>Antrean terbit</h2><ul id="queue"><li class="t">Kosong.</li></ul></div>
-    <div class="card"><h2>Perintah dari Telegram</h2><ul><li><code>/produksi desa topik</code></li><li><code>/setuju ID</code> · <code>/revisi ID ...</code></li><li><code>/tugas hendra ...</code></li><li><code>/surat brief</code> · kirim PDF/Word/foto surat untuk dibalas</li><li><code>/antrean</code> · <code>/kantor</code></li></ul></div>
+    <div class="card"><h2>Perintah dari Telegram</h2><ul><li><code>/jadwal</code> · <code>/autopilot</code></li><li><code>/produksi desa topik</code></li><li><code>/setuju ID</code> · <code>/revisi ID ...</code></li><li><code>/tugas hendra ...</code></li><li><code>/surat brief</code> · kirim PDF/Word/foto surat untuk dibalas</li><li><code>/antrean</code> · <code>/kantor</code></li></ul></div>
   </aside>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -70,6 +75,16 @@ async function load(){
   li('#queue',(data.queue||[]).slice().reverse().slice(0,10),(x,it)=>{x.append(span('t',(it.publish_at||'').slice(0,16).replace('T',' ')),document.createTextNode(it.topic||it.folder),span('pill',it.status))},'Kosong.');
   $('#live').innerHTML='<i></i>';$('#live').append('Diperbarui '+(data.updated||'').slice(11,16)+' WIT');
 }
+let hariIdx=0;const STL={terbit:'Terbit',sebagian:'Sebagian',gagal:'Gagal',terjadwal:'Terjadwal',draf:'Draf',kosong:'Slot kosong'};
+document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;hariIdx=+b.dataset.d;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));showJadwal()};
+async function statusTerbaru(){ // status posting yang sudah lewat jam tayang dibaca langsung dari catatan Robot Posting
+  const now=new Date();for(const d of (data.jadwal||{}).hari||[])for(const it of d.items){if(it.status!=='terjadwal'||!it.folder)continue;const t=new Date(d.tanggal+'T'+it.jam+':00+09:00');if(t>now)continue;
+    try{const r=await fetch(`https://raw.githubusercontent.com/${repo}/main/queue/${encodeURIComponent(it.folder)}/status.json?t=${Date.now()}`,{cache:'no-store'});if(!r.ok)continue;const st=await r.json(),v=Object.values(st),ok=v.filter(x=>x.id).length,er=v.filter(x=>x.error).length;it.status=ok&&!er?'terbit':ok?'sebagian':er?'gagal':it.status}catch(e){}}}
+function showJadwal(){const J=data.jadwal||{},d=(J.hari||[])[hariIdx];const a=J.autopilot;
+  $('#apst').textContent=a?`Autopilot ${a.aktif?'aktif':'mati'} · ${a.slot.length} posting/hari · mode ${a.mode} · produksi ${a.produksi} WIT`+(d?' · '+d.label:''):'Autopilot belum dipasang.';
+  li('#jadwal',d&&d.items,(x,it)=>{const tp=span('tp',it.topik||'Dibuat otomatis pukul '+((a||{}).produksi||'05:00'));x.append(span('jam',it.jam),tp,span('st '+it.status,STL[it.status]||it.status))},'Belum ada jadwal.');
+  if(o3&&o3.jadwal)o3.jadwal(((J.hari||[])[0])||null)}
+const _load=load;load=async function(){await _load();if(!data.jadwal)return showJadwal();await statusTerbaru();showJadwal()};
 load();setInterval(load,30000);
 }
 </script>

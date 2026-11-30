@@ -27,7 +27,7 @@ Dalam beberapa menit, bot mengirim 5 slide, caption IG/Threads/FB, dan catatan c
 
 Bot hanya menjawab Anda (dikunci ke `TELEGRAM_OWNER_ID`).
 
-**Kecepatan respons:** bot berjalan di GitHub Actions dalam putaran sekitar 5 menit yang disambung terus-menerus. Biasanya bot menjawab dalam hitungan detik. Pada pergantian putaran atau saat GitHub sedang padat, jawaban bisa tertunda beberapa menit. Pesan tidak hilang; pesan itu diproses di putaran berikutnya.
+**Kecepatan respons:** Cloudflare langsung membalas "Diterima", lalu membangunkan tim di GitHub. Balasan sebenarnya datang ±1 menit kemudian; produksi carousel 2–4 menit.
 
 ## Cara 2: dari Kantor ASN Go Digital (Claude)
 
@@ -98,7 +98,7 @@ Buka **Actions → Robot Posting → Run workflow**, isi `dry_run = 1`. Log akan
 ### 7. Bot Telegram
 1. Di Telegram, chat **@BotFather**, kirim `/newbot`, lalu beri nama misalnya "Kantor ASN Go Digital". Salin token bot.
 2. Simpan sebagai secret `TELEGRAM_BOT_TOKEN`.
-3. Jalankan **Actions → Bot Telegram Kantor → Run workflow**, lalu kirim pesan apa saja ke bot Anda. Bot membalas dengan **Chat ID** Anda.
+3. Lanjutkan ke langkah 7b (bel pintu Cloudflare). Di sana bot akan memberi tahu **Chat ID** Anda.
 4. Simpan angka itu sebagai secret `TELEGRAM_OWNER_ID`. Mulai saat itu bot hanya melayani Anda.
 5. (Opsional) Di BotFather, gunakan `/setcommands` untuk menempelkan daftar perintah supaya muncul sebagai menu:
 ```
@@ -112,6 +112,23 @@ tugas - Perintah satu karyawan
 kantor - Status tim + kantor 3D
 bantuan - Daftar perintah
 ```
+
+### 7b. Bel pintu Cloudflare (WAJIB — membuat bot langsung merespons)
+Jadwal otomatis GitHub sering tidak menyala, jadi bot dibangunkan oleh Cloudflare Workers (gratis) setiap kali Anda mengirim pesan. Cloudflare juga menjalankan Robot Posting tiap 15 menit.
+
+1. **Token GitHub untuk Cloudflare:** GitHub → foto profil → Settings → Developer settings → Fine-grained tokens → Generate new token. Repository access: *Only select* → `ARIFITRA_AUTOPOST`. Permissions → Repository → **Actions: Read and write**. Generate, lalu salin.
+2. **Buat Worker:** daftar gratis di dash.cloudflare.com → **Workers & Pages → Create → Worker** (Hello World) → beri nama `kantor-asn` → Deploy → **Edit code** → hapus semua, tempel isi `cloudflare/worker.js` → **Deploy**.
+3. **Isi variabel:** Worker → **Settings → Variables and Secrets → Add**:
+   - `BOT_TOKEN` (Secret) = token bot Telegram
+   - `GH_TOKEN` (Secret) = token GitHub dari langkah 1
+   - `HOOK_KEY` (Secret) = kata acak bebas (huruf/angka), mis. `kantorarif2026`
+   - `REPO` (Text) = `unitedgofpl-star/ARIFITRA_AUTOPOST`
+4. **Jadwal posting:** Worker → **Settings → Triggers → Cron Triggers → Add** → `*/15 * * * *`.
+5. **Pasang webhook:** buka alamat ini di browser (ganti 3 bagian berhuruf kapital):
+   `https://api.telegram.org/botTOKEN_BOT/setWebhook?url=https://kantor-asn.NAMA_AKUN.workers.dev/telegram&secret_token=HOOK_KEY`
+   Harus muncul `"ok":true` dan `Webhook was set`. Alamat workers.dev yang tepat terlihat di halaman Worker Anda.
+6. Kirim `halo` ke bot. Bot langsung membalas dengan **Chat ID**. Tambahkan `OWNER_ID` (Text) di Cloudflare dengan angka itu, dan pastikan secret `TELEGRAM_OWNER_ID` di GitHub berisi angka yang sama.
+7. Uji: kirim `/kantor`. Bot langsung membalas "⏳ Diterima", lalu status tim datang ±1 menit kemudian.
 
 ### 8. Otak tim (pilih salah satu)
 - **Claude (disarankan, sama dengan kantor di Claude):** buat API key di console.anthropic.com, isi saldo, lalu simpan sebagai secret `ANTHROPIC_API_KEY`. Pemakaian API ditagih terpisah dari langganan Claude Anda, per pemakaian. Pantau pengeluarannya di console dan pasang batas belanja bulanan. Model bisa diatur lewat variabel repo `CLAUDE_MODEL` (default `claude-sonnet-5-5`). Untuk tugas ringan, isi `claude-haiku-5-5` supaya lebih hemat.
@@ -134,3 +151,22 @@ bantuan - Daftar perintah
 
 ## Rambu konten
 Akun ini milik ASN. Robot hanya menerbitkan apa yang sudah Anda setujui di kantor virtual. Tetap jaga netralitas politik, jangan memakai data internal dinas, dan pastikan setiap nomor peraturan sudah dicek ke JDIH sebelum folder diunggah.
+
+## Ayu — Sekretaris Naskah Dinas
+- `/surat brief` → draf naskah dinas (Word + PDF) sesuai Permendagri 1/2023. Kode klasifikasi dipilih dari 2.988 kode Permendagri 83/2022 (`bot/kka.json`, sama dengan Generator Naskah Dinas).
+- Kirim surat masuk (PDF, .docx, atau foto) → Ayu membaca dan menyusun surat balasan. Arahan boleh ditulis di keterangan berkas.
+- `/kop` → atur kop & penandatangan. Tercepat: di Generator Naskah Dinas, **Instansi & Kop → Ekspor profil (.json)**, lalu kirim file .json itu ke bot.
+- Surat yang dikirim tidak disimpan di repo. Kop disimpan terenkripsi (`state/kop.enc`) dengan `HOOK_KEY`.
+- Untuk surat dinas, gunakan `ANTHROPIC_API_KEY` (Claude API), bukan Gemini gratis.
+
+
+## 8. Autopilot: 6 carousel per hari
+
+- Setiap hari pukul **05:00 WIT** Robot Posting membangunkan workflow **Autopilot Konten**
+  (`.github/workflows/autopilot.yml`). Tim membuat 6 carousel untuk jam tayang
+  08:00 · 11:00 · 13:30 · 16:30 · 19:30 · 21:30 WIT, dengan pilar Desa/Kampung dan AI untuk ASN bergantian.
+  2 dari 6 posting menyisipkan promosi produk.
+- Mode **otomatis** (bawaan): konten langsung terjadwal dan sampulnya dikirim ke Telegram dengan tombol *Batalkan*.
+  Mode **tinjau**: draf menunggu tombol *Setujui*.
+- Telegram: `/jadwal`, `/autopilot`, `/autopilot on|off|otomatis|tinjau|jalan`, `/autopilot jam 08:00 12:00 …`, `/autopilot produksi 05:00`.
+- Jadwal tampil di papan LED Kantor 3D (GitHub Pages) dan di panel "Jadwal posting".

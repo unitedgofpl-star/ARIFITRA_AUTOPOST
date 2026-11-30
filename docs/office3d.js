@@ -104,7 +104,7 @@ window.makeOffice3D = function (host, AGENTS, opt) {
   function board(w, h, draw, x, y, z, ry) { const me = B(w, h, 0.06, sign(Math.round(w * 128), Math.round(h * 128), draw), x, y, z); me.rotation.y = ry || 0; me.castShadow = false; return me; }
   const navyTxt = (c, w, h, lines, bg) => { c.fillStyle = bg || '#ffffff'; c.fillRect(0, 0, w, h); c.strokeStyle = '#b9c1d1'; c.lineWidth = 10; c.strokeRect(0, 0, w, h); c.fillStyle = '#0d2b66'; c.textAlign = 'center'; c.textBaseline = 'middle'; lines.forEach((l, i) => { c.font = font(i ? 700 : 900, i ? h * 0.13 : h * 0.18); c.fillText(l, w / 2, h * (0.25 + i * 0.22)); }); };
 
-  board(4.2, 1.5, (c, w, h) => navyTxt(c, w, h, ['PILAR KONTEN', 'Regulasi Desa/Kampung', 'AI untuk ASN', 'Target: 1 carousel/hari']), -2, 1.55, -10.17);
+  board(4.2, 1.5, (c, w, h) => navyTxt(c, w, h, ['PILAR KONTEN', 'Regulasi Desa/Kampung', 'AI untuk ASN', 'Target: 6 carousel/hari']), -2, 1.55, -10.17);
   board(2.4, 1.2, (c, w, h) => { c.fillStyle = '#fff'; c.fillRect(0, 0, w, h); ['#0d2b66', '#ffc52a', '#d8232a', '#13843f'].forEach((k, i) => { c.fillStyle = k; c.fillRect(30 + i * (w - 60) / 4, 40, (w - 60) / 4 - 14, h - 80); }); }, 9.5, 1.5, -10.17);
   B(2.4, 2.1, 0.45, M(0x6b4a2c), -18, 1.05, -9.75);
   for (let i = 0; i < 3; i++) B(2.2, 0.05, 0.4, M(0x8a5f37), -18, 0.5 + i * 0.6, -9.7);
@@ -114,8 +114,33 @@ window.makeOffice3D = function (host, AGENTS, opt) {
   const tbl = C(1, 1, 0.1, M(0x9c6c40), 16.5, 0.85, -5); tbl.scale.set(2.2, 1, 1.15); C(0.18, 0.28, 0.8, M(0x6b4a2c), 16.5, 0.4, -5);
   for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2, cx = 16.5 + Math.cos(a) * 2.9, cz = -5 + Math.sin(a) * 1.75, g = new T.Group(); g.position.set(cx, 0, cz); g.rotation.y = -a - Math.PI / 2; S.add(g); chair(0, 0, 0x0d2b66, g); }
   plant(19.3, -9.2); plant(-19.2, -1.0); plant(5.2, -0.9, 0.8); plant(12.3, 9.2, 0.9); plant(-10.8, 9.2, 0.8);
-  const scr = new T.MeshBasicMaterial({ map: tex(640, 256, (c, w, h) => { c.fillStyle = '#0b1736'; c.fillRect(0, 0, w, h); const t = [['INSTAGRAM', '#e1306c'], ['THREADS', '#ffffff'], ['FACEBOOK', '#1877f2']]; t.forEach(([n, k], i) => { const x = 20 + i * 205; c.fillStyle = '#16244d'; c.fillRect(x, 40, 190, 176); c.fillStyle = k; c.fillRect(x, 40, 190, 10); c.font = font(900, 26); c.fillStyle = '#fff'; c.textAlign = 'center'; c.fillText(n, x + 95, 100); c.fillStyle = '#ffc52a'; c.font = font(800, 20); c.fillText('@arifitra_muhammad', x + 95, 150); c.fillStyle = '#7fa0d8'; c.fillRect(x + 30, 175, 130, 10); }); c.fillStyle = '#ffc52a'; c.font = font(900, 22); c.textAlign = 'left'; c.fillText('PUSAT KOMANDO MEDIA SOSIAL', 20, 28); }) });
+  /* layar TV lobi = papan jadwal posting (diperbarui dari Telegram/bot) */
+  const tvCv = document.createElement('canvas'); tvCv.width = 1400; tvCv.height = 545;
+  const tvTex = new T.CanvasTexture(tvCv); tvTex.encoding = T.sRGBEncoding; tvTex.anisotropy = 4;
+  const scr = new T.MeshBasicMaterial({ map: tvTex });
+  const ST = { terbit: ['#22b34c', 'TERBIT'], sebagian: ['#ff8a1f', 'SEBAGIAN'], gagal: ['#d8232a', 'GAGAL'], terjadwal: ['#ffc52a', 'TERJADWAL'], draf: ['#7fa0d8', 'DRAF'], kosong: ['#3a4a75', 'KOSONG'] };
+  function drawTV(d) {
+    const c = tvCv.getContext('2d'), w = tvCv.width, h = tvCv.height;
+    c.fillStyle = '#0b1736'; c.fillRect(0, 0, w, h); c.fillStyle = '#ffc52a'; c.fillRect(0, 0, w, 8);
+    c.textBaseline = 'top'; c.textAlign = 'left'; c.fillStyle = '#ffc52a'; c.font = font(900, 44); c.fillText('JADWAL POSTING', 30, 26);
+    const lw = c.measureText('JADWAL POSTING').width; c.fillStyle = '#c9d4ef'; c.font = font(700, 30); c.fillText(d && d.label ? d.label + ' · WIT' : 'Menunggu data dari bot…', 30 + lw + 28, 36);
+    const it = (d && d.items) || [], cols = it.length > 4 ? 2 : 1, rows = Math.max(1, Math.ceil(it.length / cols)), cw = (w - 60 - (cols - 1) * 20) / cols, rh = Math.min(150, (h - 104) / rows);
+    const wrap = (t, mw, max) => { const out = []; let line = ''; for (const wd of String(t || '').split(' ')) { const tt = line ? line + ' ' + wd : wd; if (c.measureText(tt).width > mw && line) { out.push(line); line = wd; if (out.length === max) break; } else line = tt; } if (out.length < max && line) out.push(line); if (out.length === max && c.measureText(out[max - 1]).width > mw) out[max - 1] = out[max - 1].slice(0, 28) + '…'; return out; };
+    it.forEach((x, i) => {
+      const col = Math.floor(i / rows), r = i % rows, X = 30 + col * (cw + 20), Y = 96 + r * rh, sc = ST[x.status] || ST.kosong, f = rh / 150;
+      c.fillStyle = x.status === 'kosong' ? '#111f45' : '#16244d'; c.fillRect(X, Y, cw, rh - 12); c.fillStyle = sc[0]; c.fillRect(X, Y, 12, rh - 12);
+      c.fillStyle = '#fff'; c.font = font(900, 50 * f); c.fillText(x.jam, X + 28, Y + 16 * f);
+      c.fillStyle = sc[0]; c.font = font(900, 21 * f); c.fillText(sc[1], X + 30, Y + 78 * f);
+      c.fillStyle = x.status === 'kosong' ? '#7f8db3' : '#ffffff'; c.font = font(800, 29 * f);
+      wrap(x.topik || 'Dibuat otomatis pagi ini', cw - 215 * f, 3).forEach((l, k) => c.fillText(l, X + 200 * f, Y + 14 * f + k * 37 * f));
+    });
+    tvTex.needsUpdate = true;
+  }
+  drawTV(null);
   B(0.2, 2.2, 0.2, M(0x2b3245), -2, 1.1, 0.25); const tv = B(5.4, 2.1, 0.1, scr, -2, 1.55, 0.18); tv.castShadow = false;
+  /* papan LED jadwal di atas dinding belakang — terbaca dari pandangan awal */
+  B(14.9, 5.95, 0.25, M(0x1b2233), 0, 7.1, -10.55); const led = B(14.4, 5.6, 0.06, scr, 0, 7.1, -10.4); led.castShadow = false;
+  C(0.12, 0.12, 4.4, M(0x8f99ab), -6.2, 3.0, -10.6); C(0.12, 0.12, 4.4, M(0x8f99ab), 6.2, 3.0, -10.6);
   board(2.6, 1.2, (c, w, h) => navyTxt(c, w, h, ['lynk.id/asngodigital', 'Generator Naskah Dinas', 'Simulasi CAT CPNS']), 9.5, 1.5, 0.15);
   B(4.6, 0.95, 0.75, M(0xcfd6e2), 15.5, 0.48, 0.55); B(4.6, 0.06, 0.8, M(0x8f99ab), 15.5, 0.98, 0.55);
   B(0.4, 0.5, 0.4, M(0x22262f), 14.2, 1.26, 0.5); B(0.3, 0.4, 0.3, M(0xdfe8f5), 15.0, 1.21, 0.5); C(0.12, 0.12, 0.5, M(0x9bd3ff, { transparent: true, opacity: 0.6 }), 15.0, 1.65, 0.5);
@@ -381,6 +406,7 @@ window.makeOffice3D = function (host, AGENTS, opt) {
       A.kb.emissive.setHex(state === 'on' ? 0x2a6bd8 : 0x000000); A.kb.emissiveIntensity = 0.8;
       A.ringM.color.setHex(state === 'done' ? 0x22b34c : 0xffc52a);
     },
+    jadwal(d) { drawTV(d); },
     view(which) { if (which === 'home') home(); else if (which === 'top') { th = 0; ph = 0.3; rad = fitRad() * 0.95; } else if (which === 'in') rad = Math.max(14, rad * 0.8); else if (which === 'out') rad = Math.min(100, rad * 1.25); place(); }
   };
 };

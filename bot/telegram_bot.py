@@ -32,6 +32,7 @@ TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 OWNER = os.environ.get("TELEGRAM_OWNER_ID", "").strip()
 RUN_SECONDS = int(os.environ.get("RUN_SECONDS", "280"))
 REPO = os.environ.get("GITHUB_REPOSITORY", "pemilik/repo")
+APP_URL = os.environ.get("NASKAH_APP_URL", "").strip()
 PAGES = os.environ.get("PAGES_URL", "").strip() or f"https://{REPO.split('/')[0].lower()}.github.io/{REPO.split('/')[-1]}/"
 DRAFTS, QUEUE, STATE = ROOT / "drafts", ROOT / "queue", ROOT / "state"
 WIT = brain.WIT
@@ -72,6 +73,7 @@ def send(text, kb=None, chat=None, rk=None):
     chunks = [text[i:i + 3900] for i in range(0, len(text), 3900)]
     for i, c in enumerate(chunks):
         p = {"chat_id": chat, "text": c, "disable_web_page_preview": True}
+        kb = [r for r in (kb or []) if r]
         if kb and i == len(chunks) - 1:
             p["reply_markup"] = {"inline_keyboard": kb}
         elif rk and i == len(chunks) - 1:
@@ -88,6 +90,13 @@ def send_album(paths, caption):
             m["caption"] = caption[:1000]
         media.append(m)
     tg("sendMediaGroup", {"chat_id": OWNER, "media": json.dumps(media)}, files, timeout=120)
+
+
+def send_photo(path, caption="", kb=None):
+    params = {"chat_id": OWNER, "caption": caption[:1000]}
+    if kb:
+        params["reply_markup"] = json.dumps({"inline_keyboard": [r for r in kb if r]})
+    return tg("sendPhoto", params, files={"photo": (Path(path).name, Path(path).read_bytes(), "image/jpeg")})
 
 
 def send_doc(name, data, ctype, caption=""):
@@ -149,6 +158,11 @@ def flush(msg="Status kantor"):
             a.update(state="idle", text="Siaga")
     q, dr = listing()
     office.update({"updated": now_wit().isoformat(timespec="seconds"), "queue": q[-20:], "drafts": dr})
+    try:
+        import autopilot
+        office["jadwal"] = autopilot.jadwal_data()
+    except Exception as e:  # noqa: BLE001
+        print("jadwal:", e)
     STATE.mkdir(exist_ok=True)
     OFFICE_P.write_text(json.dumps(office, indent=1, ensure_ascii=False), encoding="utf-8")
     dirty = False
@@ -385,7 +399,7 @@ def present(did):
              [{"text": "Buang draf", "callback_data": f"del:{did}"}]])
 
 
-def produce(args, bahan, photo, when=None):
+def produce(args, bahan, photo, when=None, auto=False):
     pilar, produk, words = "auto", "auto", []
     for i, w in enumerate(args.split()):
         lw = w.lower()
@@ -405,7 +419,8 @@ def produce(args, bahan, photo, when=None):
         d = DRAFTS / did
     for a in brain.AGENTS:
         office["agents"][a] = {"state": "idle", "text": "Siaga"}
-    send(f"Rapat produksi dimulai (draf {did}). Bagas & Nadia meriset{' dari bahan Anda' if bahan else ''}…")
+    if not auto:
+        send(f"Rapat produksi dimulai (draf {did}). Bagas & Nadia meriset{' dari bahan Anda' if bahan else ''}…")
     setag(["bagas", "nadia"], "on", "Meriset topik"); log(f"Produksi {did} dimulai"); flush("Produksi dimulai")
     res = brain.research(pilar, ide, bahan)
     setag(["bagas", "nadia"], "done", "Riset selesai"); setag(["rizky", "ratna"], "on", "Menulis naskah"); flush("Riset selesai")
@@ -422,7 +437,9 @@ def produce(args, bahan, photo, when=None):
     (d / "meta.json").write_text(json.dumps({"topik": res.get("topik", ""), "pilar": deck.get("pilar"), "produk": produk, "at": now_wit().isoformat(timespec="minutes"), "jadwal": when.isoformat(timespec="minutes") if when else ""}, ensure_ascii=False), encoding="utf-8")
     setag(["yoga", "laras", "fajar", "hendra", "maya"], "done", "Caption siap"); setag(["ratna", "sinta"], "done", "Menunggu persetujuan")
     log(f"Draf {did} siap: {res.get('topik', '')}"); flush(f"Draf {did}")
-    present(did)
+    if not auto:
+        present(did)
+    return did
 
 
 def revise(did, instr):
@@ -442,7 +459,7 @@ def revise(did, instr):
     present(did)
 
 
-def approve(did, when=None):
+def approve(did, when=None, quiet=False):
     d = draft_dir(did)
     meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
     caps = json.loads((d / "caps.json").read_text(encoding="utf-8"))
@@ -459,7 +476,9 @@ def approve(did, when=None):
     shutil.rmtree(d)
     setag(["sinta"], "done", f"Terjadwal {when.strftime('%d/%m %H:%M')}"); log(f"Disetujui: {meta.get('topik', '')} → {when.strftime('%d/%m %H:%M')} WIT")
     flush(f"Jadwalkan {folder.name}")
-    send(f"Masuk antrean terbit: {brain.tgl(when, True)} WIT\nFolder: {folder.name}\nBatalkan sebelum tayang: /batal {folder.name}")
+    if not quiet:
+        send(f"Masuk antrean terbit: {brain.tgl(when, True)} WIT\nFolder: {folder.name}\nBatalkan sebelum tayang: /batal {folder.name}")
+    return folder
 
 
 def parse_when(parts):
@@ -471,6 +490,16 @@ def parse_when(parts):
         return datetime.strptime(m.group(1), "%Y-%m-%d").replace(hour=int(m.group(2)), minute=int(m.group(3)), tzinfo=WIT)
     m = re.search(r"(\d{1,2})[.:](\d{2})", txt)
     return next_slot(m.group(0)) if m else None
+
+
+def dispatch(workflow, inputs=None):
+    tok = os.environ.get("GITHUB_TOKEN", "").strip()
+    if not tok:
+        raise RuntimeError("GITHUB_TOKEN tidak tersedia")
+    req = urllib.request.Request(f"https://api.github.com/repos/{REPO}/actions/workflows/{workflow}/dispatches",
+                                 data=json.dumps({"ref": "main", "inputs": inputs or {}}).encode(), method="POST",
+                                 headers={"authorization": f"Bearer {tok}", "accept": "application/vnd.github+json", "content-type": "application/json"})
+    urllib.request.urlopen(req, timeout=30)
 
 
 def run_publish(manual=False):
@@ -494,6 +523,8 @@ def run_publish(manual=False):
 COMMANDS = [
     ("menu", "Tampilkan menu tombol"),
     ("produksi", "Buat carousel: /produksi desa|ai topik"),
+    ("jadwal", "Jadwal posting hari ini & besok"),
+    ("autopilot", "Atur 6 posting otomatis/hari"),
     ("antrean", "Lihat draf & jadwal terbit"),
     ("setuju", "Setujui draf: /setuju ID [jam]"),
     ("revisi", "Revisi draf: /revisi ID instruksi"),
@@ -503,6 +534,7 @@ COMMANDS = [
     ("surat", "Ayu: buat naskah dinas dari brief"),
     ("balas", "Ayu: balas surat (kirim PDF/Word/foto)"),
     ("kop", "Atur kop & penandatangan surat"),
+    ("aplikasi", "Buka Generator Naskah Dinas di Telegram"),
     ("tugas", "Perintah karyawan: /tugas nama pesan"),
     ("tim", "Daftar karyawan & keahliannya"),
     ("kantor", "Status tim + buka Kantor 3D"),
@@ -511,13 +543,14 @@ COMMANDS = [
 
 BTN = {
     "🎨 Carousel Desa": "prod_desa", "🤖 Carousel AI": "prod_ai",
-    "💡 Ide Konten": "ide", "📋 Antrean": "antrean",
+    "💡 Ide Konten": "ide", "📋 Antrean": "antrean", "🗓 Jadwal": "jadwal", "🤖 Autopilot": "autopilot",
     "🚀 Terbitkan": "terbitkan", "🏢 Status Kantor": "kantor",
     "💰 Promo Produk": "promo", "📈 Strategi Growth": "growth",
     "👥 Tim": "tim", "❓ Bantuan": "bantuan",
-    "📝 Naskah Dinas": "surat", "📨 Balas Surat": "balas",
+    "📝 Naskah Dinas": "surat", "📨 Balas Surat": "balas", "📄 Generator Naskah": "aplikasi",
 }
-KEYBOARD = {"keyboard": [["📝 Naskah Dinas", "📨 Balas Surat"], ["🎨 Carousel Desa", "🤖 Carousel AI"], ["💡 Ide Konten", "📋 Antrean"],
+APP_BTN = {"text": "📄 Generator Naskah", "web_app": {"url": APP_URL}} if APP_URL.startswith("https://") else "📄 Generator Naskah"
+KEYBOARD = {"keyboard": [["📝 Naskah Dinas", "📨 Balas Surat"], [APP_BTN], ["🗓 Jadwal", "🤖 Autopilot"], ["🎨 Carousel Desa", "🤖 Carousel AI"], ["💡 Ide Konten", "📋 Antrean"],
                          ["🚀 Terbitkan", "🏢 Status Kantor"], ["💰 Promo Produk", "📈 Strategi Growth"],
                          ["👥 Tim", "❓ Bantuan"]],
             "resize_keyboard": True, "is_persistent": True, "input_field_placeholder": "Ketik perintah atau pilih tombol…"}
@@ -536,9 +569,20 @@ def show_menu():
     send("Pintasan cepat:", kb=[
         [{"text": "🎨 Carousel Desa", "callback_data": "m:prod_desa"}, {"text": "🤖 Carousel AI", "callback_data": "m:prod_ai"}],
         [{"text": "📝 Naskah Dinas", "callback_data": "m:surat"}, {"text": "📨 Balas Surat", "callback_data": "m:balas"}],
+        ([{"text": "📄 Buka Generator Naskah Dinas", "web_app": {"url": APP_URL}}] if APP_URL.startswith("https://") else []),
+        [{"text": "🗓 Jadwal", "callback_data": "m:jadwal"}, {"text": "🤖 Autopilot", "callback_data": "m:autopilot"}],
         [{"text": "📋 Antrean", "callback_data": "m:antrean"}, {"text": "🚀 Terbitkan", "callback_data": "m:terbitkan"}],
         [{"text": "💡 Ide Konten", "callback_data": "m:ide"}, {"text": "👥 Tim", "callback_data": "m:tim"}],
         [{"text": "🏢 Buka Kantor 3D", "url": PAGES}]])
+
+
+def buka_aplikasi():
+    if not APP_URL.startswith("https://"):
+        return send("Generator Naskah Dinas belum dipasang. Unggah aplikasinya ke hosting HTTPS (mis. Cloudflare Pages), "
+                    "lalu isi alamatnya di GitHub: Settings → Secrets and variables → Actions → tab Variables → NASKAH_APP_URL.")
+    send("📄 Generator Naskah Dinas · ASN Go Digital\n\nTekan tombol di bawah untuk membuka aplikasi di dalam Telegram. "
+         "Profil kop & lisensi tersimpan di perangkat ini, terpisah dari browser biasa.",
+         kb=[[{"text": "Buka Generator Naskah Dinas", "web_app": {"url": APP_URL}}]])
 
 
 def team_text():
@@ -559,6 +603,10 @@ def menu_action(key):
         return do_task("putri", "Beri 5 langkah konkret minggu ini untuk menaikkan follower dan engagement @arifitra_muhammad.", None)
     if key == "antrean":
         return handle_message({"chat": {"id": int(OWNER)}, "text": "/antrean"})
+    if key == "jadwal":
+        return cmd_jadwal()
+    if key == "autopilot":
+        return cmd_autopilot("")
     if key == "terbitkan":
         return run_publish(manual=True)
     if key == "kantor":
@@ -570,6 +618,8 @@ def menu_action(key):
                     "Ayu akan mengirim draf Word + PDF. Atur kop instansi sekali dengan /kop.")
     if key == "balas":
         return cmd_balas("", {})
+    if key == "aplikasi":
+        return buka_aplikasi()
     return send(HELP, rk=KEYBOARD)
 
 HELP = """Kantor ASN Go Digital — perintah:
@@ -581,6 +631,7 @@ NASKAH DINAS (Ayu)
 /surat brief — buat draf naskah dinas (Word + PDF)
 /balas arahan — balas surat: kirim PDF/Word/foto surat, atau reply berkasnya
 /kop — atur kop & penandatangan (disimpan terenkripsi)
+/aplikasi — buka Generator Naskah Dinas langsung di Telegram
 
 KONTEN
 
@@ -589,6 +640,14 @@ KONTEN
 /revisi ID instruksi — perbaiki draf
 /setuju ID [YYYY-MM-DD HH:MM | HH:MM | sekarang] — masukkan ke antrean terbit
 /buang ID — hapus draf
+/jadwal — jadwal posting hari ini & besok
+/autopilot — status autopilot 6 posting/hari
+/autopilot on | off — nyalakan / matikan
+/autopilot otomatis — draf langsung dijadwalkan (bisa dibatalkan)
+/autopilot tinjau — draf menunggu persetujuan Anda
+/autopilot jam 08:00 11:00 13:30 16:30 19:30 21:30 — atur jam tayang
+/autopilot produksi 05:00 — jam robot mulai membuat konten
+/autopilot jalan — buat konten untuk slot yang masih kosong sekarang
 /antrean — lihat draf & jadwal terbit
 /batal FOLDER — batalkan jadwal sebelum tayang
 /terbitkan — jalankan robot posting sekarang
@@ -629,7 +688,7 @@ def handle_message(m):
                     return approve(dr[-1]["id"], now_wit()) or run_publish(manual=True)
                 return run_publish(manual=True)
             if act == "antrean":
-                return handle_message({**m, "text": "/antrean"})
+                return cmd_jadwal()
         agent = "sinta"
         for k, (n, r, _) in brain.AGENTS.items():
             if rtext.startswith(f"{n} · "):
@@ -650,6 +709,8 @@ def handle_message(m):
         cmd_balas(args, m)
     elif cmd == "/kop":
         cmd_kop(args, m)
+    elif cmd in ("/aplikasi", "/generator"):
+        buka_aplikasi()
     elif cmd == "/id":
         send(f"Chat ID Anda: {m['chat']['id']}")
     elif cmd == "/produksi":
@@ -669,19 +730,17 @@ def handle_message(m):
     elif cmd == "/buang":
         if parts:
             shutil.rmtree(draft_dir(parts[0])); log(f"Draf {parts[0]} dibuang"); flush("Buang draf"); send("Draf dibuang.")
+    elif cmd == "/jadwal":
+        cmd_jadwal()
+    elif cmd == "/autopilot":
+        cmd_autopilot(args)
     elif cmd == "/antrean":
         q, dr = listing()
         lines = ["DRAF menunggu persetujuan:"] + [f"• {d['id']} — {d['topic']}" for d in dr] if dr else ["Tidak ada draf."]
         lines += ["", "ANTREAN TERBIT:"] + ([f"• {x['publish_at'][:16].replace('T', ' ')} — {x['topic']} [{x['status']}]\n  {x['folder']}" for x in q[-15:]] or ["Kosong."])
         send("\n".join(lines))
     elif cmd == "/batal":
-        hits = [p for p in QUEUE.iterdir() if p.is_dir() and parts and p.name.startswith(parts[0])] if QUEUE.exists() else []
-        if len(hits) != 1:
-            return send("Folder tidak ditemukan atau ambigu. Lihat /antrean.")
-        st = hits[0] / "status.json"
-        if st.exists() and any(v.get("id") for v in json.loads(st.read_text(encoding="utf-8")).values()):
-            return send("Sudah terbit di sebagian platform; hapus manual dari aplikasinya.")
-        shutil.rmtree(hits[0]); log(f"Jadwal dibatalkan: {hits[0].name}"); flush("Batal jadwal"); send("Jadwal dibatalkan.")
+        batal(parts[0] if parts else "")
     elif cmd == "/terbitkan":
         run_publish(manual=True)
     elif cmd == "/tugas":
@@ -705,6 +764,85 @@ def do_task(agent, task, ctx):
     send(f"{n} · {r}\n\n{out}")
 
 
+def batal(prefix):
+    hits = [p for p in QUEUE.iterdir() if p.is_dir() and prefix and p.name.startswith(prefix)] if QUEUE.exists() else []
+    if len(hits) != 1:
+        return send("Folder tidak ditemukan atau ambigu (mungkin sudah dibatalkan). Lihat /jadwal.")
+    st = hits[0] / "status.json"
+    if st.exists() and any(v.get("id") for v in json.loads(st.read_text(encoding="utf-8")).values()):
+        return send("Sudah terbit di sebagian platform; hapus manual dari aplikasinya.")
+    post = json.loads((hits[0] / "post.json").read_text(encoding="utf-8"))
+    shutil.rmtree(hits[0]); log(f"Jadwal dibatalkan: {post.get('topic') or hits[0].name}"); flush("Batal jadwal")
+    send(f"Jadwal dibatalkan: {post.get('topic', '')}\nSlot ini kosong. Isi lagi dengan /autopilot jalan atau buat manual.")
+
+
+def lihat(prefix):
+    hits = [p for p in QUEUE.iterdir() if p.is_dir() and p.name.startswith(prefix)] if QUEUE.exists() else []
+    if len(hits) != 1:
+        return send("Postingan tidak ditemukan (mungkin sudah dibatalkan).")
+    post = json.loads((hits[0] / "post.json").read_text(encoding="utf-8"))
+    send_album(sorted(hits[0].glob("slide-*.jpg")), post.get("topic", ""))
+    send(f"INSTAGRAM\n{post.get('caption_instagram', '')}\n\n— — —\nTHREADS\n{post.get('caption_threads', '')}",
+         kb=[[{"text": "❌ Batalkan", "callback_data": f"bt:{hits[0].name}"[:64]}]])
+
+
+def cmd_jadwal():
+    import autopilot
+    c = autopilot.cfg()
+    status = (f"🤖 Autopilot {'AKTIF' if c['aktif'] else 'MATI'} · {len(c['slot'])} posting/hari · mode {c['mode']} · produksi {c['produksi']} WIT")
+    send(autopilot.jadwal_teks() + "\n\n" + status,
+         kb=[[{"text": "▶️ Isi slot kosong sekarang", "callback_data": "ap:jalan"}],
+             [{"text": "⏸ Matikan autopilot" if c["aktif"] else "▶️ Nyalakan autopilot", "callback_data": "ap:off" if c["aktif"] else "ap:on"}],
+             [{"text": "🏢 Lihat di Kantor 3D", "url": PAGES}]])
+
+
+def cmd_autopilot(args):
+    import autopilot
+    c = autopilot.cfg()
+    p = (args or "").split()
+    k = p[0].lower() if p else ""
+    if k in ("on", "nyala", "aktif", "hidup"):
+        c["aktif"] = True
+    elif k in ("off", "mati", "stop"):
+        c["aktif"] = False
+    elif k in ("otomatis", "auto"):
+        c["mode"] = "otomatis"
+    elif k in ("tinjau", "review", "manual"):
+        c["mode"] = "tinjau"
+    elif k in ("jam", "slot"):
+        jam = [f"{int(a):02d}:{b}" for a, b in re.findall(r"(\d{1,2})[.:](\d{2})", args)]
+        if not 1 <= len(jam) <= 12:
+            return send("Contoh: /autopilot jam 08:00 11:00 13:30 16:30 19:30 21:30 (1–12 jam, WIT)")
+        c["slot"] = sorted(set(jam))
+    elif k == "produksi":
+        m = re.search(r"(\d{1,2})[.:](\d{2})", args)
+        if not m:
+            return send("Contoh: /autopilot produksi 05:00")
+        c["produksi"] = f"{int(m.group(1)):02d}:{m.group(2)}"
+    elif k in ("jalan", "sekarang", "run"):
+        try:
+            dispatch("autopilot.yml", {"paksa": "1"})
+            setag(["sinta"], "on", "Menyiapkan jadwal harian"); flush("Autopilot dijalankan")
+            return send("🤖 Autopilot dijalankan. Tim mulai membuat konten untuk slot yang masih kosong; tiap carousel yang selesai dikirim ke sini (±2 menit per carousel).")
+        except Exception as e:  # noqa: BLE001
+            return send(f"Gagal menjalankan autopilot: {e}\nPastikan file .github/workflows/autopilot.yml sudah diunggah.")
+    elif k:
+        return send(HELP)
+    if k:
+        autopilot.simpan(c); log(f"Autopilot diubah: {args}"); flush("Atur autopilot")
+    jam = ", ".join(c["slot"])
+    send(f"🤖 AUTOPILOT {'AKTIF' if c['aktif'] else 'MATI'}\n\n"
+         f"• {len(c['slot'])} carousel per hari, tayang pukul {jam} WIT\n"
+         f"• Pilar bergantian: Desa/Kampung ↔ AI untuk ASN\n"
+         f"• Produksi dimulai pukul {c['produksi']} WIT setiap hari\n"
+         f"• Mode {c['mode'].upper()}: " + ("draf langsung masuk jadwal; Anda tetap bisa membatalkan sebelum tayang." if c["mode"] == "otomatis"
+                                             else "draf menunggu Anda menekan Setujui.") +
+         "\n\nUbah: /autopilot on|off · otomatis|tinjau · jam ... · produksi 05:00 · jalan",
+         kb=[[{"text": "⏸ Matikan" if c["aktif"] else "▶️ Nyalakan", "callback_data": "ap:off" if c["aktif"] else "ap:on"},
+              {"text": "Mode tinjau" if c["mode"] == "otomatis" else "Mode otomatis", "callback_data": "ap:tinjau" if c["mode"] == "otomatis" else "ap:otomatis"}],
+             [{"text": "▶️ Isi slot kosong sekarang", "callback_data": "ap:jalan"}, {"text": "🗓 Jadwal", "callback_data": "m:jadwal"}]])
+
+
 def handle_callback(cb):
     if str(cb["from"]["id"]) != OWNER:
         return
@@ -716,6 +854,12 @@ def handle_callback(cb):
         approve(did)
     elif act == "now":
         approve(did, now_wit()); run_publish(manual=True)
+    elif act == "ap":
+        cmd_autopilot(did)
+    elif act == "bt":
+        batal(did)
+    elif act == "lh":
+        lihat(did)
     elif act == "del":
         shutil.rmtree(draft_dir(did)); log(f"Draf {did} dibuang"); flush("Buang draf"); send("Draf dibuang.")
 

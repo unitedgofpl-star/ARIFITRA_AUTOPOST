@@ -64,8 +64,11 @@ def image_urls(folder, post):
 
 def post_instagram(post, urls):
     uid, tok = env("IG_USER_ID"), env("IG_TOKEN")
-    base = f"https://graph.facebook.com{V}"
-    alts = post.get("alt_text") or []
+    # Aplikasi Meta baru memakai "Unified Login" di graph.facebook.com.
+    # Aplikasi lama dengan Instagram Login: isi variabel IG_API_HOST=graph.instagram.com
+    host = os.environ.get("IG_API_HOST", "").strip() or "graph.facebook.com"
+    base = f"https://{host}{V}"
+    alts = post.get("alt_text") or [] if os.environ.get("IG_ALT_TEXT") == "1" else []
     kids = []
     for i, u in enumerate(urls):
         p = {"image_url": u, "is_carousel_item": "true", "access_token": tok}
@@ -158,11 +161,37 @@ def run():
     return events
 
 
+def notify(ev):
+    """Satu pesan Telegram per postingan (bukan per platform)."""
+    tok, owner = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_OWNER_ID")
+    if not (tok and owner and ev):
+        return
+    nama = {"instagram": "IG", "threads": "Threads", "facebook_page": "FB"}
+    per = {}
+    for f, plat, ok, msg in ev:
+        per.setdefault(f, []).append((plat, ok, msg))
+    for f, rows in per.items():
+        try:
+            topik = json.loads((QUEUE / f / "post.json").read_text(encoding="utf-8")).get("topic", f)
+        except Exception:  # noqa: BLE001
+            topik = f
+        ok = " · ".join(f"{nama.get(p, p)} ✓" for p, o, _ in rows if o)
+        bad = [(p, m) for p, o, m in rows if not o]
+        text = (f"{'✅' if not bad else '⚠️'} Terbit: {topik}\n{ok}" if ok else f"❌ Gagal terbit: {topik}")
+        if bad:
+            text += "\n" + "\n".join(f"{nama.get(p, p)} gagal: {str(m)[:200]}" for p, m in bad) + "\nAkan dicoba lagi otomatis."
+        try:
+            call("POST", f"https://api.telegram.org/bot{tok}/sendMessage", {"chat_id": owner, "text": text})
+        except Exception as e:  # noqa: BLE001
+            print("Notifikasi Telegram gagal:", e)
+
+
 def main():
     try:
         ev = run()
     except RuntimeError as e:
         sys.exit(str(e))
+    notify(ev)
     if any(not ok for _, _, ok, _ in ev):
         sys.exit(1)
 
