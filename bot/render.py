@@ -1,8 +1,8 @@
 """Merender naskah carousel (deck JSON) menjadi 5 JPG memakai Chrome headless.
 
-- Tiap slide memakai foto yang relevan. Sumbernya Pexels bila secret
-  PEXELS_API_KEY diisi (gratis, paling bagus), selain itu Openverse
-  (gratis tanpa kunci, foto berlisensi CC). Bila keduanya gagal, slide
+- Tiap slide memakai foto yang relevan. Urutan sumber: Pexels (secret
+  PEXELS_API_KEY), Pixabay (secret PIXABAY_API_KEY, gratis), lalu
+  Openverse (gratis tanpa kunci, foto berlisensi CC). Bila keduanya gagal, slide
   tetap jadi dengan ilustrasi bawaan.
 - Tata letak tiap slide dipilih acak dari beberapa variasi (deck["gaya"]),
   sehingga setiap postingan terlihat berbeda tetapi identitasnya sama.
@@ -25,9 +25,28 @@ TPL = ROOT / "renderer" / "render.html"
 NVAR = [3, 2, 3, 2, 2]  # jumlah variasi tata letak per slide
 UA = {"User-Agent": "ASNGoDigital-Kantor/1.0 (+https://www.instagram.com/arifitra_muhammad/)"}
 CADANGAN = {
-    "desa": ["indonesian village", "village meeting", "rice field indonesia", "government office", "community meeting"],
-    "ai": ["artificial intelligence", "office laptop work", "digital technology", "data analysis computer", "government office computer"],
+    "desa": ["indonesia village", "rice field", "traditional market", "documents calculator", "village road"],
+    "ai": ["laptop desk", "artificial intelligence", "office laptop", "data computer screen", "smartphone hand"],
 }
+# foto yang tidak boleh dipakai: tokoh, politik, perang, berita
+TABU = set("""president presiden zelensky zelenskyy ukraine ukrainian russia putin trump biden obama jokowi prabowo minister menteri
+politician politics political parliament senate congress election campaign rally protest demonstration war army military soldier
+troops weapon gun tank bomb refugee summit diplomat embassy ambassador nato united nations conference press portrait celebrity
+king queen prince royal pope church mosque police crime prison funeral flag nude sexy bikini""".split())
+STOP = {"and", "the", "of", "in", "a", "for", "with", "on", "to"}
+
+
+def _kata(t):
+    return {w for w in "".join(ch.lower() if ch.isalnum() else " " for ch in (t or "")).split() if len(w) > 2}
+
+
+def _cocok(q, teks):
+    """True bila foto relevan dengan kata kunci dan bebas tema terlarang."""
+    w = _kata(teks)
+    if w & TABU:
+        return False
+    qq = _kata(q) - STOP
+    return not qq or bool(w & qq) or any(a in b or b in a for a in qq for b in w if len(a) > 3 and len(b) > 3)
 
 
 def chrome():
@@ -53,7 +72,18 @@ def _pexels(q, orient):
     u = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode({"query": q, "per_page": 15, "orientation": orient})
     js = json.loads(_get(u, {"Authorization": key})[0])
     return [{"url": p["src"].get("large2x") or p["src"]["large"], "credit": f"Foto: {p.get('photographer', '')} / Pexels"}
-            for p in js.get("photos", [])]
+            for p in js.get("photos", []) if _cocok(q, (p.get("alt") or "") + " " + (p.get("url") or "").replace("-", " "))]
+
+
+def _pixabay(q, orient):
+    key = os.environ.get("PIXABAY_API_KEY", "").strip()
+    if not key:
+        return []
+    o = {"portrait": "vertical", "landscape": "horizontal"}.get(orient, "all")
+    u = "https://pixabay.com/api/?" + urllib.parse.urlencode(
+        {"key": key, "q": q[:100], "image_type": "photo", "orientation": o, "per_page": 20, "safesearch": "true", "min_width": 900})
+    js = json.loads(_get(u)[0])
+    return [{"url": h["largeImageURL"], "credit": f"Foto: {h.get('user', '')} / Pixabay"} for h in js.get("hits", []) if h.get("largeImageURL") and _cocok(q, h.get("tags", ""))]
 
 
 def _openverse(q, orient):
@@ -61,13 +91,17 @@ def _openverse(q, orient):
     out = []
     for lic in ("cc0,pdm", "by,by-sa"):
         u = "https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(
-            {"q": q, "license": lic, "page_size": 20, "mature": "false", "aspect_ratio": asp, "size": "large,medium"})
+            {"q": q, "license": lic, "page_size": 30, "mature": "false", "aspect_ratio": asp, "size": "large,medium",
+             "category": "photograph", "excluded_source": "flickr,wikimedia"})
         try:
             js = json.loads(_get(u)[0])
         except Exception:
             continue
         for p in js.get("results", []):
             if (p.get("width") or 0) < 700 or not p.get("url"):
+                continue
+            teks = (p.get("title") or "") + " " + " ".join(t.get("name", "") for t in (p.get("tags") or []) if isinstance(t, dict))
+            if not _cocok(q, teks):
                 continue
             lc = (p.get("license") or "").upper()
             who = (p.get("creator") or "").strip()[:28]
@@ -79,7 +113,7 @@ def _openverse(q, orient):
 
 
 def _cari(q, orient, pakai):
-    for sumber in (_pexels, _openverse):
+    for sumber in (_pexels, _pixabay, _openverse):
         try:
             kandidat = [k for k in sumber(q, orient) if k["url"] not in pakai]
         except Exception as e:  # noqa: BLE001
@@ -108,7 +142,8 @@ def foto_deck(deck):
     lama = deck.get("foto_src") or []
     src, hasil, pakai = [], [], set()
     for i in range(5):
-        q = (qs[i] if i < len(qs) and qs[i] else CADANGAN[pil][i]).strip()
+        q = " ".join(w for w in str(qs[i] if i < len(qs) and qs[i] else "").split() if w.lower() not in TABU and w.lower() not in ("government", "official", "meeting"))
+        q = q.strip() or CADANGAN[pil][i]
         old = lama[i] if i < len(lama) and isinstance(lama[i], dict) else {}
         k = data = ct = None
         if old.get("q") == q and old.get("url"):
