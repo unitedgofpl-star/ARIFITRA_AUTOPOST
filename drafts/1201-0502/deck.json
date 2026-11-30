@@ -1,0 +1,135 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village office desk",
+  "financial budget report",
+  "village map document",
+  "budget calculator tool",
+  "storage archive box"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "JANGAN SALAH!",
+  "red": "STRATEGI AKHIR TAHUN",
+  "navy": "ANGGARAN DESA KAMPUNG",
+  "sub": "Waktu penutupan anggaran di depan mata, mari evaluasi Rencana Kerja Pemerintah agar tidak ada yang terlewat."
+ },
+ "s2": {
+  "title": "EVALUASI:",
+  "pill": "LANGKAH STRATEGIS",
+  "pill2": "PENYUSUNAN RENCANA KERJA",
+  "lead": "Pastikan seluruh tahapan akhir tahun anggaran berjalan tertib dan sesuai ketentuan.",
+  "label": "Di antaranya:",
+  "items": [
+   "Menyusun **evaluasi pelaksanaan** kegiatan secara objektif",
+   "Memastikan **keselarasan dokumen** perencanaan jangka menengah",
+   "Melibatkan **partisipasi aktif** masyarakat dan BPK",
+   "Menghindari **duplikasi kegiatan** atau penganggaran ulang",
+   "Melakukan **verifikasi dokumen** pertanggungjawaban keuangan"
+  ],
+  "note": "Periksa kembali aturan daerah terkait batas waktu pengesahan dokumen."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "PENGELOLAAN DANA",
+  "line3": "DESA KAMPUNG",
+  "lead": "Perhatikan prioritas kegiatan agar penyerapan anggaran optimal dan tepat sasaran.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Cek target fisik",
+   "Validasi data",
+   "Tertib administrasi",
+   "Capaian output",
+   "Prioritas mendesak"
+  ],
+  "note": "Sesuaikan tahapan musyawarah dengan ketentuan perundang-undangan."
+ },
+ "s4": {
+  "title1": "KESALAHAN UMUM",
+  "title2": "SOLUSI TATSIS",
+  "pill": "EVALUASI AKHIR TAHUN!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PENYUSUNAN",
+   "items": [
+    {
+     "b": "Mengabaikan",
+     "r": "evaluasi kegiatan lalu"
+    },
+    {
+     "b": "Melewatkan",
+     "r": "musyawarah warga"
+    },
+    {
+     "b": "Menunda",
+     "r": "verifikasi dokumen"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PERENCANAAN",
+   "items": [
+    {
+     "b": "Melakukan",
+     "r": "evaluasi objektif"
+    },
+    {
+     "b": "Memastikan",
+     "r": "keselarasan dokumen"
+    },
+    {
+     "b": "Menyusun",
+     "r": "prioritas mendesak"
+    },
+    {
+     "b": "Menyiapkan",
+     "r": "laporan keuangan"
+    }
+   ]
+  },
+  "banner1": "Cegah kesalahan administrasi",
+  "banner2": "Wujudkan tata kelola transparan!"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "AKHIR TAHUN",
+  "line2": "MARI EVALUASI",
+  "line3": "KINERJA KAMPUNG",
+  "label": "Siapkan:",
+  "items": [
+   "Dokumen RKP",
+   "Laporan realisasi",
+   "Berita acara",
+   "Catatan aset",
+   "Arsip keuangan"
+  ],
+  "box1": "Pastikan tertib administrasi sebelum tutup buku anggaran.",
+  "box2": "Butuh format dokumen praktis? Kunjungi toko lynk.id/asngodigital",
+  "accent": "SEGERA CEK!"
+ },
+ "gaya": [
+  0,
+  0,
+  0,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "village office desk"
+  },
+  {
+   "q": "financial budget report"
+  },
+  {
+   "q": "village map document"
+  },
+  {
+   "q": "budget calculator tool"
+  },
+  {
+   "q": "storage archive box"
+  }
+ ]
+}
