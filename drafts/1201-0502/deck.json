@@ -1,0 +1,131 @@
+{
+ "pilar": "ai",
+ "foto": [
+  "laptop keyboard screen office",
+  "digital tablet office desk",
+  "paper notes pen desk",
+  "computer keyboard modern office",
+  "modern desk setup technology"
+ ],
+ "cover": {
+  "title": "DESA",
+  "badge": "JANGAN SALAH PAHAM!",
+  "red": "MITOS FAKTA AI LAPORAN",
+  "navy": "DRAF KAMPUNG JADI CEPAT",
+  "sub": "Kenali batasan dan cara tepat manfaatkan teknologi untuk susun laporan perencanaan desa/kampung."
+ },
+ "s2": {
+  "title": "FAKTA AI:",
+  "pill": "PANDUAN PRAKTIS",
+  "pill2": "PENYUSUNAN DRAF LAPORAN",
+  "lead": "Teknologi hadir untuk membantu mempercepat penulisan narasi dan struktur dokumen.",
+  "label": "Di antaranya:",
+  "items": [
+   "AI berfungsi **sebagai asisten** penyusun draf awal.",
+   "Perangkat desa **pegang kendali** verifikasi data.",
+   "Gunakan **prompt spesifik** dengan konteks lokal.",
+   "Rangkum musyawarah **jadi poin** yang sistematis.",
+   "Sumber angka tetap **dari dokumen** resmi desa."
+  ],
+  "note": "AI mempercepat proses, manusia tetap penentu akhir."
+ },
+ "s3": {
+  "title": "BATASAN AI:",
+  "line2": "BUKAN ALAT UTUH",
+  "line3": "YANG SIAP CETAK",
+  "lead": "Kecerdasan buatan tidak bisa langsung menghasilkan dokumen final tanpa koreksi.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Hindari asumsi AI tahu data keuangan",
+   "Wajib cek ulang regulasi daerah",
+   "Validasi pagu anggaran secara teliti",
+   "Sesuaikan format dengan aturan",
+   "Koreksi hasil narasi secara cermat"
+  ],
+  "note": "Ketelitian aparat kampung kunci utama keabsahan dokumen."
+ },
+ "s4": {
+  "title1": "BEDA POSISI",
+  "title2": "PERANGKAT",
+  "pill": "TINDAKAN TEPAT !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PENGGUNAAN",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "untuk susun draf narasi awal"
+    },
+    {
+     "b": "Minta",
+     "r": "bantuan ringkas notulen"
+    },
+    {
+     "b": "Susun",
+     "r": "struktur kalimat sistematis"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PENGENDALIAN",
+   "items": [
+    {
+     "b": "Pastikan",
+     "r": "data angka akurat"
+    },
+    {
+     "b": "Periksa",
+     "r": "kesesuaian aturan"
+    },
+    {
+     "b": "Validasi",
+     "r": "hasil akhir laporan"
+    }
+   ]
+  },
+  "banner1": "KENDALI TETAP DI TANGAN",
+  "banner2": "APARATUR KAMPUNG SETEMPAT !"
+ },
+ "s5": {
+  "title": "MULAI",
+  "pill": "LANGKAH AWAL",
+  "line2": "SIAPKAN DOKUMEN",
+  "line3": "DAN DATA PENTING",
+  "label": "Siapkan:",
+  "items": [
+   "Catatan hasil musyawarah",
+   "Data keuangan kampung",
+   "Regulasi perencanaan",
+   "Format laporan daerah",
+   "Panduan teknis desa"
+  ],
+  "box1": "Gunakan teknologi dengan bijak untuk efisiensi kerja",
+  "box2": "Administrasi kampung tuntas dengan kontrol penuh",
+  "accent": "manusia !"
+ },
+ "gaya": [
+  1,
+  1,
+  2,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "laptop keyboard screen office"
+  },
+  {
+   "q": "digital tablet office desk"
+  },
+  {
+   "q": "paper notes pen desk"
+  },
+  {
+   "q": "computer keyboard modern office"
+  },
+  {
+   "q": "modern desk setup technology"
+  }
+ ]
+}

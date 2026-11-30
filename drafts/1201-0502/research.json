@@ -1,0 +1,19 @@
+{
+ "pilar": "ai",
+ "topik": "Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa",
+ "sudut": "Mitos bahwa AI tidak bisa digunakan untuk dokumen resmi kampung versus fakta bagaimana AI dapat mempercepat penyusunan draf laporan perencanaan tanpa melanggar aturan",
+ "hook": "Banyak perangkat desa mengira AI hanya mainan digital dan tidak bisa dipakai menyusun laporan resmi kampung, padahal ini rahasia kerjanya.",
+ "poin": [
+  "Mitos: AI otomatis membuat laporan akhir yang siap cetak tanpa perlu koreksi manusia.",
+  "Fakta: AI berfungsi sebagai asisten penyusun draf awal untuk mempercepat penulisan narasi dan struktur laporan.",
+  "Perangkat desa tetap memegang kendali penuh untuk memverifikasi kesesuaian data keuangan dan regulasi desa/kampung yang berlaku.",
+  "Gunakan teknik prompt yang spesifik dengan memasukkan konteks lokal dan regulasi perencanaan pembangunan desa/kampung.",
+  "Manfaatkan AI untuk merangkum hasil musyawarah kampung menjadi poin-poin laporan yang sistematis dan mudah dibaca.",
+  "Pastikan seluruh data angka, pagu Dana Desa/ADD, dan program tetap bersumber dari dokumen resmi musrenbang."
+ ],
+ "harus_dicek": [
+  "Kesesuaian format laporan dengan regulasi daerah masing-masing",
+  "Validitas data keuangan dan program dalam draf laporan"
+ ],
+ "alasan": "Topik ini sangat relevan bagi perangkat desa di seluruh Indonesia termasuk Papua yang sering kewalahan dengan administrasi pelaporan, sehingga konten ini praktis, solutif, dan potensial dibagikan sesama pamong desa."
+}
