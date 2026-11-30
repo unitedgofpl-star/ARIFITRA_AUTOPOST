@@ -869,7 +869,29 @@ def handle_callback(cb):
         shutil.rmtree(draft_dir(did)); log(f"Draf {did} dibuang"); flush("Buang draf"); send("Draf dibuang.")
 
 
+def segarkan_tombol():
+    """Kirim ulang papan tombol bila menunya berubah (Telegram menyimpan papan lama di aplikasi)."""
+    import hashlib
+    ver = hashlib.md5(json.dumps(KEYBOARD, sort_keys=True).encode()).hexdigest()[:10]
+    bp = STATE / "kb.json"
+    try:
+        old = json.loads(bp.read_text(encoding="utf-8")).get("v") if bp.exists() else ""
+    except Exception:  # noqa: BLE001
+        old = ""
+    if old == ver:
+        return
+    send("🔄 Menu tombol diperbarui. Tombol baru: 🗓 Jadwal, 🤖 Autopilot, 👔 Carousel ASN, 📑 Carousel Naskah.", rk=KEYBOARD)
+    set_menu()
+    STATE.mkdir(exist_ok=True)
+    bp.write_text(json.dumps({"v": ver}), encoding="utf-8")
+
+
 def process(u):
+    if OWNER and str(((u.get("callback_query") or {}).get("from") or (u.get("message") or {}).get("chat") or {}).get("id", "")) == OWNER:
+        try:
+            segarkan_tombol()
+        except Exception as e:  # noqa: BLE001
+            print("segarkan tombol:", e)
     if "callback_query" in u:
         return handle_callback(u["callback_query"])
     m = u.get("message")
