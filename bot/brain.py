@@ -121,11 +121,20 @@ def write_deck(res, sell=True, revisi=None, old=None):
         "slide 2 daftar 5 poin dengan nomor merah, slide 3 daftar fokus di latar navy, slide 4 perbandingan dua kolom berisi aksi (kata kerja tebal + penjelasan), "
         "slide 5 penutup \"Siapkan\" + kotak pesan pamungkas. "
         + ("Boleh menyinggung produk secara halus hanya di slide 5 box2 bila relevan. " if sell else "Jangan ada jualan di slide. ")
-        + "Patuhi batas huruf agar muat di desain. Bahasa baku, tanpa emoji." + extra +
+        + "Patuhi batas huruf agar muat di desain. Bahasa baku, tanpa emoji. Isi \"foto\" dengan 5 kata kunci pencarian foto stok berbahasa Inggris yang menggambarkan suasana tiap slide (konteks Indonesia/perkantoran/desa)." + extra +
         f"\nBalas HANYA JSON persis dengan struktur ini (isi semua field, array items persis 5 kecuali left 3 item dan right 4 item):\n{SCHEMA}", big=True)
     if not d.get("cover"):
         raise RuntimeError("Naskah tidak lengkap")
     d["pilar"] = d.get("pilar") or res.get("pilar") or "desa"
+    if old:  # pertahankan tata letak & foto kecuali Direktur minta diganti
+        low = (revisi or "").lower()
+        if not any(k in low for k in ("gaya", "desain", "layout", "tata letak", "tampilan", "variasi")) and old.get("gaya"):
+            d["gaya"] = old["gaya"]
+        if any(k in low for k in ("foto", "gambar", "image")):
+            d.pop("foto_src", None)
+        elif old.get("foto_src"):
+            d["foto_src"] = old["foto_src"]
+            d["foto"] = old.get("foto") or d.get("foto")
     return d
 
 

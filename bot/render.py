@@ -1,19 +1,33 @@
 """Merender naskah carousel (deck JSON) menjadi 5 JPG memakai Chrome headless.
 
-Desainnya identik dengan Studio di Kantor ASN Go Digital karena kode
-renderernya sama (renderer/render.html). Tanpa pip install: memakai
-Google Chrome yang sudah terpasang di runner GitHub Actions.
+- Tiap slide memakai foto yang relevan. Sumbernya Pexels bila secret
+  PEXELS_API_KEY diisi (gratis, paling bagus), selain itu Openverse
+  (gratis tanpa kunci, foto berlisensi CC). Bila keduanya gagal, slide
+  tetap jadi dengan ilustrasi bawaan.
+- Tata letak tiap slide dipilih acak dari beberapa variasi (deck["gaya"]),
+  sehingga setiap postingan terlihat berbeda tetapi identitasnya sama.
+- Logo ASN Go Digital diambil dari renderer/logo.png dan logo-white.png.
+Tanpa pip install: memakai Google Chrome yang sudah ada di runner.
 """
 import base64
 import json
 import os
+import random
 import shutil
 import subprocess
 import tempfile
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TPL = ROOT / "renderer" / "render.html"
+NVAR = [3, 2, 3, 2, 2]  # jumlah variasi tata letak per slide
+UA = {"User-Agent": "ASNGoDigital-Kantor/1.0 (+https://www.instagram.com/arifitra_muhammad/)"}
+CADANGAN = {
+    "desa": ["indonesian village", "village meeting", "rice field indonesia", "government office", "community meeting"],
+    "ai": ["artificial intelligence", "office laptop work", "digital technology", "data analysis computer", "government office computer"],
+}
 
 
 def chrome():
@@ -23,14 +37,127 @@ def chrome():
     raise RuntimeError("Chrome tidak ditemukan. Set CHROME_BIN.")
 
 
+def _get(url, headers=None, limit=9_000_000, timeout=15):
+    req = urllib.request.Request(url, headers={**UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        data = r.read(limit + 1)
+        if len(data) > limit:
+            raise ValueError("terlalu besar")
+        return data, r.headers.get("Content-Type", "")
+
+
+def _pexels(q, orient):
+    key = os.environ.get("PEXELS_API_KEY", "").strip()
+    if not key:
+        return []
+    u = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode({"query": q, "per_page": 15, "orientation": orient})
+    js = json.loads(_get(u, {"Authorization": key})[0])
+    return [{"url": p["src"].get("large2x") or p["src"]["large"], "credit": f"Foto: {p.get('photographer', '')} / Pexels"}
+            for p in js.get("photos", [])]
+
+
+def _openverse(q, orient):
+    asp = {"portrait": "tall", "landscape": "wide", "square": "square"}[orient]
+    out = []
+    for lic in ("cc0,pdm", "by,by-sa"):
+        u = "https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(
+            {"q": q, "license": lic, "page_size": 20, "mature": "false", "aspect_ratio": asp, "size": "large,medium"})
+        try:
+            js = json.loads(_get(u)[0])
+        except Exception:
+            continue
+        for p in js.get("results", []):
+            if (p.get("width") or 0) < 700 or not p.get("url"):
+                continue
+            lc = (p.get("license") or "").upper()
+            who = (p.get("creator") or "").strip()[:28]
+            cr = f"Foto: {who} ({'CC ' + lc if lc not in ('CC0', 'PDM') else lc})" if who else f"Foto: Openverse ({lc})"
+            out.append({"url": p["url"], "credit": cr})
+        if len(out) >= 4:
+            break
+    return out
+
+
+def _cari(q, orient, pakai):
+    for sumber in (_pexels, _openverse):
+        try:
+            kandidat = [k for k in sumber(q, orient) if k["url"] not in pakai]
+        except Exception as e:  # noqa: BLE001
+            print("foto:", sumber.__name__, q, e)
+            continue
+        top = kandidat[:6]
+        random.shuffle(top)
+        for k in top:
+            try:
+                data, ct = _get(k["url"])
+                if ct.startswith("image/") and len(data) > 15_000:
+                    return k, data, ct.split(";")[0]
+            except Exception:
+                continue
+    return None, None, None
+
+
+# slide yang foto-nya lebar (pita) vs tegak/kotak, per variasi
+ORIENT = [["portrait", "square", "portrait"], ["landscape", "square"], ["portrait", "landscape", "square"], ["square", "landscape"], ["square", "landscape"]]
+
+
+def foto_deck(deck):
+    """Isi deck['foto_src'] = [{q,url,credit}] dan kembalikan [(dataurl, credit)]."""
+    qs = list(deck.get("foto") or [])
+    pil = deck.get("pilar") if deck.get("pilar") in CADANGAN else "desa"
+    lama = deck.get("foto_src") or []
+    src, hasil, pakai = [], [], set()
+    for i in range(5):
+        q = (qs[i] if i < len(qs) and qs[i] else CADANGAN[pil][i]).strip()
+        old = lama[i] if i < len(lama) and isinstance(lama[i], dict) else {}
+        k = data = ct = None
+        if old.get("q") == q and old.get("url"):
+            try:
+                data, ct = _get(old["url"])
+                k = old
+            except Exception:
+                k = None
+        if not k:
+            orient = ORIENT[i][deck["gaya"][i] % len(ORIENT[i])]
+            k, data, ct = _cari(q, orient, pakai)
+            if not k and q != CADANGAN[pil][i]:
+                k, data, ct = _cari(CADANGAN[pil][i], orient, pakai)
+        if k:
+            pakai.add(k["url"])
+            src.append({"q": q, "url": k["url"], "credit": k.get("credit", "")})
+            hasil.append((f"data:{ct or 'image/jpeg'};base64," + base64.b64encode(data).decode(), k.get("credit", "")))
+        else:
+            src.append({"q": q})
+            hasil.append((None, ""))
+    deck["foto_src"] = src
+    return hasil
+
+
+def _b64file(p):
+    p = ROOT / "renderer" / p
+    return "data:image/png;base64," + base64.b64encode(p.read_bytes()).decode() if p.exists() else None
+
+
 def render(deck, out_dir, photo_bytes=None):
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+    g = deck.get("gaya")
+    if not (isinstance(g, list) and len(g) == 5):
+        deck["gaya"] = [random.randrange(n) for n in NVAR]
+    fotos = foto_deck(deck) if os.environ.get("FOTO", "1") != "0" else [(None, "")] * 5
     html = TPL.read_text(encoding="utf-8")
-    deck_js = json.dumps(deck, ensure_ascii=False).replace("<", "\\u003c")
-    html = html.replace("window.DECK=/*DECK*/null", "window.DECK=" + deck_js, 1)
+    js = lambda o: json.dumps(o, ensure_ascii=False).replace("<", "\\u003c")  # noqa: E731
+    rep = {
+        "window.DECK=/*DECK*/null": "window.DECK=" + js(deck),
+        "window.PHOTOS=/*PHOTOS*/null": "window.PHOTOS=" + js([f[0] for f in fotos]),
+        "window.CREDITS=/*CREDITS*/null": "window.CREDITS=" + js([f[1] for f in fotos]),
+        "window.LOGO=/*LOGO*/null": "window.LOGO=" + js(_b64file("logo.png")),
+        "window.LOGOW=/*LOGOW*/null": "window.LOGOW=" + js(_b64file("logo-white.png")),
+    }
     if photo_bytes:
-        html = html.replace("window.PHOTO=/*PHOTO*/null", 'window.PHOTO="data:image/jpeg;base64,' + base64.b64encode(photo_bytes).decode() + '"', 1)
+        rep["window.PHOTO=/*PHOTO*/null"] = 'window.PHOTO="data:image/jpeg;base64,' + base64.b64encode(photo_bytes).decode() + '"'
+    for a, b in rep.items():
+        html = html.replace(a, b, 1)
     # file sementara di folder renderer supaya font lokal ikut termuat
     fd, tmp = tempfile.mkstemp(suffix=".html", dir=TPL.parent)
     os.close(fd)
@@ -38,8 +165,8 @@ def render(deck, out_dir, photo_bytes=None):
     try:
         res = subprocess.run(
             [chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--allow-file-access-from-files",
-             "--virtual-time-budget=15000", "--run-all-compositor-stages-before-draw", "--dump-dom", "file://" + tmp],
-            capture_output=True, text=True, timeout=120)
+             "--virtual-time-budget=20000", "--run-all-compositor-stages-before-draw", "--dump-dom", "file://" + tmp],
+            capture_output=True, text=True, timeout=180)
     finally:
         os.remove(tmp)
     dom = res.stdout
