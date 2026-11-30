@@ -1,14 +1,14 @@
 {
   "instagram": {
-    "error": "HTTP 400 dari graph.facebook.com: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"A4kJEj1YdNWzKyjnK_BMVJx\"}}",
-    "at": "2026-11-30T12:31:09.164431+00:00"
+    "error": "HTTP 400 dari graph.facebook.com: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"ABL6mkEjmFZeLPN8P7PtLkC\"}}",
+    "at": "2026-11-30T12:46:09.165281+00:00"
   },
   "threads": {
     "id": "18122004632591529",
     "at": "2026-11-30T07:31:30.429468+00:00"
   },
   "facebook_page": {
-    "error": "HTTP 400 dari graph.facebook.com: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AZlIRsMrH8J0KA369ScfVZL\"}}",
-    "at": "2026-11-30T12:31:09.427997+00:00"
+    "error": "HTTP 400 dari graph.facebook.com: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AwURNl_z-kKc57q03RTsb-F\"}}",
+    "at": "2026-11-30T12:46:09.413396+00:00"
   }
 }
