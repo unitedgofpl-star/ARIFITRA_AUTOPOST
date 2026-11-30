@@ -104,7 +104,7 @@ window.makeOffice3D = function (host, AGENTS, opt) {
   function board(w, h, draw, x, y, z, ry) { const me = B(w, h, 0.06, sign(Math.round(w * 128), Math.round(h * 128), draw), x, y, z); me.rotation.y = ry || 0; me.castShadow = false; return me; }
   const navyTxt = (c, w, h, lines, bg) => { c.fillStyle = bg || '#ffffff'; c.fillRect(0, 0, w, h); c.strokeStyle = '#b9c1d1'; c.lineWidth = 10; c.strokeRect(0, 0, w, h); c.fillStyle = '#0d2b66'; c.textAlign = 'center'; c.textBaseline = 'middle'; lines.forEach((l, i) => { c.font = font(i ? 700 : 900, i ? h * 0.13 : h * 0.18); c.fillText(l, w / 2, h * (0.25 + i * 0.22)); }); };
 
-  board(4.2, 1.5, (c, w, h) => navyTxt(c, w, h, ['PILAR KONTEN', 'Regulasi Desa/Kampung', 'AI untuk ASN', 'Target: 6 carousel/hari']), -2, 1.55, -10.17);
+  board(4.2, 1.5, (c, w, h) => navyTxt(c, w, h, ['PILAR KONTEN', 'Desa/Kampung · Regulasi ASN', 'Naskah Dinas · AI untuk ASN', 'Target: 6 carousel/hari']), -2, 1.55, -10.17);
   board(2.4, 1.2, (c, w, h) => { c.fillStyle = '#fff'; c.fillRect(0, 0, w, h); ['#0d2b66', '#ffc52a', '#d8232a', '#13843f'].forEach((k, i) => { c.fillStyle = k; c.fillRect(30 + i * (w - 60) / 4, 40, (w - 60) / 4 - 14, h - 80); }); }, 9.5, 1.5, -10.17);
   B(2.4, 2.1, 0.45, M(0x6b4a2c), -18, 1.05, -9.75);
   for (let i = 0; i < 3; i++) B(2.2, 0.05, 0.4, M(0x8a5f37), -18, 0.5 + i * 0.6, -9.7);

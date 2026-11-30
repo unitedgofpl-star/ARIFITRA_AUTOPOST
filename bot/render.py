@@ -27,6 +27,8 @@ UA = {"User-Agent": "ASNGoDigital-Kantor/1.0 (+https://www.instagram.com/arifitr
 CADANGAN = {
     "desa": ["indonesia village", "rice field", "traditional market", "documents calculator", "village road"],
     "ai": ["laptop desk", "artificial intelligence", "office laptop", "data computer screen", "smartphone hand"],
+    "asn": ["office worker desk", "employee uniform", "office team", "signing document", "calendar planning"],
+    "naskah": ["official letter", "stamp document", "signing document", "filing cabinet", "paper documents desk"],
 }
 # foto yang tidak boleh dipakai: tokoh, politik, perang, berita
 TABU = set("""president presiden zelensky zelenskyy ukraine ukrainian russia putin trump biden obama jokowi prabowo minister menteri

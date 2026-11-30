@@ -164,7 +164,7 @@ Akun ini milik ASN. Robot hanya menerbitkan apa yang sudah Anda setujui di kanto
 
 - Setiap hari pukul **05:00 WIT** Robot Posting membangunkan workflow **Autopilot Konten**
   (`.github/workflows/autopilot.yml`). Tim membuat 6 carousel untuk jam tayang
-  08:00 · 11:00 · 13:30 · 16:30 · 19:30 · 21:30 WIT, dengan pilar Desa/Kampung dan AI untuk ASN bergantian.
+  08:00 · 11:00 · 13:30 · 16:30 · 19:30 · 21:30 WIT, dengan komposisi harian 2 Desa/Kampung, 2 Regulasi ASN, 1 Tata Naskah Dinas, 1 AI untuk ASN.
   2 dari 6 posting menyisipkan promosi produk.
 - Mode **otomatis** (bawaan): konten langsung terjadwal dan sampulnya dikirim ke Telegram dengan tombol *Batalkan*.
   Mode **tinjau**: draf menunggu tombol *Setujui*.

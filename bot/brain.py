@@ -16,7 +16,7 @@ BRIEF = (
     "Konteks merek: akun pribadi Arif Itra Muhammad (Instagram @arifitra_muhammad, Threads @arifitra_muhammad, Facebook). "
     "Arif adalah ASN, pejabat ahli perencanaan program di Dinas Pemberdayaan Masyarakat Kampung (DPMK) Kabupaten Kepulauan Yapen, Papua, "
     "sekaligus konten kreator dan pengusaha digital. Niche: (1) update pemerintahan desa/kampung: regulasi, berita, tata kelola, Dana Desa/ADD, "
-    "BUMDes/BUMKam, musyawarah, perencanaan dan keuangan desa; (2) perkembangan AI untuk ASN dan perangkat desa: tools, prompt, cara kerja lebih cepat. "
+    "BUMDes/BUMKam, musyawarah, perencanaan dan keuangan desa; (2) regulasi ASN: manajemen ASN, PPPK, kinerja dan SKP, disiplin, cuti, jabatan fungsional, kenaikan pangkat, gaji dan tunjangan, seleksi CASN; (3) tata naskah dinas: jenis dan format surat dinas, nota dinas, surat edaran, undangan, penomoran, kop, penandatanganan (a.n., u.b., Plt., Plh.), tembusan, kearsipan; (4) AI untuk ASN dan perangkat desa: tools, prompt, cara kerja lebih cepat. "
     "Audiens: ASN daerah, kepala dan perangkat desa/kampung, pendamping desa, pengurus BUMDes, calon ASN. Di Papua desa disebut kampung; tulis "
     "\"desa/kampung\" bila relevan. Produk (brand ASN Go Digital, toko lynk.id/asngodigital, aktivasi via WhatsApp 081389491337): Generator Naskah Dinas "
     "(pembuat surat dinas sesuai tata naskah dinas untuk pemda dan pemerintah desa) dan Simulasi CAT CPNS 2026/2027 (latihan SKD). Aturan wajib: bahasa "
@@ -147,13 +147,13 @@ def today():
 
 
 def research(pilar, ide, bahan):
-    pil = {"desa": "pemerintahan desa/kampung", "ai": "AI untuk ASN"}.get(pilar, "pilih yang paling berpotensi menarik engagement hari ini")
+    pil = {"desa": "pemerintahan desa/kampung", "asn": "regulasi ASN (manajemen ASN, PPPK, kinerja, disiplin, cuti, jabatan, kepegawaian)", "naskah": "tata naskah dinas (format surat dinas, penomoran, penandatanganan, tembusan, kearsipan)", "ai": "AI untuk ASN"}.get(pilar, "pilih yang paling berpotensi menarik engagement hari ini")
     return ask_json(
         f"Kamu tim riset kantor konten (Bagas: analis regulasi desa; Nadia: analis tren AI untuk ASN). {BRIEF}\nHari ini {today()}.\n"
         f"Pilar diminta: {pil}.\nIde dari Direktur: {ide or '(bebas, pilih topik evergreen yang paling dibutuhkan audiens)'}\n"
         f"Bahan riset dari Direktur (jadikan sumber utama bila ada, jangan menambah fakta spesifik di luar ini):\n"
         f"{bahan or '(tidak ada; gunakan pengetahuan umum yang mapan dan hindari angka/nomor yang tidak pasti)'}\n"
-        'Balas HANYA JSON: {"pilar":"desa|ai","topik":"judul topik","sudut":"sudut pandang unik","hook":"kalimat pembuka",'
+        'Balas HANYA JSON: {"pilar":"desa|asn|naskah|ai","topik":"judul topik","sudut":"sudut pandang unik","hook":"kalimat pembuka",'
         '"poin":["5-7 poin isi yang akurat"],"harus_dicek":["klaim/nomor yang wajib dicek sebelum terbit"],"alasan":"kenapa topik ini akan disimpan & dibagikan"}')
 
 
@@ -217,7 +217,7 @@ def intent(text, ctx=""):
         "- setujui: menyetujui draf yang sudah ada. - terbitkan: minta draf terakhir diterbitkan sekarang.\n- antrean: tanya jadwal/antrean. - obrolan: selain itu.\n"
         "Untuk produksi, isi topik selengkap mungkin (salin judul ide dari konteks bila merujuk nomor). Bila ada beberapa ide diminta, ambil yang pertama disebut.\n"
         "waktu: tanggal-jam tayang yang diminta dalam format YYYY-MM-DD HH:MM (zona WIT), atau 'sekarang', atau kosong bila tidak disebut. 'pagi' tanpa jam = 07:30, 'sore' = 16:30, 'malam' = 19:30.\n"
-        'Balas HANYA JSON: {"aksi":"produksi|setujui|terbitkan|antrean|obrolan","pilar":"desa|ai|","topik":"","waktu":""}')
+        'Balas HANYA JSON: {"aksi":"produksi|setujui|terbitkan|antrean|obrolan","pilar":"desa|asn|naskah|ai|","topik":"","waktu":""}')
 
 
 NASKAH_RULES = (

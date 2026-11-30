@@ -31,6 +31,9 @@ DEFAULT = {
 FORMAT = ["tips praktis langkah demi langkah", "kesalahan yang sering terjadi dan cara menghindarinya", "checklist siap pakai",
           "mitos vs fakta", "studi kasus/contoh nyata di kampung atau kantor", "panduan singkat regulasi/aturan main",
           "perbandingan cara lama vs cara baru", "template/format yang bisa langsung ditiru"]
+# komposisi 6 posting/hari: 2 desa, 2 regulasi ASN, 1 tata naskah dinas, 1 AI (urutan bergeser tiap hari)
+PILAR = ["desa", "asn", "naskah", "desa", "asn", "ai"]
+LABEL = {"desa": "Desa/Kampung", "asn": "Regulasi ASN", "naskah": "Tata Naskah Dinas", "ai": "AI untuk ASN"}
 HARI_SINGKAT = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"]
 
 
@@ -172,7 +175,7 @@ def jalan(paksa=False):
     hasil = []
     for j in kosong:
         i = urut.index(j) if j in urut else len(hasil)
-        pilar = "desa" if (i + target.toordinal()) % 2 == 0 else "ai"
+        pilar = PILAR[(i + target.toordinal()) % len(PILAR)]
         jual = "auto" if i % 3 == 2 else "tidak"  # 2 dari 6 posting menyisipkan promosi produk
         fmt = FORMAT[(target.toordinal() + i) % len(FORMAT)]
         ide = (f"Format konten: {fmt}. Pilih topik BARU yang berbeda dari yang sudah dibuat: "
@@ -183,7 +186,7 @@ def jalan(paksa=False):
             meta = json.loads((DRAFTS / did / "meta.json").read_text(encoding="utf-8"))
             topik = meta.get("topik", "")
             hindari.append(topik)
-            label = "Desa/Kampung" if pilar == "desa" else "AI untuk ASN"
+            label = LABEL[pilar]
             if c["mode"] == "otomatis":
                 folder = tb.approve(did, when, quiet=True)
                 tb.send_photo(folder / "slide-1.jpg", f"⏳ {j} WIT · {label}\n{topik}\n\nTerjadwal otomatis. Batalkan bila tidak cocok.",

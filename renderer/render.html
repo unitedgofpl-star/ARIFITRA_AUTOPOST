@@ -215,7 +215,7 @@ const VARS=[[cHero,cCircle,cPoster],[lBand,lCard],[nFull,nTop,nSide],[kCols,kSta
   const load=src=>src?new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src}):Promise.resolve(null);
   const deck=window.DECK||{},P=(window.PHOTOS||[]).slice();if(window.PHOTO)P[0]=window.PHOTO;
   const imgs=await Promise.all([0,1,2,3,4].map(i=>load(P[i])));LG=await load(window.LOGO);LW=await load(window.LOGOW);
-  PIL=deck.pilar||'desa';CRED=window.CREDITS||[];if(window.PHOTO)CRED[0]='';
+  PIL=(deck.pilar||'desa')==='desa'?'desa':'ai';CRED=window.CREDITS||[];if(window.PHOTO)CRED[0]='';
   const gy=deck.gaya||[0,0,0,0,0],out=[];
   KEYS.forEach((k,i)=>{const cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d');c.textBaseline='top';const V=VARS[i];V[(gy[i]||0)%V.length](c,deck[k]||{},imgs[i]);out.push(cv.toDataURL('image/jpeg',0.9))});
   document.getElementById('o').textContent='BEGIN\n'+out.join('\n')+'\nEND';

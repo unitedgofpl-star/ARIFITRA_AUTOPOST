@@ -405,8 +405,8 @@ def produce(args, bahan, photo, when=None, auto=False):
         lw = w.lower()
         if i == 0 and lw in ("desa", "kampung"):
             pilar = "desa"
-        elif i == 0 and lw == "ai":
-            pilar = "ai"
+        elif i == 0 and lw in ("ai", "asn", "naskah"):
+            pilar = lw
         elif lw.startswith("jual:"):
             produk = {"naskah": "naskah", "cat": "cat", "tidak": "none"}.get(lw[5:], "auto")
         else:
@@ -522,7 +522,7 @@ def run_publish(manual=False):
 
 COMMANDS = [
     ("menu", "Tampilkan menu tombol"),
-    ("produksi", "Buat carousel: /produksi desa|ai topik"),
+    ("produksi", "Buat carousel: /produksi desa|asn|naskah|ai topik"),
     ("jadwal", "Jadwal posting hari ini & besok"),
     ("autopilot", "Atur 6 posting otomatis/hari"),
     ("antrean", "Lihat draf & jadwal terbit"),
@@ -542,7 +542,7 @@ COMMANDS = [
 ]
 
 BTN = {
-    "🎨 Carousel Desa": "prod_desa", "🤖 Carousel AI": "prod_ai",
+    "🎨 Carousel Desa": "prod_desa", "🤖 Carousel AI": "prod_ai", "👔 Carousel ASN": "prod_asn", "📑 Carousel Naskah": "prod_naskah",
     "💡 Ide Konten": "ide", "📋 Antrean": "antrean", "🗓 Jadwal": "jadwal", "🤖 Autopilot": "autopilot",
     "🚀 Terbitkan": "terbitkan", "🏢 Status Kantor": "kantor",
     "💰 Promo Produk": "promo", "📈 Strategi Growth": "growth",
@@ -550,7 +550,7 @@ BTN = {
     "📝 Naskah Dinas": "surat", "📨 Balas Surat": "balas", "📄 Generator Naskah": "aplikasi",
 }
 APP_BTN = {"text": "📄 Generator Naskah", "web_app": {"url": APP_URL}} if APP_URL.startswith("https://") else "📄 Generator Naskah"
-KEYBOARD = {"keyboard": [["📝 Naskah Dinas", "📨 Balas Surat"], [APP_BTN], ["🗓 Jadwal", "🤖 Autopilot"], ["🎨 Carousel Desa", "🤖 Carousel AI"], ["💡 Ide Konten", "📋 Antrean"],
+KEYBOARD = {"keyboard": [["📝 Naskah Dinas", "📨 Balas Surat"], [APP_BTN], ["🗓 Jadwal", "🤖 Autopilot"], ["🎨 Carousel Desa", "👔 Carousel ASN"], ["📑 Carousel Naskah", "🤖 Carousel AI"], ["💡 Ide Konten", "📋 Antrean"],
                          ["🚀 Terbitkan", "🏢 Status Kantor"], ["💰 Promo Produk", "📈 Strategi Growth"],
                          ["👥 Tim", "❓ Bantuan"]],
             "resize_keyboard": True, "is_persistent": True, "input_field_placeholder": "Ketik perintah atau pilih tombol…"}
@@ -567,7 +567,8 @@ def show_menu():
          "• buatkan postingan tentang BUMKam, tayang besok jam 07.30\n• setujui\n• terbitkan sekarang",
          rk=KEYBOARD)
     send("Pintasan cepat:", kb=[
-        [{"text": "🎨 Carousel Desa", "callback_data": "m:prod_desa"}, {"text": "🤖 Carousel AI", "callback_data": "m:prod_ai"}],
+        [{"text": "🎨 Carousel Desa", "callback_data": "m:prod_desa"}, {"text": "👔 Carousel ASN", "callback_data": "m:prod_asn"}],
+        [{"text": "📑 Carousel Naskah", "callback_data": "m:prod_naskah"}, {"text": "🤖 Carousel AI", "callback_data": "m:prod_ai"}],
         [{"text": "📝 Naskah Dinas", "callback_data": "m:surat"}, {"text": "📨 Balas Surat", "callback_data": "m:balas"}],
         ([{"text": "📄 Buka Generator Naskah Dinas", "web_app": {"url": APP_URL}}] if APP_URL.startswith("https://") else []),
         [{"text": "🗓 Jadwal", "callback_data": "m:jadwal"}, {"text": "🤖 Autopilot", "callback_data": "m:autopilot"}],
@@ -595,8 +596,12 @@ def menu_action(key):
         return produce("desa", "", None)
     if key == "prod_ai":
         return produce("ai", "", None)
+    if key == "prod_asn":
+        return produce("asn", "", None)
+    if key == "prod_naskah":
+        return produce("naskah", "", None)
     if key == "ide":
-        return do_task("bagas", "Beri 5 ide carousel minggu ini: 3 tentang regulasi/tata kelola desa-kampung dan 2 tentang AI untuk ASN. Nomori 1-5, satu baris per ide, plus alasan singkat.", None)
+        return do_task("bagas", "Beri 6 ide carousel minggu ini: 2 tentang regulasi/tata kelola desa-kampung, 2 tentang regulasi ASN, 1 tentang tata naskah dinas, dan 1 tentang AI untuk ASN. Nomori 1-6, satu baris per ide, plus alasan singkat.", None)
     if key == "promo":
         return do_task("hendra", "Tulis 1 caption soft-selling singkat untuk produk ASN Go Digital yang paling cocok minggu ini, siap tempel di Instagram story.", None)
     if key == "growth":
@@ -635,7 +640,7 @@ NASKAH DINAS (Ayu)
 
 KONTEN
 
-/produksi [desa|ai] [jual:naskah|cat|tidak] topik
+/produksi [desa|asn|naskah|ai] [jual:naskah|cat|tidak] topik
   Tim membuat carousel 5 slide + caption. Balas (reply) sebuah berita/pasal dengan /produksi supaya dijadikan bahan riset. Kirim foto dengan caption /produksi untuk jadi sampul.
 /revisi ID instruksi — perbaiki draf
 /setuju ID [YYYY-MM-DD HH:MM | HH:MM | sekarang] — masukkan ke antrean terbit
@@ -833,7 +838,7 @@ def cmd_autopilot(args):
     jam = ", ".join(c["slot"])
     send(f"🤖 AUTOPILOT {'AKTIF' if c['aktif'] else 'MATI'}\n\n"
          f"• {len(c['slot'])} carousel per hari, tayang pukul {jam} WIT\n"
-         f"• Pilar bergantian: Desa/Kampung ↔ AI untuk ASN\n"
+         f"• Pilar per hari: 2 Desa/Kampung, 2 Regulasi ASN, 1 Tata Naskah Dinas, 1 AI untuk ASN\n"
          f"• Produksi dimulai pukul {c['produksi']} WIT setiap hari\n"
          f"• Mode {c['mode'].upper()}: " + ("draf langsung masuk jadwal; Anda tetap bisa membatalkan sebelum tayang." if c["mode"] == "otomatis"
                                              else "draf menunggu Anda menekan Setujui.") +
