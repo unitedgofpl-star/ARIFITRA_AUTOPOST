@@ -43,41 +43,87 @@ AGENTS = {
 SCHEMA = open(os.path.join(os.path.dirname(__file__), "deck_schema.json"), encoding="utf-8").read()
 
 
+class Sibuk(RuntimeError):
+    """Server AI sedang penuh/limit — boleh dicoba lagi atau pindah model."""
+
+
 def _post(url, body, headers):
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"content-type": "application/json", **headers}, method="POST")
-    try:
-        with urllib.request.urlopen(req, timeout=180) as r:
-            return json.loads(r.read().decode())
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"API {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+    import time
+    for i in range(3):  # coba ulang bila server sibuk
+        req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"content-type": "application/json", **headers}, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                return json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            msg = f"API {e.code}: {e.read().decode(errors='replace')[:300]}"
+            if e.code in (429, 500, 502, 503, 504, 529):
+                if i < 2:
+                    time.sleep((8, 20)[i])
+                    continue
+                raise Sibuk(msg) from None
+            raise RuntimeError(msg) from None
+        except (urllib.error.URLError, TimeoutError) as e:
+            if i < 2:
+                time.sleep(8)
+                continue
+            raise Sibuk(f"Jaringan: {e}") from None
+
+
+def _claude(prompt, big, files, key):
+    import base64
+    model = os.environ.get("CLAUDE_MODEL_BIG" if big else "CLAUDE_MODEL", "").strip() or "claude-sonnet-5-5"
+    content = []
+    for mime, data in files:
+        b = base64.b64encode(data).decode()
+        content.append({"type": "document", "source": {"type": "base64", "media_type": mime, "data": b}} if mime == "application/pdf"
+                       else {"type": "image", "source": {"type": "base64", "media_type": mime, "data": b}})
+    content.append({"type": "text", "text": prompt})
+    r = _post("https://api.anthropic.com/v1/messages",
+              {"model": model, "max_tokens": 4000, "messages": [{"role": "user", "content": content}]},
+              {"x-api-key": key, "anthropic-version": "2023-06-01"})
+    return "".join(b.get("text", "") for b in r.get("content", []))
+
+
+def _gemini(prompt, want_json, files, gkey):
+    import base64
+    utama = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
+    cadangan = [m.strip() for m in os.environ.get("GEMINI_FALLBACK", "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.5-flash").split(",") if m.strip()]
+    models = list(dict.fromkeys([utama] + cadangan))
+    cfg = {"responseMimeType": "application/json"} if want_json else {}
+    parts = [{"inline_data": {"mime_type": mime, "data": base64.b64encode(data).decode()}} for mime, data in files] + [{"text": prompt}]
+    err = None
+    for model in models:
+        try:
+            r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                      {"contents": [{"role": "user", "parts": parts}], "generationConfig": cfg},
+                      {"x-goog-api-key": gkey})
+            return "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+        except Sibuk as e:
+            err = e
+            print("Gemini sibuk, pindah model:", model)
+        except RuntimeError as e:
+            if "API 404" in str(e) or "API 400" in str(e) and "model" in str(e).lower():
+                err = e
+                print("Model tidak tersedia:", model)
+                continue
+            raise
+    raise Sibuk(f"Semua model Gemini sedang sibuk ({', '.join(models)}). Coba lagi beberapa menit lagi. Detail: {err}")
 
 
 def llm(prompt, big=False, want_json=False, files=None):
     """files: daftar (mime, bytes) — PDF atau gambar surat, dibaca langsung oleh model."""
-    import base64
     files = files or []
     key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
-    if key:
-        model = os.environ.get("CLAUDE_MODEL_BIG" if big else "CLAUDE_MODEL", "").strip() or "claude-sonnet-5-5"
-        content = []
-        for mime, data in files:
-            b = base64.b64encode(data).decode()
-            content.append({"type": "document", "source": {"type": "base64", "media_type": mime, "data": b}} if mime == "application/pdf"
-                           else {"type": "image", "source": {"type": "base64", "media_type": mime, "data": b}})
-        content.append({"type": "text", "text": prompt})
-        r = _post("https://api.anthropic.com/v1/messages",
-                  {"model": model, "max_tokens": 4000, "messages": [{"role": "user", "content": content}]},
-                  {"x-api-key": key, "anthropic-version": "2023-06-01"})
-        return "".join(b.get("text", "") for b in r.get("content", []))
     gkey = os.environ.get("GEMINI_API_KEY", "").strip()
+    if key:
+        try:
+            return _claude(prompt, big, files, key)
+        except Sibuk:
+            if not gkey:
+                raise
+            print("Claude sibuk, pindah ke Gemini")
     if gkey:
-        model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.8-flash"
-        cfg = {"responseMimeType": "application/json"} if want_json else {}
-        parts = [{"inline_data": {"mime_type": mime, "data": base64.b64encode(data).decode()}} for mime, data in files] + [{"text": prompt}]
-        r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                  {"contents": [{"role": "user", "parts": parts}], "generationConfig": cfg},
-                  {"x-goog-api-key": gkey})
-        return "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+        return _gemini(prompt, want_json, files, gkey)
     raise RuntimeError("Belum ada otak: isi secret ANTHROPIC_API_KEY (Claude) atau GEMINI_API_KEY (gratis).")
 
 
