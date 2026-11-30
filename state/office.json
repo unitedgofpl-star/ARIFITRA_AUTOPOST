@@ -31,18 +31,18 @@
    "at": "2026-11-30T14:33+09:00"
   },
   "yoga": {
-   "state": "on",
-   "text": "Menerbitkan",
+   "state": "idle",
+   "text": "Terkendala",
    "at": "2026-11-30T14:34+09:00"
   },
   "laras": {
-   "state": "on",
-   "text": "Menerbitkan",
+   "state": "idle",
+   "text": "Terkendala",
    "at": "2026-11-30T14:34+09:00"
   },
   "fajar": {
-   "state": "on",
-   "text": "Menerbitkan",
+   "state": "idle",
+   "text": "Terkendala",
    "at": "2026-11-30T14:34+09:00"
   },
   "maya": {
@@ -182,7 +182,7 @@
    "text": "Produksi 1128-0638 dimulai"
   }
  ],
- "updated": "2026-11-30T14:34:43+09:00",
+ "updated": "2026-11-30T15:00:44+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -221,8 +221,12 @@
    "folder": "2026-11-30_1434_strategi-pengelolaan-bumdes-atau-bumkam-",
    "publish_at": "2026-11-30T14:34:39+09:00",
    "topic": "Strategi Pengelolaan BUMDes atau BUMKam yang Efektif untuk Pendapatan Asli Kampung",
-   "status": "terjadwal",
-   "done": []
+   "status": "terbit",
+   "done": [
+    "instagram",
+    "threads",
+    "facebook_page"
+   ]
   },
   {
    "folder": "2026-11-30_1630_transparansi-pengelolaan-bumkam-untuk-ke",
