@@ -1,0 +1,145 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "indonesian village meeting room",
+  "village financial report discussion",
+  "transparent financial document office",
+  "digital bookkeeping village enterprise",
+  "community deliberation village hall"
+ ],
+ "cover": {
+  "title": "BUMKAM",
+  "badge": "PENGURUS WAJIB TAHU",
+  "red": "TRANSPARANSI KEUANGAN",
+  "navy": "BUKAN FORMALITAS !",
+  "sub": "Kunci utama membangun kepercayaan warga dan menjaga akuntabilitas unit usaha desa."
+ },
+ "s2": {
+  "title": "Prinsip Utama:",
+  "pill": "PENGELOLAAN BUMKAM",
+  "pill2": "TRANSPARANSI DAN AKUNTABILITAS",
+  "lead": "Pengelolaan yang terbuka memperkuat partisipasi aktif masyarakat desa/kampung.",
+  "label": "Di antaranya:",
+  "items": [
+   "Perkuat **partisipasi aktif** warga dalam ekonomi.",
+   "Susun **laporan berkala** untuk evaluasi kinerja.",
+   "Hindari **kesalahpahaman** antara pihak terkait.",
+   "Gunakan **teknologi sederhana** pencatatan rapi.",
+   "Gelar **musyawarah desa** untuk pertanggungjawaban."
+  ],
+  "note": "Sesuai dengan prinsip tata kelola yang baik dan akuntabel."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA KELOLA",
+  "line2": "BUMKAM YANG BAIK",
+  "line3": "DAN TERPERCAYA",
+  "lead": "Menjaga kredibilitas unit usaha melalui tata kelola yang transparan.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Keterbukaan laporan keuangan",
+   "Penyusunan berkala yang rapi",
+   "Evaluasi kinerja unit usaha",
+   "Pemanfaatan teknologi tepat",
+   "Musyawarah pertanggungjawaban"
+  ],
+  "note": "Pastikan selalu merujuk pada regulasi dan peraturan terbaru yang berlaku."
+ },
+ "s4": {
+  "title1": "PENGELOLAAN LAMA",
+  "title2": "PENGELOLAAN MODERN",
+  "pill": "MARI BERUBAH !",
+  "left": {
+   "head1": "YANG MASIH",
+   "head2": "DITINGGALKAN",
+   "items": [
+    {
+     "b": "Menutup",
+     "r": "informasi keuangan warga"
+    },
+    {
+     "b": "Menunda",
+     "r": "laporan pertanggungjawaban"
+    },
+    {
+     "b": "Mengabaikan",
+     "r": "musyawarah terbuka"
+    }
+   ]
+  },
+  "right": {
+   "head1": "YANG HARUS",
+   "head2": "DISEGERAKAN",
+   "items": [
+    {
+     "b": "Menyusun",
+     "r": "laporan secara berkala"
+    },
+    {
+     "b": "Memanfaatkan",
+     "r": "teknologi pencatatan"
+    },
+    {
+     "b": "Melaporkan",
+     "r": "lewat musyawarah"
+    },
+    {
+     "b": "Menjaga",
+     "r": "kepercayaan masyarakat"
+    }
+   ]
+  },
+  "banner1": "TINGKATKAN KREDIBILITAS BUMKAM",
+  "banner2": "WUJUDKAN TATA KELOLA TERBAIK !"
+ },
+ "s5": {
+  "title": "MULAI",
+  "pill": "LANGKAH NYATA",
+  "line2": "PENGURUS BUMDES",
+  "line3": "DAN APARATUR KAMPUNG",
+  "label": "Siapkan:",
+  "items": [
+   "Data keuangan unit usaha",
+   "Catatan transaksi harian",
+   "Dokumen laporan berkala",
+   "Bahan musyawarah warga",
+   "Komitmen keterbukaan"
+  ],
+  "box1": "Perkuat administrasi desa/kampung dengan dokumen resmi.",
+  "box2": "Gunakan Generator Naskah Dinas untuk surat yang praktis dan profesional.",
+  "accent": "profesional !"
+ },
+ "gaya": [
+  2,
+  0,
+  1,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "indonesian village meeting room",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Vernielingen_op_de_begraafplaats_in_Depok%2C_Bestanddeelnr_255-6833.jpg",
+   "credit": "Foto: Willem van de Poll (CC0)"
+  },
+  {
+   "q": "village financial report discussion",
+   "url": "https://live.staticflickr.com/65535/51951260039_585cbcb4db_b.jpg",
+   "credit": "Foto: President Of Ukraine (CC0)"
+  },
+  {
+   "q": "transparent financial document office",
+   "url": "https://live.staticflickr.com/65535/47958445157_3dde97385e_b.jpg",
+   "credit": "Foto: USAID Digital Development (CC BY)"
+  },
+  {
+   "q": "digital bookkeeping village enterprise",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Port_Royal%2C_SC_City_Government_Offices.JPG",
+   "credit": "Foto: Thomson200 (CC0)"
+  },
+  {
+   "q": "community deliberation village hall",
+   "url": "https://live.staticflickr.com/2733/4457095541_1f27254b69_b.jpg",
+   "credit": "Foto: Seattle City Council (PDM)"
+  }
+ ]
+}
