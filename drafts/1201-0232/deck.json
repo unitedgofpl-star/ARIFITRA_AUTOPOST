@@ -1,0 +1,135 @@
+{
+ "pilar": "naskah",
+ "foto": [
+  "official letter desk",
+  "signing document pen",
+  "red ink stamp",
+  "filing cabinet drawer",
+  "laptop typing desk"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "WAJIB PAHAM!",
+  "red": "BEDA A.N. DAN U.B.",
+  "navy": "SURAT DINAS SAH !",
+  "sub": "Pahami pendelegasian wewenang agar surat dinas tidak salah administrasi."
+ },
+ "s2": {
+  "title": "ATURAN:",
+  "pill": "PENGGUNAAN SURAT",
+  "pill2": "WEWENANG PENANDATANGANAN",
+  "lead": "Kesalahan singkatan membuat surat dinas dianggap tidak sah oleh atasan.",
+  "label": "Di antaranya:",
+  "items": [
+   "Gunakan **a.n.** untuk pelimpahan satu tingkat",
+   "Tulis **jabatan** secara lengkap di bawah nama",
+   "Gunakan **u.b.** untuk pelimpahan berjenjang",
+   "Pejabat penandatangan **bertanggung jawab**",
+   "Pastikan format **konsisten** di daerah"
+  ],
+  "note": "Cek selalu aturan internal instansi Anda."
+ },
+ "s3": {
+  "title": "PRINSIP UTAMA:",
+  "line2": "ADMINISTRASI SURAT",
+  "line3": "YANG BENAR",
+  "lead": "Ketepatan penandatanganan menjaga keabsahan dokumen resmi instansi.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Pelimpahan wewenang penandatanganan",
+   "Tanggung jawab substansi surat",
+   "Kesesuaian jabatan penandatangan",
+   "Konsistensi format kedinasan",
+   "Validitas administrasi kantor"
+  ],
+  "note": "Hindari salah penempatan singkatan pada naskah dinas."
+ },
+ "s4": {
+  "title1": "ATURAN A.N.",
+  "title2": "ATURAN U.B.",
+  "pill": "PAHAMI FORMATNYA !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "ATURAN A.N.",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "untuk satu tingkat di bawah"
+    },
+    {
+     "b": "Tulis",
+     "r": "nama dan NIP penandatangan"
+    },
+    {
+     "b": "Tetap",
+     "r": "bertanggung jawab penuh"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "ATURAN U.B.",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "untuk berjenjang dua tingkat"
+    },
+    {
+     "b": "Pastikan",
+     "r": "sesuai pendelegasian"
+    },
+    {
+     "b": "Cek",
+     "r": "regulasi instansi terkait"
+    },
+    {
+     "b": "Jaga",
+     "r": "keabsahan dokumen"
+    }
+   ]
+  },
+  "banner1": "TELITI SEBELUM MENANDATANGANI",
+  "banner2": "PATUHI TATA NASKAH DINAS !"
+ },
+ "s5": {
+  "title": "PANDUAN",
+  "pill": "PRAKTIS",
+  "line2": "SURAT RESMI",
+  "line3": "YANG TEPAT DAN SAH",
+  "label": "Siapkan:",
+  "items": [
+   "Draf surat dinas yang benar",
+   "Regulasi penandatanganan",
+   "Format jabatan lengkap",
+   "Aturan pendelegasian wewenang",
+   "Alat bantu penyusunan surat"
+  ],
+  "box1": "Gunakan Generator Naskah Dinas otomatis.",
+  "box2": "Kunjungi lynk.id/asngodigital untuk kemudahan praktis",
+  "accent": "SEKARANG !"
+ },
+ "gaya": [
+  2,
+  0,
+  1,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "letter desk"
+  },
+  {
+   "q": "signing document pen"
+  },
+  {
+   "q": "red ink stamp"
+  },
+  {
+   "q": "filing cabinet drawer"
+  },
+  {
+   "q": "laptop typing desk"
+  }
+ ]
+}
