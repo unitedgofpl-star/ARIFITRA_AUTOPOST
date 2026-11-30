@@ -2,7 +2,7 @@
  "agents": {
   "sinta": {
    "state": "done",
-   "text": "Menunggu persetujuan",
+   "text": "Terjadwal 01/12 11:00",
    "at": "2026-12-01T05:02+09:00"
   },
   "bagas": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "01/12 05:02",
+   "text": "Disetujui: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun → 01/12 11:00 WIT"
+  },
   {
    "at": "01/12 05:02",
    "text": "Draf 1201-0501 siap: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun"
@@ -180,13 +184,9 @@
   {
    "at": "28/11 18:52",
    "text": "Draf 1128-1852 siap: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun"
-  },
-  {
-   "at": "28/11 18:52",
-   "text": "Produksi 1128-1852 dimulai"
   }
  ],
- "updated": "2026-12-01T05:02:01+09:00",
+ "updated": "2026-12-01T05:02:02+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -247,6 +247,13 @@
    "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
    "status": "terjadwal",
    "done": []
+  },
+  {
+   "folder": "2026-12-01_1100_strategi-penyusunan-rencana-kerja-pemeri",
+   "publish_at": "2026-12-01T11:00:00+09:00",
+   "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
+   "status": "terjadwal",
+   "done": []
   }
  ],
  "drafts": [
@@ -259,11 +266,6 @@
    "id": "1201-0232",
    "topic": "Kunci Sahnya Surat Dinas: Memahami Perbedaan Atas Nama (a.n.) dan Untuk Beliau (u.b.)",
    "at": "2026-12-01T02:33+09:00"
-  },
-  {
-   "id": "1201-0501",
-   "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-   "at": "2026-12-01T05:02+09:00"
   }
  ],
  "last_reply": "Sinta: Siap, Pak Arif! Hari ini Minggu, 29 November 2026. Saya Sinta dari Kantor Virtual ASN Go Digital lantai 2 siap membantu Bapak mengelola kalender konten, jam tayang, dan antrean terbit untuk Instagram, Threads, dan Facebook @arifitra_muhammad.\n\nSebagai pengingat, saya tidak bisa membuat, menjadwalkan, atau menerbitkan postingan sendiri. Jika Bapak ingin postingan dibuat atau dijadwalkan, cukup ketik format seperti ini:\nbuatkan postingan tentang <topik> besok jam 07.30\nNanti tim produksi yang akan mengerjakannya. Saya juga tidak bisa membuka internet, jadi jika butuh data atau regulasi terbaru, silakan tempelkan teks sumbernya di sini agar akurat dan aman dari salah sebut pasal atau nomor tahun.\n\nSilakan sampaikan instruksi atau materi apa yang ingin kita antrekan untuk pekan ini, Pak Arif!",
@@ -283,9 +285,9 @@
      {
       "jam": "11:00",
       "topik": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-      "status": "draf",
-      "folder": "",
-      "id": "1201-0501"
+      "status": "terjadwal",
+      "folder": "2026-12-01_1100_strategi-penyusunan-rencana-kerja-pemeri",
+      "id": ""
      },
      {
       "jam": "13:30",
