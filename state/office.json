@@ -15,38 +15,44 @@
    "at": "2026-12-01T05:02+09:00"
   },
   "rizky": {
-   "state": "on",
-   "text": "Menulis naskah",
+   "state": "done",
+   "text": "Naskah siap",
    "at": "2026-12-01T05:02+09:00"
   },
   "ratna": {
-   "state": "on",
-   "text": "Menulis naskah",
+   "state": "done",
+   "text": "Naskah siap",
    "at": "2026-12-01T05:02+09:00"
   },
   "dewi": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "done",
+   "text": "Desain siap",
+   "at": "2026-12-01T05:02+09:00"
   },
   "yoga": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-01T05:02+09:00"
   },
   "laras": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-01T05:02+09:00"
   },
   "fajar": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-01T05:02+09:00"
   },
   "maya": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-01T05:02+09:00"
   },
   "hendra": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-01T05:02+09:00"
   },
   "putri": {
    "state": "idle",
@@ -179,7 +185,7 @@
    "text": "Disetujui: Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa → 29/11 08:30 WIT"
   }
  ],
- "updated": "2026-12-01T05:02:29+09:00",
+ "updated": "2026-12-01T05:02:36+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
