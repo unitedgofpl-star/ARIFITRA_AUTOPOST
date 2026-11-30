@@ -1,59 +1,50 @@
 {
  "agents": {
   "sinta": {
-   "state": "on",
-   "text": "Menyusun jadwal harian",
-   "at": "2026-12-01T05:01+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-12-01T02:32+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-12-01T05:01+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-12-01T02:32+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-12-01T05:01+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
-   "at": "2026-12-01T02:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
-   "at": "2026-12-01T02:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
-   "at": "2026-12-01T02:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-01T02:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-01T02:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-01T02:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-01T02:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-01T02:33+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "putri": {
    "state": "idle",
@@ -65,6 +56,10 @@
   }
  },
  "log": [
+  {
+   "at": "01/12 05:01",
+   "text": "Produksi 1201-0501 dimulai"
+  },
   {
    "at": "01/12 05:01",
    "text": "Autopilot: 6 slot untuk 01/12"
@@ -180,13 +175,9 @@
   {
    "at": "28/11 14:28",
    "text": "Sinta: Jadwalkan postingan dari ide dari bima diatas nomor 2"
-  },
-  {
-   "at": "28/11 14:27",
-   "text": "Sinta: Tes"
   }
  ],
- "updated": "2026-12-01T05:01:15+09:00",
+ "updated": "2026-12-01T05:01:17+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
