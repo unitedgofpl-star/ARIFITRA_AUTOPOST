@@ -4,8 +4,8 @@
     "at": "2026-12-01T03:46:08.570601+00:00"
   },
   "threads": {
-    "error": "HTTP 400 dari graph.threads.net: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AawAG4ZBWw0FKB3TbTt2266\"}}",
-    "at": "2026-12-01T03:46:08.893509+00:00"
+    "error": "Menunggu token baru (token lama ditolak Meta)",
+    "at": "2026-12-01T04:01:11.412593+00:00"
   },
   "facebook_page": {
     "error": "Menunggu token baru (token lama ditolak Meta)",
