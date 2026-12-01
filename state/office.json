@@ -2,7 +2,7 @@
  "agents": {
   "sinta": {
    "state": "done",
-   "text": "Menunggu persetujuan",
+   "text": "Terjadwal 02/12 16:30",
    "at": "2026-12-02T05:02+09:00"
   },
   "bagas": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "02/12 05:02",
+   "text": "Disetujui: Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa → 02/12 16:30 WIT"
+  },
   {
    "at": "02/12 05:02",
    "text": "Draf 1202-0502 siap: Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa"
@@ -180,13 +184,9 @@
   {
    "at": "01/12 05:01",
    "text": "Produksi 1201-0501 dimulai"
-  },
-  {
-   "at": "01/12 05:01",
-   "text": "Autopilot: 6 slot untuk 01/12"
   }
  ],
- "updated": "2026-12-02T05:02:27+09:00",
+ "updated": "2026-12-02T05:02:28+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -305,6 +305,13 @@
    "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
    "status": "terjadwal",
    "done": []
+  },
+  {
+   "folder": "2026-12-02_1630_membuat-draf-laporan-perencanaan-kampung",
+   "publish_at": "2026-12-02T16:30:00+09:00",
+   "topic": "Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa",
+   "status": "terjadwal",
+   "done": []
   }
  ],
  "drafts": [
@@ -317,11 +324,6 @@
    "id": "1201-0232",
    "topic": "Kunci Sahnya Surat Dinas: Memahami Perbedaan Atas Nama (a.n.) dan Untuk Beliau (u.b.)",
    "at": "2026-12-01T02:33+09:00"
-  },
-  {
-   "id": "1202-0502",
-   "topic": "Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa",
-   "at": "2026-12-02T05:02+09:00"
   }
  ],
  "last_reply": "Sinta: Siap, Pak Arif! Hari ini Minggu, 29 November 2026. Saya Sinta dari Kantor Virtual ASN Go Digital lantai 2 siap membantu Bapak mengelola kalender konten, jam tayang, dan antrean terbit untuk Instagram, Threads, dan Facebook @arifitra_muhammad.\n\nSebagai pengingat, saya tidak bisa membuat, menjadwalkan, atau menerbitkan postingan sendiri. Jika Bapak ingin postingan dibuat atau dijadwalkan, cukup ketik format seperti ini:\nbuatkan postingan tentang <topik> besok jam 07.30\nNanti tim produksi yang akan mengerjakannya. Saya juga tidak bisa membuka internet, jadi jika butuh data atau regulasi terbaru, silakan tempelkan teks sumbernya di sini agar akurat dan aman dari salah sebut pasal atau nomor tahun.\n\nSilakan sampaikan instruksi atau materi apa yang ingin kita antrekan untuk pekan ini, Pak Arif!",
@@ -355,9 +357,9 @@
      {
       "jam": "16:30",
       "topik": "Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa",
-      "status": "draf",
-      "folder": "",
-      "id": "1202-0502"
+      "status": "terjadwal",
+      "folder": "2026-12-02_1630_membuat-draf-laporan-perencanaan-kampung",
+      "id": ""
      },
      {
       "jam": "19:30",
