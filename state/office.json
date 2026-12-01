@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-02T05:02+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-02T05:02+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-02T05:02+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-02T05:02+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Draf 1201-0232 siap: Kunci Sahnya Surat Dinas: Memahami Perbedaan Atas Nama (a.n.) dan Untuk Beliau (u.b.)"
   }
  ],
- "updated": "2026-12-02T05:02:11+09:00",
+ "updated": "2026-12-02T05:02:14+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
