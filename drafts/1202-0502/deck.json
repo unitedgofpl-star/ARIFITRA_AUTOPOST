@@ -1,0 +1,135 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village office desk paper document",
+  "community meeting empty room chair",
+  "laptop computer financial chart screen",
+  "archive cabinet folder document file",
+  "calendar desk planning notebook pen"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "STRATEGI AKHIR TAHUN",
+  "red": "WAKTU TERUS BERJALAN",
+  "navy": "BAGAIMANA KESIAPAN ANDA?",
+  "sub": "Simak panduan penyusunan dokumen perencanaan desa/kampung menjelang tutup tahun anggaran."
+ },
+ "s2": {
+  "title": "LANGKAH KUNCI:",
+  "pill": "TAHAPAN PERENCANAAN",
+  "pill2": "EVALUASI DAN MUSYAWARAH",
+  "lead": "Pastikan dokumen Rencana Kerja Pemerintah tersusun tepat waktu dan partisipatif.",
+  "label": "Di antaranya:",
+  "items": [
+   "Melakukan **evaluasi pelaksanaan** kegiatan tahun berjalan.",
+   "Mengadakan **musyawarah kampung** melibatkan masyarakat.",
+   "Menyelaraskan **program prioritas** dengan kebijakan daerah.",
+   "Memastikan **ketepatan waktu** penginputan data sistem.",
+   "Menyusun **dokumen akhir** secara transparan."
+  ],
+  "note": "Perencanaan yang matang adalah kunci keberhasilan pembangunan desa/kampung."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "PENGELOLAAN DANA",
+  "line3": "DAN LAPORAN KAMPUNG",
+  "lead": "Perhatikan aspek krusial dalam merampungkan dokumen perencanaan akhir tahun.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Kesesuaian jadwal tahapan regulasi",
+   "Batas waktu pengesahan dokumen",
+   "Keterlibatan tokoh adat setempat",
+   "Pemanfaatan alat bantu digital",
+   "Validasi data keuangan desa"
+  ],
+  "note": "Ketelitian dalam penyusunan laporan menghindarkan kendala administrasi."
+ },
+ "s4": {
+  "title1": "STRATEGI PENYUSUNAN",
+  "title2": "DOKUMEN DESA/KAMPUNG",
+  "pill": "EFEKTIF DAN EFISIEN!",
+  "left": {
+   "head1": "YANG HARUS",
+   "head2": "DIHINDARI",
+   "items": [
+    {
+     "b": "Menunda",
+     "r": "pengumpulan data usulan warga."
+    },
+    {
+     "b": "Mengabaikan",
+     "r": "jadwal tahapan regulasi."
+    },
+    {
+     "b": "Melewatkan",
+     "r": "musyawarah bersama warga."
+    }
+   ]
+  },
+  "right": {
+   "head1": "YANG HARUS",
+   "head2": "DILAKUKAN",
+   "items": [
+    {
+     "b": "Melakukan",
+     "r": "evaluasi program berjalan."
+    },
+    {
+     "b": "Memanfaatkan",
+     "r": "teknologi digital kerja."
+    },
+    {
+     "b": "Menyelaraskan",
+     "r": "kebijakan daerah terkait."
+    },
+    {
+     "b": "Menyusun",
+     "r": "laporan secara transparan."
+    }
+   ]
+  },
+  "banner1": "OPTIMALKAN KINERJA APARATUR",
+  "banner2": "WAKTU PENYUSUNAN TERBATAS!"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "PENTING",
+  "line2": "PERENCANAAN DESA",
+  "line3": "KAMPUNG BERKUALITAS",
+  "label": "Siapkan:",
+  "items": [
+   "Data realisasi anggaran berjalan",
+   "Dokumen usulan warga kampung",
+   "Hasil musyawarah masyarakat",
+   "Perangkat teknologi pendukung",
+   "Jadwal resmi dari pemerintah"
+  ],
+  "box1": "Pastikan seluruh tahapan sesuai regulasi daerah.",
+  "box2": "Rencanakan program pembangunan kampung dengan teliti.",
+  "accent": "Tepat waktu!"
+ },
+ "gaya": [
+  1,
+  1,
+  1,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "village office desk paper document"
+  },
+  {
+   "q": "community empty room chair"
+  },
+  {
+   "q": "laptop computer financial chart screen"
+  },
+  {
+   "q": "archive cabinet folder document file"
+  },
+  {
+   "q": "calendar desk planning notebook pen"
+  }
+ ]
+}
