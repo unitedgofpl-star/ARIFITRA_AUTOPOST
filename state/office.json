@@ -5,24 +5,22 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "on",
+   "text": "Meriset topik",
    "at": "2026-12-02T05:01+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "on",
+   "text": "Meriset topik",
    "at": "2026-12-02T05:01+09:00"
   },
   "rizky": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-02T05:01+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "ratna": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-02T05:01+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "dewi": {
    "state": "idle",
@@ -58,6 +56,10 @@
   }
  },
  "log": [
+  {
+   "at": "02/12 05:01",
+   "text": "Produksi 1202-0501 dimulai"
+  },
   {
    "at": "02/12 05:01",
    "text": "Produksi 1202-0501 dimulai"
@@ -173,13 +175,9 @@
   {
    "at": "30/11 11:48",
    "text": "Disetujui: Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung → 30/11 16:30 WIT"
-  },
-  {
-   "at": "30/11 11:48",
-   "text": "Draf 1130-1147 siap: Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung"
   }
  ],
- "updated": "2026-12-02T05:01:22+09:00",
+ "updated": "2026-12-02T05:01:27+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
