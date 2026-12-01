@@ -1,7 +1,7 @@
 {
   "instagram": {
-    "error": "HTTP 400 dari graph.facebook.com: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 01-Dec-26 00:00:00 PST. The current time is Tuesday, 01-Dec-26 02:31:08 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AhnxkEZtCSTL2ML42KkOeoh\"}}",
-    "at": "2026-12-01T10:31:08.251554+00:00"
+    "error": "Menunggu token baru (token lama ditolak Meta)",
+    "at": "2026-12-01T10:46:07.940538+00:00"
   },
   "threads": {
     "error": "Menunggu token baru (token lama ditolak Meta)",
