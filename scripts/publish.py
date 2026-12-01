@@ -14,11 +14,24 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 QUEUE = ROOT / "queue"
+RUSAK = ROOT / "state" / "token_rusak.json"  # sidik jari token yang sudah ditolak Meta
+AUTH_ERR = ("code\":190", "OAuthException", "Error validating access token", "session has been invalidated",
+            "access token has expired", "Invalid OAuth access token", "code\":102")
+
+
+def sidik(tok):
+    import hashlib
+    return hashlib.sha256(tok.encode()).hexdigest()[:12]
+
+
+def token_error(msg):
+    m = str(msg).lower()
+    return any(k.lower() in m for k in AUTH_ERR)
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
 GV = os.environ.get("GRAPH_VERSION", "").strip()  # kosong = versi default aplikasi Meta
@@ -125,6 +138,9 @@ def run():
         raise RuntimeError("GITHUB_REPOSITORY kosong; jalankan lewat GitHub Actions.")
     now = datetime.now(timezone.utc)
     events = []
+    rusak = json.loads(RUSAK.read_text(encoding="utf-8")) if RUSAK.exists() else {}
+    rusak0 = dict(rusak)
+    telat = {}  # posting tertunda >1 jam dicicil: 1 per platform per putaran (±15 menit)
     for folder in sorted(p for p in QUEUE.iterdir() if p.is_dir()) if QUEUE.exists() else []:
         pj = folder / "post.json"
         if not pj.exists():
@@ -145,6 +161,15 @@ def run():
             if not all(env(k) for k in keys):
                 status[name] = {"skip": "secret belum diisi"}
                 continue
+            fp = sidik(env(keys[1]))
+            if rusak.get(name) == fp:  # token ini sudah ditolak; tunggu token baru tanpa spam
+                if "Menunggu token baru" not in status.get(name, {}).get("error", ""):
+                    status[name] = {"error": "Menunggu token baru (token lama ditolak Meta)", "at": datetime.now(timezone.utc).isoformat()}
+                continue
+            if now - when > timedelta(hours=1):
+                if telat.get(name):
+                    continue
+                telat[name] = True
             print(f"{folder.name} → {name}")
             if DRY:
                 print("  DRY_RUN: tidak benar-benar diposting")
@@ -153,11 +178,19 @@ def run():
                 status[name] = {"id": fn(post, urls), "at": datetime.now(timezone.utc).isoformat()}
                 print("  terbit:", status[name]["id"])
                 events.append((folder.name, name, True, status[name]["id"]))
+                rusak.pop(name, None)
             except Exception as e:  # dicoba lagi pada jadwal berikutnya
                 status[name] = {"error": str(e)[:600], "at": datetime.now(timezone.utc).isoformat()}
                 print("  GAGAL:", e)
-                events.append((folder.name, name, False, str(e)[:300]))
+                if token_error(e):
+                    rusak[name] = fp
+                    events.append((folder.name, name, False, "TOKEN"))
+                else:
+                    events.append((folder.name, name, False, str(e)[:300]))
         sp.write_text(json.dumps(status, indent=2, ensure_ascii=False), encoding="utf-8")
+    if rusak != rusak0:
+        RUSAK.parent.mkdir(exist_ok=True)
+        RUSAK.write_text(json.dumps(rusak, indent=1), encoding="utf-8")
     return events
 
 
@@ -178,8 +211,15 @@ def notify(ev):
         ok = " · ".join(f"{nama.get(p, p)} ✓" for p, o, _ in rows if o)
         bad = [(p, m) for p, o, m in rows if not o]
         text = (f"{'✅' if not bad else '⚠️'} Terbit: {topik}\n{ok}" if ok else f"❌ Gagal terbit: {topik}")
+        tokbad = [p for p, m in bad if m == "TOKEN"]
+        bad = [(p, m) for p, m in bad if m != "TOKEN"]
         if bad:
             text += "\n" + "\n".join(f"{nama.get(p, p)} gagal: {str(m)[:200]}" for p, m in bad) + "\nAkan dicoba lagi otomatis."
+        if tokbad:
+            sec = {"instagram": "IG_TOKEN", "threads": "THREADS_TOKEN", "facebook_page": "FB_PAGE_TOKEN"}
+            text += ("\n\n🔑 Token " + ", ".join(nama.get(p, p) for p in tokbad) + " ditolak Meta (sesi Facebook direset, misalnya karena ganti "
+                     "kata sandi). Posting ke platform ini DIJEDA, tidak akan ada pesan gagal berulang.\nPerbarui secret "
+                     + ", ".join(sec.get(p, p) for p in tokbad) + " di GitHub; robot otomatis melanjutkan semua posting yang tertunda begitu token baru terpasang.")
         try:
             call("POST", f"https://api.telegram.org/bot{tok}/sendMessage", {"chat_id": owner, "text": text})
         except Exception as e:  # noqa: BLE001
