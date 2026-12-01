@@ -1,14 +1,14 @@
 {
   "instagram": {
-    "error": "Menunggu token baru (token lama ditolak Meta)",
-    "at": "2026-12-01T04:01:11.412434+00:00"
+    "id": "18115119932612959",
+    "at": "2026-12-01T07:01:42.101241+00:00"
   },
   "threads": {
     "id": "18122004632591529",
     "at": "2026-11-30T07:31:30.429468+00:00"
   },
   "facebook_page": {
-    "error": "Menunggu token baru (token lama ditolak Meta)",
-    "at": "2026-12-01T04:01:11.412449+00:00"
+    "error": "HTTP 403 dari graph.facebook.com: {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AJ6r6sHaq5fBWp6FK-9Sww4\"}}",
+    "at": "2026-12-01T07:01:42.371408+00:00"
   }
 }
