@@ -1,0 +1,131 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "employee checklist",
+  "desk calendar",
+  "archive filing",
+  "laptop keyboard"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "WAJIB PAHAM!",
+  "red": "SKP AKHIR TAHUN",
+  "navy": "JANGAN PANIK LAGI !",
+  "sub": "Strategi jitu merampungkan evaluasi kinerja dan Sasaran Kinerja Pegawai tanpa cemas."
+ },
+ "s2": {
+  "title": "LANGKAH NYATA:",
+  "pill": "PANDUAN PRAKTIS",
+  "pill2": "SKP AKHIR TAHUN",
+  "lead": "Ikuti tahapan sistematis untuk merampungkan laporan kinerja tanpa kendala.",
+  "label": "Di antaranya:",
+  "items": [
+   "1. Periksa kembali **dokumen SKP** yang telah disepakati bersama.",
+   "2. Kumpulkan seluruh **bukti dukung** tugas jabatan periode berjalan.",
+   "3. Lakukan **evaluasi mandiri** capaian indikator kinerja individu.",
+   "4. Koordinasikan progres **pengisian aplikasi** kepegawaian daerah.",
+   "5. Pastikan tahapan **pengunggahan selesai** sebelum batas waktu."
+  ],
+  "note": "Pastikan peraturan BKN dan jadwal penutupan sistem dipatuhi."
+ },
+ "s3": {
+  "title": "PRINSIP KERJA:",
+  "line2": "FOKUS TUNTASKAN",
+  "line3": "TARGET KINERJA",
+  "lead": "Perhatikan fokus utama agar proses evaluasi berjalan lancar dan tepat waktu.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Validasi target utama",
+   "Kelengkapan bukti dukung",
+   "Kesesuaian indikator",
+   "Koordinasi tim penilai",
+   "Kepatuhan batas waktu"
+  ],
+  "note": "Ketelitian dalam pemberkasan menentukan kesuksesan evaluasi."
+ },
+ "s4": {
+  "title1": "STRATEGI LAMA",
+  "title2": "STRATEGI BARU",
+  "pill": "LEBIH EFEKTIF !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "SITUASI LAMA",
+   "items": [
+    {
+     "b": "Tunda",
+     "r": "pekerjaan hingga detik akhir"
+    },
+    {
+     "b": "Abai",
+     "r": "pengumpulan bukti dukung"
+    },
+    {
+     "b": "Pasif",
+     "r": "menunggu instruksi atasan"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "SITUASI BARU",
+   "items": [
+    {
+     "b": "Cicil",
+     "r": "pengisian dokumen berkala"
+    },
+    {
+     "b": "Rapikan",
+     "r": "seluruh arsip penugasan"
+    },
+    {
+     "b": "Aktif",
+     "r": "koordinasi dengan tim"
+    }
+   ]
+  },
+  "banner1": "HINDARI KETERLAMBATAN",
+  "banner2": "SEGERA LAKUKAN EVALUASI !"
+ },
+ "s5": {
+  "title": "TINDAKAN",
+  "pill": "FINALISASI",
+  "line2": "RAPATKAN BARISAN",
+  "line3": "HADAPI AKHIR TAHUN",
+  "label": "Siapkan:",
+  "items": [
+   "Dokumen SKP",
+   "Bukti dukung",
+   "Akses aplikasi",
+   "Catatan kinerja",
+   "Waktu khusus"
+  ],
+  "box1": "Gunakan alat bantu digital yang sah untuk percepat laporan.",
+  "box2": "Optimalkan persiapan akhir tahun dengan panduan praktis dan efisien melalui sistem digital terpadu untuk hasil maksimal",
+  "accent": "MAKSIMAL !"
+ },
+ "gaya": [
+  0,
+  0,
+  2,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "employee checklist"
+  },
+  {
+   "q": "desk calendar"
+  },
+  {
+   "q": "archive filing"
+  },
+  {
+   "q": "laptop keyboard"
+  }
+ ]
+}
