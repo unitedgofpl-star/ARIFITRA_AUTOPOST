@@ -1,0 +1,135 @@
+{
+ "pilar": "ai",
+ "foto": [
+  "laptop desk typing screen",
+  "village office desk papers",
+  "village documents archive box",
+  "village hall empty room",
+  "computer screen code data"
+ ],
+ "cover": {
+  "title": "APARATUR",
+  "badge": "FAKTA TEKNOLOGI!",
+  "red": "DRAF LAPORAN KAMPUNG",
+  "navy": "BUKAN BERHARI-HARI LAGI",
+  "sub": "Menyusun draf perencanaan desa atau kampung kini jauh lebih cepat menggunakan kecerdasan buatan."
+ },
+ "s2": {
+  "title": "PENYUSUNAN:",
+  "pill": "KONSEPTUAL DESA",
+  "pill2": "EFISIENSI ADMINISTRASI KAMPUNG",
+  "lead": "AI berfungsi sebagai alat bantu penulisan draf awal secara sistematis.",
+  "label": "Di antaranya:",
+  "items": [
+   "**AI** membantu susun draf awal perencanaan",
+   "**Data** mutlak dari hasil musyawarah warga",
+   "**Koreksi** mendalam wajib oleh sekretaris kampung",
+   "**Efisiensi** waktu kerja perangkat meningkat drastis",
+   "**Regulasi** daerah tetap menjadi acuan utama"
+  ],
+  "note": "Pemanfaatan teknologi mempercepat proses administrasi pemerintahan kampung."
+ },
+ "s3": {
+  "title": "PRINSIP UTAMA:",
+  "line2": "PEMANFAATAN AI",
+  "line3": "DALAM ADMINISTRASI",
+  "lead": "Penggunaan teknologi harus tetap mematuhi regulasi dan substansi aturan yang berlaku.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Batasan penggunaan AI",
+   "Validasi data warga",
+   "Penyusunan struktur draf",
+   "Koreksi sekretaris kampung",
+   "Kepatuhan aturan lokal"
+  ],
+  "note": "Pastikan seluruh hasil draf diverifikasi sebelum ditetapkan secara resmi."
+ },
+ "s4": {
+  "title1": "CARA PENYUSUNAN",
+  "title2": "MANUAL VERSUS AI",
+  "pill": "PILIHAN TEPAT!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "CARA LAMA",
+   "items": [
+    {
+     "b": "Menulis",
+     "r": "draf manual berhari-hari"
+    },
+    {
+     "b": "Menyusun",
+     "r": "kalimat dari awal lagi"
+    },
+    {
+     "b": "Mencari",
+     "r": "format secara konvensional"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "CARA DIGITAL",
+   "items": [
+    {
+     "b": "Membuat",
+     "r": "draf awal lebih cepat"
+    },
+    {
+     "b": "Menyusun",
+     "r": "struktur kalimat sistematis"
+    },
+    {
+     "b": "Memeriksa",
+     "r": "kesesuaian data aturan"
+    },
+    {
+     "b": "Memastikan",
+     "r": "hasil verifikasi valid"
+    }
+   ]
+  },
+  "banner1": "OPTIMALKAN KINERJA APARATUR",
+  "banner2": "KAMPUNG LEBIH PRODUKTIF !"
+ },
+ "s5": {
+  "title": "TINDAKAN",
+  "pill": "LANGKAH NYATA",
+  "line2": "MULAI SEKARANG",
+  "line3": "PERCEPAT ADMINISTRASI",
+  "label": "Siapkan:",
+  "items": [
+   "Data musyawarah warga",
+   "Komponen perencanaan",
+   "Regulasi daerah terbaru",
+   "Panduan prompt AI",
+   "Tim verifikasi draf"
+  ],
+  "box1": "Gunakan alat bantu digital secara bijak dan terarah",
+  "box2": "Tingkatkan kualitas tata kelola pemerintahan kampung demi",
+  "accent": "PELAYANAN MAKSIMAL!"
+ },
+ "gaya": [
+  1,
+  1,
+  1,
+  0,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "laptop desk typing screen"
+  },
+  {
+   "q": "village office desk papers"
+  },
+  {
+   "q": "village documents archive box"
+  },
+  {
+   "q": "village hall empty room"
+  },
+  {
+   "q": "computer screen code data"
+  }
+ ]
+}
