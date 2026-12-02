@@ -1,0 +1,135 @@
+{
+ "pilar": "ai",
+ "foto": [
+  "laptop computer desk",
+  "document paperwork desk",
+  "digital screen analytics",
+  "typing keyboard office",
+  "business planning notes"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "JANGAN SALAH CARA",
+  "red": "KAK KAMPUNG KILAT",
+  "navy": "PAKAI AI MENITAN !",
+  "sub": "Bongkar mitos pembuatan dokumen perencanaan kegiatan desa dan kampung agar selesai tepat waktu tanpa pusing."
+ },
+ "s2": {
+  "title": "FAKTA AI:",
+  "pill": "ASISTEN DRAF AWAL",
+  "pill2": "BUKAN PENULIS UTAMA",
+  "lead": "AI membantu menyusun kerangka kerja desa dengan cepat namun tetap butuh ketelitian manusia.",
+  "label": "Di antaranya:",
+  "items": [
+   "AI menyusun **struktur berpikir** kerangka acara",
+   "Masukkan **data dasar** nama dan anggaran",
+   "Hasil draf wajib **verifikasi manual** aparatur",
+   "Teknologi mempercepat **penyelesaian administrasi**",
+   "Selalu jaga **kerahasiaan data** internal kampung"
+  ],
+  "note": "AI adalah alat bantu percepatan administrasi desa."
+ },
+ "s3": {
+  "title": "MENGAPA PENTING",
+  "line2": "URGENSI ADMINISTRASI",
+  "line3": "DESA KAMPUNG",
+  "lead": "Penyusunan dokumen teknis sering memakan waktu lama dan menghambat pelaporan kegiatan.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Penyusunan kerangka kerja cepat",
+   "Efisiensi waktu perangkat desa",
+   "Standar isi dokumen kegiatan",
+   "Validasi data anggaran kampung",
+   "Kepatuhan aturan teknis daerah"
+  ],
+  "note": "Pastikan kesesuaian format dengan pedoman teknis terbaru daerah."
+ },
+ "s4": {
+  "title1": "KESALAHAN UMUM",
+  "title2": "CARA TEPAT",
+  "pill": "HINDARI SALAH CARA !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "SALAH",
+   "items": [
+    {
+     "b": "Salin mentah",
+     "r": "tanpa edit isi dokumen"
+    },
+    {
+     "b": "Percaya",
+     "r": "hasil AI seratus persen"
+    },
+    {
+     "b": "Abaikan",
+     "r": "regulasi keuangan desa"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "BENAR",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "AI sebagai draf awal"
+    },
+    {
+     "b": "Sesuaikan",
+     "r": "dengan data anggaran"
+    },
+    {
+     "b": "Verifikasi",
+     "r": "manual oleh aparatur"
+    },
+    {
+     "b": "Periksa",
+     "r": "aturan teknis daerah"
+    }
+   ]
+  },
+  "banner1": "ADMINISTRASI KAMPUNG TEPAT WAKTU",
+  "banner2": "KUALITAS LAPORAN TERJAGA !"
+ },
+ "s5": {
+  "title": "MULAI",
+  "pill": "LANGKAH PRAKTIS",
+  "line2": "SUSUN KAK",
+  "line3": "DENGAN CEPAT",
+  "label": "Siapkan:",
+  "items": [
+   "Data kegiatan dan sasaran",
+   "Anggaran dana kampung",
+   "Perangkat AI yang aman",
+   "Pedoman teknis daerah",
+   "Waktu verifikasi data"
+  ],
+  "box1": "Butuh bantuan cepat menyusun naskah dan dokumen dinas?",
+  "box2": "Gunakan Generator Naskah Dinas untuk instansi dan desa melalui",
+  "accent": "asngodigital !"
+ },
+ "gaya": [
+  0,
+  0,
+  1,
+  0,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "laptop computer desk"
+  },
+  {
+   "q": "document paperwork desk"
+  },
+  {
+   "q": "digital screen analytics"
+  },
+  {
+   "q": "typing keyboard office"
+  },
+  {
+   "q": "business planning notes"
+  }
+ ]
+}
