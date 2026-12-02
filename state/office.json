@@ -1,58 +1,58 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "5 konten terjadwal",
-   "at": "2026-12-02T05:03+09:00"
+   "state": "on",
+   "text": "Menyusun jadwal harian",
+   "at": "2026-12-03T05:01+09:00"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:02+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:02+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:03+09:00"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:03+09:00"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:03+09:00"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:03+09:00"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:03+09:00"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:03+09:00"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:03+09:00"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-02T05:03+09:00"
   },
   "putri": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "03/12 05:01",
+   "text": "Autopilot: 6 slot untuk 03/12"
+  },
   {
    "at": "02/12 05:03",
    "text": "Autopilot selesai: 5/6 carousel"
@@ -180,13 +184,9 @@
   {
    "at": "01/12 05:02",
    "text": "Disetujui: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun → 01/12 13:30 WIT"
-  },
-  {
-   "at": "01/12 05:02",
-   "text": "Draf 1201-0502 siap: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun"
   }
  ],
- "updated": "2026-12-02T05:03:14+09:00",
+ "updated": "2026-12-03T05:01:25+09:00",
  "queue": [
   {
    "folder": "2026-11-28_1853_strategi-penyusunan-rencana-kerja-pemeri",
@@ -296,35 +296,35 @@
    "folder": "2026-12-02_1100_strategi-pengelolaan-bumdes-atau-bumkam-",
    "publish_at": "2026-12-02T11:00:00+09:00",
    "topic": "Strategi Pengelolaan BUMDes atau BUMKam yang Efektif untuk Pendapatan Asli Kampung",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-02_1330_strategi-pengelolaan-kinerja-dan-skp-bag",
    "publish_at": "2026-12-02T13:30:00+09:00",
    "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-02_1630_membuat-draf-laporan-perencanaan-kampung",
    "publish_at": "2026-12-02T16:30:00+09:00",
    "topic": "Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-02_1930_strategi-penyusunan-rencana-kerja-pemeri",
    "publish_at": "2026-12-02T19:30:00+09:00",
    "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-02_2130_strategi-pengelolaan-kinerja-dan-skp-bag",
    "publish_at": "2026-12-02T21:30:00+09:00",
    "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   }
  ],
@@ -344,8 +344,8 @@
  "jadwal": {
   "hari": [
    {
-    "tanggal": "2026-12-02",
-    "label": "Rabu, 2 Desember 2026",
+    "tanggal": "2026-12-03",
+    "label": "Kamis, 3 Desember 2026",
     "items": [
      {
       "jam": "08:00",
@@ -356,44 +356,44 @@
      },
      {
       "jam": "11:00",
-      "topik": "Strategi Pengelolaan BUMDes atau BUMKam yang Efektif untuk Pendapatan Asli Kampung",
-      "status": "terjadwal",
-      "folder": "2026-12-02_1100_strategi-pengelolaan-bumdes-atau-bumkam-",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "13:30",
-      "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-      "status": "terjadwal",
-      "folder": "2026-12-02_1330_strategi-pengelolaan-kinerja-dan-skp-bag",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "16:30",
-      "topik": "Membuat Draf Laporan Perencanaan Kampung Lebih Cepat dengan AI bagi Perangkat Desa",
-      "status": "terjadwal",
-      "folder": "2026-12-02_1630_membuat-draf-laporan-perencanaan-kampung",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "19:30",
-      "topik": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-      "status": "terjadwal",
-      "folder": "2026-12-02_1930_strategi-penyusunan-rencana-kerja-pemeri",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "21:30",
-      "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-      "status": "terjadwal",
-      "folder": "2026-12-02_2130_strategi-pengelolaan-kinerja-dan-skp-bag",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      }
     ]
    },
    {
-    "tanggal": "2026-12-03",
-    "label": "Kamis, 3 Desember 2026",
+    "tanggal": "2026-12-04",
+    "label": "Jumat, 4 Desember 2026",
     "items": [
      {
       "jam": "08:00",
