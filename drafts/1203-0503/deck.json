@@ -1,0 +1,131 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "employee performance report",
+  "computer screen document",
+  "filing cabinet drawer",
+  "desk calendar planner"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "WAJIB TAHU!",
+  "red": "SKP AKHIR TAHUN",
+  "navy": "SEGERA BERESKAN !",
+  "sub": "Panduan taktis merampungkan evaluasi kinerja dan SKP instansi daerah tanpa panik."
+ },
+ "s2": {
+  "title": "PANDUAN:",
+  "pill": "EVALUASI KINERJA",
+  "pill2": "LANGKAH PENYELESAIAN SKP",
+  "lead": "Pastikan seluruh dokumen target tahun berjalan selesai tepat waktu.",
+  "label": "Di antaranya:",
+  "items": [
+   "Inventarisasi **bukti dukung** tugas",
+   "Koordinasi **capaian indikator**",
+   "Gunakan **platform digital** resmi",
+   "Periksa **rencana aksi** kegiatan",
+   "Susun **laporan akhir** kinerja"
+  ],
+  "note": "Hindari penumpukan data di detik-detik akhir batas waktu."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "EVALUASI KINERJA ASN",
+  "line3": "AKHIR TAHUN",
+  "lead": "Fokuskan perhatian pada kelengkapan data administratif kepegawaian.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Inventarisasi eviden tugas",
+   "Koordinasi target kinerja",
+   "Disiplin aplikasi digital",
+   "Kesesuaian rencana aksi",
+   "Kelengkapan administrasi"
+  ],
+  "note": "Ketelitian dokumen menentukan kelancaran kenaikan pangkat tahun depan."
+ },
+ "s4": {
+  "title1": "STRATEGI TEPAT",
+  "title2": "PENGELOLAAN SKP",
+  "pill": "INGAT HAL INI !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PERSIAPAN",
+   "items": [
+    {
+     "b": "Inventarisir",
+     "r": "seluruh bukti dukung tugas"
+    },
+    {
+     "b": "Koordinasikan",
+     "r": "capaian indikator kinerja"
+    },
+    {
+     "b": "Manfaatkan",
+     "r": "aplikasi digital resmi"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PELAPORAN",
+   "items": [
+    {
+     "b": "Periksa",
+     "r": "kesesuaian rencana aksi"
+    },
+    {
+     "b": "Susun",
+     "r": "laporan akhir sistematis"
+    },
+    {
+     "b": "Pastikan",
+     "r": "syarat administrasi"
+    }
+   ]
+  },
+  "banner1": "SELALU PATUHI KETENTUAN TEKNIS",
+  "banner2": "SELESAIKAN TEPAT WAKTU !"
+ },
+ "s5": {
+  "title": "PENUTUP",
+  "pill": "LANGKAH LANJUT",
+  "line2": "OPTIMALKAN KINERJA",
+  "line3": "MENJELANG AKHIR TAHUN",
+  "label": "Siapkan:",
+  "items": [
+   "Bukti dukung pelaksanaan tugas",
+   "Data capaian kinerja tahunan",
+   "Dokumen rencana aksi kegiatan",
+   "Laporan akhir kinerja instansi",
+   "Syarat administrasi kepegawaian"
+  ],
+  "box1": "Pastikan seluruh target tugas pokok terselesaikan dengan baik.",
+  "box2": "Mari wujudkan birokrasi profesional yang berintegritas dan",
+  "accent": "TUNTASKAN !"
+ },
+ "gaya": [
+  2,
+  0,
+  2,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "employee performance report"
+  },
+  {
+   "q": "computer screen document"
+  },
+  {
+   "q": "filing cabinet drawer"
+  },
+  {
+   "q": "desk calendar planner"
+  }
+ ]
+}
