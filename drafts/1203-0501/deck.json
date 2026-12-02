@@ -1,0 +1,143 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village shop accounting book cash money small business market stall"
+ ],
+ "cover": {
+  "title": "BUMDES",
+  "badge": "WAJIB PAHAM!",
+  "red": "KESALAHAN PENGELOLAAN",
+  "navy": "YANG HARUS DIHINDARI !",
+  "sub": "Mari bedah kesalahan umum pengelolaan BUMDes atau BUMKam agar Pendapatan Asli Kampung meningkat."
+ },
+ "s2": {
+  "title": "KESALAHAN:",
+  "pill": "PENGELOLAAN BUMDES",
+  "pill2": "YANG SERING TERJADI",
+  "lead": "Kenali kesalahan operasional yang sering menghambat kemandirian ekonomi kampung.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Kurangnya pemahaman** potensi ekonomi lokal",
+   "Pencatatan keuangan **dicampur kas pribadi**",
+   "Jarang musyawarah dan **pelaporan berkala**",
+   "Belum memanfaatkan **teknologi sederhana**",
+   "Lemahnya pengawasan dan **evaluasi kinerja**"
+  ],
+  "note": "Pastikan kepengurusan memahami aturan dan regulasi terbaru."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "PENGELOLAAN",
+  "line3": "BUMDES KAMPUNG",
+  "lead": "Perbaiki aspek mendasar demi tercapainya kemandirian fiskal dan kesejahteraan warga.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Analisis potensi ekonomi lokal",
+   "Pemisahan kas usaha dan pribadi",
+   "Musyawarah dan laporan rutin",
+   "Digitalisasi pemasaran produk",
+   "Pengawasan internal berkala"
+  ],
+  "note": "Kepatuhan pada regulasi fiskal menjadi kunci keberhasilan jangka panjang."
+ },
+ "s4": {
+  "title1": "STRATEGI KELOLA",
+  "title2": "BUMDES EFEKTIF",
+  "pill": "PILIH LANGKAH TEPAT !",
+  "left": {
+   "head1": "YANG",
+   "head2": "DIHINDARI",
+   "items": [
+    {
+     "b": "Campur",
+     "r": "keuangan usaha dan pribadi"
+    },
+    {
+     "b": "Abaikan",
+     "r": "potensi ekonomi lokal"
+    },
+    {
+     "b": "Tunda",
+     "r": "musyawarah warga kampung"
+    },
+    {
+     "b": "Lupakan",
+     "r": "laporan pertanggungjawaban"
+    },
+    {
+     "b": "Lewatkan",
+     "r": "pengawasan pengurus inti"
+    }
+   ]
+  },
+  "right": {
+   "head1": "YANG",
+   "head2": "HARUS DILAKUKAN",
+   "items": [
+    {
+     "b": "Pisahkan",
+     "r": "pencatatan kas secara jelas"
+    },
+    {
+     "b": "Petakan",
+     "r": "kebutuhan warga secara tepat"
+    },
+    {
+     "b": "Adakan",
+     "r": "musyawarah secara berkala"
+    },
+    {
+     "b": "Susun",
+     "r": "laporan keuangan transparan"
+    },
+    {
+     "b": "Perkuat",
+     "r": "evaluasi kinerja pengurus"
+    }
+   ]
+  },
+  "banner1": "TINGKATKAN PENDAPATAN ASLI",
+  "banner2": "KAMPUNG SECARA BERKELANJUTAN !"
+ },
+ "s5": {
+  "title": "SIAPKAN",
+  "pill": "LANGKAH NYATA",
+  "line2": "UNTUK KEMAJUAN",
+  "line3": "BUMDES KAMPUNG",
+  "label": "Siapkan:",
+  "items": [
+   "Regulasi terbaru pendirian BUMDes",
+   "Ketentuan pelaporan pajak usaha",
+   "Buku pencatatan kas terpisah",
+   "Jadwal musyawarah warga kampung",
+   "Rencana kerja pengurus tahunan"
+  ],
+  "box1": "Mari wujudkan BUMDes atau BUMKam yang mandiri, transparan, dan profesional.",
+  "box2": "Konsistensi pengelolaan adalah kunci utama tercapainya kemandirian",
+  "accent": "kampung !"
+ },
+ "gaya": [
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "village shop accounting book cash money small business market stall"
+  },
+  {
+   "q": "rice field"
+  },
+  {
+   "q": "traditional market"
+  },
+  {
+   "q": "documents calculator"
+  },
+  {
+   "q": "village road"
+  }
+ ]
+}
