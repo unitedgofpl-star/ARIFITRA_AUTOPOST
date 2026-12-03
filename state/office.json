@@ -1,58 +1,58 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
-   "at": "2026-12-03T21:54+09:00"
+   "state": "on",
+   "text": "Menyusun jadwal harian",
+   "at": "2026-12-04T05:01+09:00"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:53+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:53+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:53+09:00"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:54+09:00"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:54+09:00"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:54+09:00"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:54+09:00"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:54+09:00"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:54+09:00"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-03T21:54+09:00"
   },
   "putri": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "04/12 05:01",
+   "text": "Autopilot: 6 slot untuk 04/12"
+  },
   {
    "at": "03/12 21:54",
    "text": "Draf 1203-2153 siap: Strategi Menyusun Target Kinerja SKP Jabatan Fungsional agar Tepat Sasaran dan Mudah Dievaluasi"
@@ -180,13 +184,9 @@
   {
    "at": "02/12 05:02",
    "text": "Draf 1202-0502 siap: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun"
-  },
-  {
-   "at": "02/12 05:02",
-   "text": "Produksi 1202-0502 dimulai"
   }
  ],
- "updated": "2026-12-03T21:54:12+09:00",
+ "updated": "2026-12-04T05:01:19+09:00",
  "queue": [
   {
    "folder": "2026-11-30_0654_cara-cepat-menyusun-kerangka-acuan-kerja",
@@ -369,56 +369,56 @@
  "jadwal": {
   "hari": [
    {
-    "tanggal": "2026-12-03",
-    "label": "Kamis, 3 Desember 2026",
+    "tanggal": "2026-12-04",
+    "label": "Jumat, 4 Desember 2026",
     "items": [
      {
       "jam": "08:00",
-      "topik": "Strategi Pengelolaan BUMDes atau BUMKam yang Efektif untuk Pendapatan Asli Kampung",
-      "status": "gagal",
-      "folder": "2026-12-03_0800_strategi-pengelolaan-bumdes-atau-bumkam-",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "11:00",
-      "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-      "status": "gagal",
-      "folder": "2026-12-03_1100_strategi-pengelolaan-kinerja-dan-skp-bag",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "13:30",
-      "topik": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-      "status": "gagal",
-      "folder": "2026-12-03_1330_cara-cepat-menyusun-kerangka-acuan-kerja",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "16:30",
-      "topik": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-      "status": "gagal",
-      "folder": "2026-12-03_1630_strategi-penyusunan-rencana-kerja-pemeri",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "19:30",
-      "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-      "status": "gagal",
-      "folder": "2026-12-03_1930_strategi-pengelolaan-kinerja-dan-skp-bag",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "21:30",
-      "topik": "Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas",
-      "status": "gagal",
-      "folder": "2026-12-03_2130_penandatanganan-atas-nama-dan-untuk-beli",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      }
     ]
    },
    {
-    "tanggal": "2026-12-04",
-    "label": "Jumat, 4 Desember 2026",
+    "tanggal": "2026-12-05",
+    "label": "Sabtu, 5 Desember 2026",
     "items": [
      {
       "jam": "08:00",
