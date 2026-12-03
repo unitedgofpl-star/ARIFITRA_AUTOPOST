@@ -1,0 +1,139 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "employee typing laptop",
+  "performance report document",
+  "signing document file",
+  "digital tablet screen"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "STRATEGI SKP!",
+  "red": "TARGET KINERJA SKP",
+  "navy": "AGAR TEPAT SASARAN",
+  "sub": "Ubah SKP dari beban administratif menjadi peta jalan peningkatan karier yang terukur."
+ },
+ "s2": {
+  "title": "LANGKAH SKP:",
+  "pill": "PANDUAN PRAKTIS",
+  "pill2": "TARGET KINERJA JABATAN",
+  "lead": "Susunan SKP yang tepat sasaran memudahkan proses evaluasi kinerja tahunan.",
+  "label": "Di antaranya:",
+  "items": [
+   "Pahami **ekspektasi pimpinan** sesuai cascading kinerja.",
+   "Gunakan metode **SMART** dalam merumuskan indikator.",
+   "Fokus pada **output nyata** alih-alih jumlah kegiatan.",
+   "Lakukan **dialog kinerja** secara berkala dengan atasan.",
+   "Dokumentasikan **bukti dukung** untuk memudahkan eviden."
+  ],
+  "note": "Pastikan format dan aplikasi mengacu pada regulasi terbaru."
+ },
+ "s3": {
+  "title": "FOKUS PENYUSUNAN",
+  "line2": "TARGET KINERJA FUNGIONAL",
+  "line3": "AGAR TEPAT SASARAN",
+  "lead": "Perhatikan aspek penting dalam menyusun target kinerja jabatan fungsional.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Cascading kinerja organisasi",
+   "Metode perumusan SMART",
+   "Orientasi pada output nyata",
+   "Dialog kinerja berkala",
+   "Dokumentasi bukti dukung"
+  ],
+  "note": "Validasi ketentuan teknis penilaian kinerja berdasarkan peraturan yang berlaku."
+ },
+ "s4": {
+  "title1": "STRATEGI LAMA",
+  "title2": "STRATEGI BARU",
+  "pill": "TINGKATKAN KINERJA!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "SISTEM LAMA",
+   "items": [
+    {
+     "b": "Menulis",
+     "r": "semua kegiatan rutin"
+    },
+    {
+     "b": "Menunggu",
+     "r": "instruksi atasan saja"
+    },
+    {
+     "b": "Menyusun",
+     "r": "tanpa dialog berkala"
+    },
+    {
+     "b": "Mengumpul",
+     "r": "berkas di akhir tahun"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "SISTEM BARU",
+   "items": [
+    {
+     "b": "Menyelaraskan",
+     "r": "target dengan pimpinan"
+    },
+    {
+     "b": "Menerapkan",
+     "r": "metode indikator SMART"
+    },
+    {
+     "b": "Memfokuskan",
+     "r": "pada output nyata"
+    },
+    {
+     "b": "Mendokumentasikan",
+     "r": "portofolio harian"
+    }
+   ]
+  },
+  "banner1": "OPTIMALKAN CAPAIAN KINERJA",
+  "banner2": "EVALUASI JADI LEBIH MUDAH !"
+ },
+ "s5": {
+  "title": "TINDAKAN",
+  "pill": "MULAI SEKARANG",
+  "line2": "SUSUN TARGET",
+  "line3": "KINERJA LEBIH BAIK",
+  "label": "Siapkan:",
+  "items": [
+   "Cascading kinerja organisasi",
+   "Indikator metode SMART",
+   "Dokumen tugas pokok",
+   "Portofolio kegiatan",
+   "Platform digital kepegawaian"
+  ],
+  "box1": "Gunakan platform digital untuk pantau progres capaian.",
+  "box2": "Tingkatkan karier Anda dengan simulasi uji kompetensi CAT",
+  "accent": "CPNS!"
+ },
+ "gaya": [
+  1,
+  1,
+  1,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "employee typing laptop"
+  },
+  {
+   "q": "performance report document"
+  },
+  {
+   "q": "signing document file"
+  },
+  {
+   "q": "digital tablet screen"
+  }
+ ]
+}
