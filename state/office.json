@@ -2,8 +2,8 @@
  "agents": {
   "sinta": {
    "state": "done",
-   "text": "Menunggu persetujuan",
-   "at": "2026-12-05T05:02+09:00"
+   "text": "Terjadwal 05/12 11:00",
+   "at": "2026-12-05T05:03+09:00"
   },
   "bagas": {
    "state": "done",
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "05/12 05:03",
+   "text": "Disetujui: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun → 05/12 11:00 WIT"
+  },
   {
    "at": "05/12 05:02",
    "text": "Draf 1205-0501 siap: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun"
@@ -180,24 +184,10 @@
   {
    "at": "03/12 05:02",
    "text": "Produksi 1203-0502 dimulai"
-  },
-  {
-   "at": "03/12 05:02",
-   "text": "Disetujui: Strategi Pengelolaan BUMDes atau BUMKam yang Efektif untuk Pendapatan Asli Kampung → 03/12 08:00 WIT"
   }
  ],
- "updated": "2026-12-05T05:02:59+09:00",
+ "updated": "2026-12-05T05:03:01+09:00",
  "queue": [
-  {
-   "folder": "2026-11-30_1630_transparansi-pengelolaan-bumkam-untuk-ke",
-   "publish_at": "2026-11-30T16:30:00+09:00",
-   "topic": "Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung",
-   "status": "gagal sebagian",
-   "done": [
-    "instagram",
-    "threads"
-   ]
-  },
   {
    "folder": "2026-12-01_0800_strategi-penyusunan-rencana-kerja-pemeri",
    "publish_at": "2026-12-01T08:00:00+09:00",
@@ -338,6 +328,13 @@
    "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
    "status": "terjadwal",
    "done": []
+  },
+  {
+   "folder": "2026-12-05_1100_strategi-penyusunan-rencana-kerja-pemeri",
+   "publish_at": "2026-12-05T11:00:00+09:00",
+   "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
+   "status": "terjadwal",
+   "done": []
   }
  ],
  "drafts": [
@@ -355,11 +352,6 @@
    "id": "1203-2153",
    "topic": "Strategi Menyusun Target Kinerja SKP Jabatan Fungsional agar Tepat Sasaran dan Mudah Dievaluasi",
    "at": "2026-12-03T21:54+09:00"
-  },
-  {
-   "id": "1205-0501",
-   "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-   "at": "2026-12-05T05:02+09:00"
   }
  ],
  "last_reply": "Hendra: Pekerjaan menumpuk tapi ingin tetap santai di akhir pekan? Yuk, permudah tugas kantor dan desa/kampung minggu ini. \n\nGunakan Generator Naskah Dinas dari ASN Go Digital untuk buat surat resmi, nota dinas, atau laporan tanpa ribet format. Cocok untuk ASN daerah dan perangkat desa/kampung yang ingin kerja lebih cepat.\n\nMau coba sekarang? Cek link di bio Instagram @arifitra_muhammad atau langsung chat WhatsApp kami di 081389491337 untuk aktivasi produknya.",
@@ -379,9 +371,9 @@
      {
       "jam": "11:00",
       "topik": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-      "status": "draf",
-      "folder": "",
-      "id": "1205-0501"
+      "status": "terjadwal",
+      "folder": "2026-12-05_1100_strategi-penyusunan-rencana-kerja-pemeri",
+      "id": ""
      },
      {
       "jam": "13:30",
