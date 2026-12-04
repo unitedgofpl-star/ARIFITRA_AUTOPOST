@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-05T05:04+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-05T05:05+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-05T05:04+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-05T05:05+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-05T05:05+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-05T05:05+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Draf 1203-0503 siap: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun"
   }
  ],
- "updated": "2026-12-05T05:04:52+09:00",
+ "updated": "2026-12-05T05:05:33+09:00",
  "queue": [
   {
    "folder": "2026-12-01_1630_strategi-pengelolaan-kinerja-dan-skp-bag",
