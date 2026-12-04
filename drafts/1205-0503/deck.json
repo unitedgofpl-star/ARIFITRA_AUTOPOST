@@ -1,0 +1,135 @@
+{
+ "pilar": "naskah",
+ "foto": [
+  "official letter stamp document",
+  "signing document office desk",
+  "filing cabinet folder paper",
+  "archive file official desk",
+  "official stamp document"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "WAJIB PAHAM!",
+  "red": "ATURAN SURAT DINAS",
+  "navy": "YANG SERING KELIRU",
+  "sub": "Kenali perbedaan mendasar penandatanganan atas nama dan untuk beliau pada instansi daerah serta desa."
+ },
+ "s2": {
+  "title": "POIN UTAMA:",
+  "pill": "PRINSIP SURAT",
+  "pill2": "ADMINISTRASI KAMPUNG",
+  "lead": "Pahami ketentuan penandatanganan agar arsip resmi tetap sah secara hukum.",
+  "label": "Di antaranya:",
+  "items": [
+   "Pelimpahan wewenang **tanpa batas** sering memicu kesalahan",
+   "Singkatan **atas nama** dipakai satu tingkat di bawahnya",
+   "Penggunaan **untuk beliau** berlaku dua tingkat di bawah",
+   "Cantumkan nama **jabatan pemberi** wewenang secara lengkap",
+   "Hindari kesalahan **fatal administrasi** pada arsip resmi"
+  ],
+  "note": "Periksa selalu pedoman naskah dinas instansi masing-masing."
+ },
+ "s3": {
+  "title": "FOKUS MATERI:",
+  "line2": "TATA NASKAH DINAS",
+  "line3": "DESA DAN KAMPUNG",
+  "lead": "Detail teknis penulisan surat resmi yang wajib dikuasai aparatur.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Batasan kewenangan penandatanganan",
+   "Penerapan singkatan a.n. yang tepat",
+   "Ketentuan penggunaan u.b. yang benar",
+   "Keabsahan hukum arsip surat",
+   "Pencegahan salah kaprah format"
+  ],
+  "note": "Ketelitian administrasi menjaga akuntabilitas kinerja pemerintahan."
+ },
+ "s4": {
+  "title1": "PERBANDINGAN TATA",
+  "title2": "CARA PENULISAN",
+  "pill": "SISTEMATIKA SURAT!",
+  "left": {
+   "head1": "CARA",
+   "head2": "LAMA",
+   "items": [
+    {
+     "b": "Campur",
+     "r": "penggunaan singkatan tanpa dasar"
+    },
+    {
+     "b": "Abaikan",
+     "r": "hierarki pelimpahan wewenang"
+    },
+    {
+     "b": "Samakan",
+     "r": "format tanpa melihat jabatan"
+    }
+   ]
+  },
+  "right": {
+   "head1": "CARA",
+   "head2": "BARU",
+   "items": [
+    {
+     "b": "Tentukan",
+     "r": "pejabat satu tingkat di bawah"
+    },
+    {
+     "b": "Gunakan",
+     "r": "u.b. untuk dua tingkat bawah"
+    },
+    {
+     "b": "Catat",
+     "r": "nama pemberi wewenang lengkap"
+    },
+    {
+     "b": "Jaga",
+     "r": "keabsahan hukum arsip resmi"
+    }
+   ]
+  },
+  "banner1": "KETEPATAN FORMAT",
+  "banner2": "MENCEGAH SALAH KAPRAH!"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "LANGKAH LANJUT",
+  "line2": "TERBITKAN SURAT",
+  "line3": "DENGAN TEPAT",
+  "label": "Siapkan:",
+  "items": [
+   "Peraturan bupati terkait naskah dinas",
+   "Struktur pelimpahan wewenang",
+   "Format kop surat resmi kampung",
+   "Daftar pejabat penandatangan",
+   "Arsip surat keluar instansi"
+  ],
+  "box1": "Tingkatkan akurasi administrasi instansi anda sekarang.",
+  "box2": "Patuhi standar baku untuk mewujudkan tata kelola yang",
+  "accent": "akuntabel!"
+ },
+ "gaya": [
+  2,
+  0,
+  0,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "letter stamp document"
+  },
+  {
+   "q": "signing document office desk"
+  },
+  {
+   "q": "filing cabinet folder paper"
+  },
+  {
+   "q": "archive file desk"
+  },
+  {
+   "q": "stamp document"
+  }
+ ]
+}
