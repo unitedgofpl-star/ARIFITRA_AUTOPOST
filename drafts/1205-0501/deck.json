@@ -1,0 +1,135 @@
+{
+ "pilar": "ai",
+ "foto": [
+  "laptop keyboard desk office",
+  "paper document desk table",
+  "hand typing laptop screen",
+  "printed document folder desk",
+  "smartphone messaging screen chat"
+ ],
+ "cover": {
+  "title": "PERANGKAT",
+  "badge": "JANGAN LEMBUR!",
+  "red": "SUSUN KAK KAMPUNG",
+  "navy": "BISA KILAT PAKAI AI!",
+  "sub": "Mitos susun kegiatan desa berhari-hari kini terpatahkan dengan teknologi."
+ },
+ "s2": {
+  "title": "FAKTA AI:",
+  "pill": "ASISTEN KILAT",
+  "pill2": "ADMINISTRASI DESA/KAMPUNG",
+  "lead": "Kecerdasan buatan membantu merumuskan draf awal administrasi.",
+  "label": "Di antaranya:",
+  "items": [
+   "1. AI berfungsi sebagai **asisten pintar** untuk draf",
+   "2. **Rumuskan struktur** kegiatan dengan cepat",
+   "3. Perintah khusus membuat **hasil lebih terarah**",
+   "4. **Pangkas waktu** susun dokumen administrasi",
+   "5. Fokus beralih ke **pelayanan masyarakat**"
+  ],
+  "note": "AI mempercepat proses tanpa menggantikan aturan."
+ },
+ "s3": {
+  "title": "ATURAN UTAMA",
+  "line2": "PENGGUNAAN AI",
+  "line3": "DALAM ADMINISTRASI",
+  "lead": "Pemanfaatan teknologi wajib mematuhi regulasi perencanaan daerah.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Bukan asal serahkan tugas",
+   "Wajib sesuai aturan desa",
+   "Verifikasi isi dokumen",
+   "Patuh keuangan berlaku",
+   "Kendalikan hasil akhir"
+  ],
+  "note": "Perangkat desa tetap memegang kendali penuh atas dokumen resmi."
+ },
+ "s4": {
+  "title1": "METODE LAMA",
+  "title2": "CARA MODERN",
+  "pill": "PILIH YANG TEPAT!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PROSES LAMA",
+   "items": [
+    {
+     "b": "Mengetik",
+     "r": "manual berhari-hari"
+    },
+    {
+     "b": "Menyusun",
+     "r": "struktur dari nol"
+    },
+    {
+     "b": "Mencari",
+     "r": "referensi lama"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "CARA KILAT",
+   "items": [
+    {
+     "b": "Membuat",
+     "r": "draf via perintah"
+    },
+    {
+     "b": "Menyesuaikan",
+     "r": "aturan daerah"
+    },
+    {
+     "b": "Memverifikasi",
+     "r": "hasil akhir"
+    },
+    {
+     "b": "Menyelesaikan",
+     "r": "tugas cepat"
+    }
+   ]
+  },
+  "banner1": "HEMAT WAKTU",
+  "banner2": "TINGKATKAN KINERJA!"
+ },
+ "s5": {
+  "title": "MULAI",
+  "pill": "LANGKAH AWAL",
+  "line2": "PASTIKAN TUGAS",
+  "line3": "ADMINISTRASI BERES",
+  "label": "Siapkan:",
+  "items": [
+   "Data kegiatan kampung",
+   "Perintah khusus AI",
+   "Pedoman perencanaan",
+   "Format resmi desa",
+   "Semangat kerja baru"
+  ],
+  "box1": "Administrasi cepat, pelayanan warga makin optimal.",
+  "box2": "Gunakan teknologi cerdas untuk produktivitas maksimal di",
+  "accent": "KAMPUNG!"
+ },
+ "gaya": [
+  0,
+  0,
+  1,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "laptop keyboard desk office"
+  },
+  {
+   "q": "paper document desk table"
+  },
+  {
+   "q": "hand typing laptop screen"
+  },
+  {
+   "q": "printed document folder desk"
+  },
+  {
+   "q": "smartphone messaging screen chat"
+  }
+ ]
+}
