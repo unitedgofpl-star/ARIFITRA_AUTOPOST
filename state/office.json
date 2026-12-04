@@ -1,58 +1,58 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "Terjadwal 04/12 08:00",
-   "at": "2026-12-04T05:01+09:00"
+   "state": "on",
+   "text": "Menyusun jadwal harian",
+   "at": "2026-12-05T05:01+09:00"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-04T05:01+09:00"
   },
   "putri": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "05/12 05:01",
+   "text": "Autopilot: 6 slot untuk 05/12"
+  },
   {
    "at": "04/12 05:01",
    "text": "Disetujui: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun → 04/12 08:00 WIT"
@@ -180,13 +184,9 @@
   {
    "at": "02/12 05:03",
    "text": "Disetujui: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun → 02/12 21:30 WIT"
-  },
-  {
-   "at": "02/12 05:03",
-   "text": "Draf 1202-0502 siap: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun"
   }
  ],
- "updated": "2026-12-04T05:01:54+09:00",
+ "updated": "2026-12-05T05:01:18+09:00",
  "queue": [
   {
    "folder": "2026-11-30_1434_strategi-pengelolaan-bumdes-atau-bumkam-",
@@ -340,7 +340,7 @@
    "folder": "2026-12-04_0800_strategi-pengelolaan-kinerja-dan-skp-bag",
    "publish_at": "2026-12-04T08:00:00+09:00",
    "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   }
  ],
@@ -365,14 +365,14 @@
  "jadwal": {
   "hari": [
    {
-    "tanggal": "2026-12-04",
-    "label": "Jumat, 4 Desember 2026",
+    "tanggal": "2026-12-05",
+    "label": "Sabtu, 5 Desember 2026",
     "items": [
      {
       "jam": "08:00",
-      "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-      "status": "terjadwal",
-      "folder": "2026-12-04_0800_strategi-pengelolaan-kinerja-dan-skp-bag",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
@@ -413,8 +413,8 @@
     ]
    },
    {
-    "tanggal": "2026-12-05",
-    "label": "Sabtu, 5 Desember 2026",
+    "tanggal": "2026-12-06",
+    "label": "Minggu, 6 Desember 2026",
     "items": [
      {
       "jam": "08:00",
