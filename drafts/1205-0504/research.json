@@ -1,0 +1,19 @@
+{
+ "pilar": "desa",
+ "topik": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
+ "sudut": "Menggabungkan tata cara perencanaan kegiatan desa/kampung dengan teknologi AI agar perangkat desa bisa menyusun dokumen KAK dengan lebih cepat dan sistematis",
+ "hook": "Pusing menyusun Kerangka Acuan Kerja kegiatan desa/kampung yang menumpuk menjelang akhir tahun? Begini cara cepat menyusunnya menggunakan bantuan AI tanpa mengurangi substansi aturan yang berlaku.",
+ "poin": [
+  "Pahami komponen wajib dalam Kerangka Acuan Kerja (KAK) kegiatan desa/kampung seperti latar belakang, maksud dan tujuan, rincian kegiatan, serta target keluaran.",
+  "Gunakan AI sebagai asisten penyusunan draf awal dengan memberikan instruksi atau prompt yang spesifik mengenai jenis kegiatan yang akan dilaksanakan.",
+  "Pastikan rancangan kegiatan selaras dengan dokumen perencanaan desa/kampung seperti RKP Desa dan APBDes.",
+  "Lakukan peninjauan dan penyuntingan ulang secara teliti pada draf dari AI untuk memastikan kesesuaian dengan kondisi riil di lapangan serta regulasi yang berlaku.",
+  "Manfaatkan tools digital dan templat siap pakai untuk mempercepat proses administrasi tata naskah dinas pendukung kegiatan.",
+  "Untuk kebutuhan penyusunan naskah dinas dan administrasi lainnya secara instan, rekan-rekan perangkat desa dapat memanfaatkan Generator Naskah Dinas dari ASN Go Digital."
+ ],
+ "harus_dicek": [
+  "Kesesuaian format KAK dengan aturan tata naskah dinas dan pedoman pengelolaan keuangan desa/kampung yang berlaku di daerah masing-masing",
+  "Validitas data dan rincian kegiatan yang dihasilkan oleh AI agar bebas dari halusinasi informasi"
+ ],
+ "alasan": "Topik ini sangat relevan bagi perangkat desa yang sering kesulitan menyusun dokumen perencanaan teknis secara cepat. Format langkah praktis dengan AI akan banyak disimpan dan dibagikan karena memberikan solusi nyata atas efisiensi kerja administrasi desa/kampung."
+}
