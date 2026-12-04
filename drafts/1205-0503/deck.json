@@ -1,0 +1,131 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "employee typing laptop",
+  "document filing cabinet",
+  "calendar desk planner",
+  "official stamp document"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "WAJIB TUNTAS!",
+  "red": "SKP AKHIR TAHUN",
+  "navy": "SEGERA BERESKAN",
+  "sub": "Panduan praktis bagi ASN di instansi daerah untuk menuntaskan evaluasi kinerja menjelang tutup tahun."
+ },
+ "s2": {
+  "title": "LANGKAH KINERJA:",
+  "pill": "EVALUASI AKHIR TAHUN",
+  "pill2": "PANDUAN PRAKTIS TUNTAS KINERJA",
+  "lead": "Lakukan langkah strategis ini agar dokumen kinerja selesai tepat waktu tanpa panik.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Inventarisasi** seluruh target dan realisasi",
+   "**Koordinasikan** eviden dengan atasan langsung",
+   "**Perhatikan** batas waktu unggah dokumen",
+   "**Manfaatkan** fitur konsultasi jika ada kendala",
+   "**Pastikan** seluruh dokumen pendukung lengkap"
+  ],
+  "note": "Tetap jaga kedisiplinan administrasi kepegawaian Anda."
+ },
+ "s3": {
+  "title": "FOKUS PENGELOLAAN",
+  "line2": "KINERJA DAN SKP",
+  "line3": "MENJELANG TUTUP TAHUN",
+  "lead": "Perhatikan aspek penting dalam penyusunan laporan kinerja instansi daerah.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Pencapaian target kinerja",
+   "Validasi bukti dukung",
+   "Kepatuhan batas waktu",
+   "Konsultasi aplikasi",
+   "Kelengkapan berkas"
+  ],
+  "note": "Pastikan tanggal batas akhir sesuai edaran Badan Kepegawaian Daerah setempat."
+ },
+ "s4": {
+  "title1": "STRATEGI EFEKTIF",
+  "title2": "PENGISIAN E-KINERJA",
+  "pill": "TUNTAS TANPA PANIK!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "SISTEM E-KINERJA",
+   "items": [
+    {
+     "b": "Cek",
+     "r": "seluruh target realisasi"
+    },
+    {
+     "b": "Unggah",
+     "r": "eviden tugas dengan benar"
+    },
+    {
+     "b": "Pantau",
+     "r": "status validasi atasan"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "ADMINISTRASI",
+   "items": [
+    {
+     "b": "Arsipkan",
+     "r": "dokumen secara rapi"
+    },
+    {
+     "b": "Konsultasikan",
+     "r": "kendala teknis aplikasi"
+    },
+    {
+     "b": "Kunci",
+     "r": "dokumen akhir tepat waktu"
+    }
+   ]
+  },
+  "banner1": "Periksa kembali format teknis",
+  "banner2": "Aplikasi e-kinerja berjalan !"
+ },
+ "s5": {
+  "title": "EVALUASI",
+  "pill": "INGAT KUNCI UTAMA",
+  "line2": "ADMINISTRASI AMAN",
+  "line3": "KINERJA TEPAT WAKTU",
+  "label": "Siapkan:",
+  "items": [
+   "Data target tahunan",
+   "Eviden kegiatan",
+   "Jadwal unggah sistem",
+   "Panduan aplikasi",
+   "Kontak konsultasi"
+  ],
+  "box1": "Pastikan seluruh dokumen tersusun rapi dan terverifikasi.",
+  "box2": "Tingkatkan kapasitas administrasi kepegawaian secara profesional dengan akses materi pendukung digital secara",
+  "accent": "mudah!"
+ },
+ "gaya": [
+  0,
+  1,
+  2,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "employee typing laptop"
+  },
+  {
+   "q": "document filing cabinet"
+  },
+  {
+   "q": "calendar desk planner"
+  },
+  {
+   "q": "stamp document"
+  }
+ ]
+}
