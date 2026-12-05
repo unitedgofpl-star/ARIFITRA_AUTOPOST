@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-06T05:02+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-06T05:02+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-06T05:02+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-06T05:02+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Draf 1204-0501 siap: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun"
   }
  ],
- "updated": "2026-12-06T05:02:14+09:00",
+ "updated": "2026-12-06T05:02:18+09:00",
  "queue": [
   {
    "folder": "2026-12-02_1100_strategi-pengelolaan-bumdes-atau-bumkam-",
