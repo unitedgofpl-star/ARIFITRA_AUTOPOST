@@ -1,0 +1,131 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office desk documents",
+  "employee writing desk",
+  "computer screen calendar",
+  "laptop office desk",
+  "printed report files"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "PERHATIAN!",
+  "red": "SKP AKHIR TAHUN",
+  "navy": "SEGERA BERESKAN!",
+  "sub": "Panduan taktis merampungkan evaluasi kinerja dan Sasaran Kinerja Pegawai tanpa panik."
+ },
+ "s2": {
+  "title": "LANGKAH KINERJA:",
+  "pill": "PANDUAN PRAKTIS",
+  "pill2": "EVALUASI TAHUNAN",
+  "lead": "Pastikan dokumen evaluasi kinerja selesai tepat waktu sebelum batas akhir instansi.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Inventarisasi** seluruh target dan realisasi kerja.",
+   "Koordinasikan kelengkapan **bukti dukung**.",
+   "Periksa kesesuaian **rencana aksi** pada sistem.",
+   "Manfaatkan **aplikasi** secara berkala.",
+   "Konsultasikan segera kendala **teknis** kepada atasan."
+  ],
+  "note": "Perhatikan batas waktu resmi pengunggahan dokumen pada sistem instansi."
+ },
+ "s3": {
+  "title": "FOKUS EVALUASI:",
+  "line2": "SASARAN KINERJA",
+  "line3": "PEGAWAI DAERAH",
+  "lead": "Fokuskan perhatian pada kelengkapan administrasi dan validasi data capaian kerja.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Inventarisasi target",
+   "Validasi eviden",
+   "Kesesuaian rencana",
+   "Akses aplikasi",
+   "Konsultasi atasan"
+  ],
+  "note": "Pastikan seluruh dokumen penetapan penilaian telah ditandatangani sesuai ketentuan."
+ },
+ "s4": {
+  "title1": "STRATEGI TEPAT",
+  "title2": "WAKTU",
+  "pill": "TINDAKAN NYATA!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PERIODE INI",
+   "items": [
+    {
+     "b": "Inventarisir",
+     "r": "seluruh target kerja tahun ini"
+    },
+    {
+     "b": "Koordinasi",
+     "r": "penilai kinerja instansi"
+    },
+    {
+     "b": "Periksa",
+     "r": "kesesuaian laporan tugas"
+    }
+   ]
+  },
+  "right": {
+   "head1": "UNTUK",
+   "head2": "HASIL MAKSIMAL",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "aplikasi e-kinerja berkala"
+    },
+    {
+     "b": "Konsultasi",
+     "r": "kendala teknis atasan"
+    },
+    {
+     "b": "Pastikan",
+     "r": "dokumen tervalidasi"
+    }
+   ]
+  },
+  "banner1": "SELESAIKAN TEPAT WAKTU",
+  "banner2": "HINDARI PENUMPUKAN AKHIR !"
+ },
+ "s5": {
+  "title": "PENUTUP",
+  "pill": "TINDAK LANJUT",
+  "line2": "SKP AKHIR TAHUN",
+  "line3": "SEGERA TUNTASKAN",
+  "label": "Siapkan:",
+  "items": [
+   "Data realisasi kerja",
+   "Bukti dukung lengkap",
+   "Catatan harian tugas",
+   "Akses akun sistem",
+   "Koordinasi atasan"
+  ],
+  "box1": "Pastikan seluruh target tercatat rapi sebelum batas akhir.",
+  "box2": "Evaluasi kinerja yang tertib mencerminkan profesionalisme",
+  "accent": "ASN!"
+ },
+ "gaya": [
+  1,
+  1,
+  0,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office desk documents"
+  },
+  {
+   "q": "employee writing desk"
+  },
+  {
+   "q": "computer screen calendar"
+  },
+  {
+   "q": "laptop office desk"
+  },
+  {
+   "q": "printed report files"
+  }
+ ]
+}
