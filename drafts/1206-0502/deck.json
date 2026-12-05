@@ -1,0 +1,135 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "employee checking computer",
+  "document filing cabinet",
+  "digital system screen",
+  "approved stamp paper"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "JANGAN PANIK!",
+  "red": "SKP AKHIR TAHUN",
+  "navy": "SEGERA AMAN!",
+  "sub": "Panduan tuntas menyelesaikan dokumen sasaran kinerja pegawai tanpa kendala."
+ },
+ "s2": {
+  "title": "Langkah:",
+  "pill": "PANDUAN SKP",
+  "pill2": "TAHAPAN EVALUASI KINERJA",
+  "lead": "Selesaikan dokumen kinerja secara runtut dan teliti sebelum batas akhir.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Inventarisasi** target kegiatan yang selesai",
+   "**Koordinasikan** pencapaian dengan atasan",
+   "**Periksa** kesesuaian butir jabatan",
+   "**Gunakan** aplikasi instansi secara teliti",
+   "**Pastikan** seluruh tahap disetujui atasan"
+  ],
+  "note": "Periksa ketentuan dari Badan Kepegawaian Daerah setempat."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA:",
+  "line2": "EVALUASI KINERJA",
+  "line3": "PEGAWAI DAERAH",
+  "lead": "Perhatikan aspek penting agar penilaian berjalan lancar dan objektif.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Inventarisasi target kegiatan",
+   "Dialog kinerja berkala",
+   "Kesesuaian tugas jabatan",
+   "Unggah bukti dukung",
+   "Persetujuan pejabat penilai"
+  ],
+  "note": "Sesuaikan format dokumen dengan ketentuan aplikasi e-Kinerja."
+ },
+ "s4": {
+  "title1": "PENGELOLAAN SKP",
+  "title2": "YANG EFEKTIF",
+  "pill": "CEGAH KENDALA !",
+  "left": {
+   "head1": "YANG",
+   "head2": "DISELESAIKAN",
+   "items": [
+    {
+     "b": "Inventarisasi",
+     "r": "seluruh target kegiatan"
+    },
+    {
+     "b": "Koordinasikan",
+     "r": "pencapaian dengan atasan"
+    },
+    {
+     "b": "Periksa",
+     "r": "kesesuaian tugas jabatan"
+    }
+   ]
+  },
+  "right": {
+   "head1": "YANG",
+   "head2": "DILAKUKAN",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "aplikasi instansi"
+    },
+    {
+     "b": "Unggah",
+     "r": "dokumen bukti dukung"
+    },
+    {
+     "b": "Pastikan",
+     "r": "penilaian disetujui"
+    },
+    {
+     "b": "Pantau",
+     "r": "status evaluasi akhir"
+    }
+   ]
+  },
+  "banner1": "SELARASKAN TARGET",
+  "banner2": "FINALISASI TEPAT WAKTU !"
+ },
+ "s5": {
+  "title": "SIAPKAN",
+  "pill": "DOKUMEN KINERJA",
+  "line2": "LAPORAN TAHUNAN",
+  "line3": "EVALUASI PEGAWAI",
+  "label": "Siapkan:",
+  "items": [
+   "Rekapitulasi target tahunan",
+   "Bukti dukung kegiatan",
+   "Catatan dialog kinerja",
+   "SK jabatan pegawai",
+   "Akses akun instansi"
+  ],
+  "box1": "Pastikan seluruh dokumen tersusun rapi.",
+  "box2": "Wujudkan administrasi kinerja yang akurat dan",
+  "accent": "akuntabel!"
+ },
+ "gaya": [
+  2,
+  1,
+  0,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "employee checking computer"
+  },
+  {
+   "q": "document filing cabinet"
+  },
+  {
+   "q": "digital system screen"
+  },
+  {
+   "q": "approved stamp paper"
+  }
+ ]
+}
