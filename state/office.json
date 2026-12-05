@@ -1,58 +1,58 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "6 konten terjadwal",
-   "at": "2026-12-05T05:05+09:00"
+   "state": "on",
+   "text": "Menyusun jadwal harian",
+   "at": "2026-12-06T05:01+09:00"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-05T05:05+09:00"
   },
   "putri": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "06/12 05:01",
+   "text": "Autopilot: 6 slot untuk 06/12"
+  },
   {
    "at": "05/12 05:05",
    "text": "Autopilot selesai: 6/6 carousel"
@@ -180,13 +184,9 @@
   {
    "at": "03/12 05:04",
    "text": "Disetujui: Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas → 03/12 21:30 WIT"
-  },
-  {
-   "at": "03/12 05:03",
-   "text": "Draf 1203-0503 siap: Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas"
   }
  ],
- "updated": "2026-12-05T05:05:59+09:00",
+ "updated": "2026-12-06T05:01:21+09:00",
  "queue": [
   {
    "folder": "2026-12-01_1930_membuat-draf-laporan-perencanaan-kampung",
@@ -290,42 +290,42 @@
    "folder": "2026-12-05_0800_cara-cepat-menyusun-kerangka-acuan-kerja",
    "publish_at": "2026-12-05T08:00:00+09:00",
    "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-05_1100_strategi-penyusunan-rencana-kerja-pemeri",
    "publish_at": "2026-12-05T11:00:00+09:00",
    "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-05_1330_strategi-pengelolaan-kinerja-dan-skp-bag",
    "publish_at": "2026-12-05T13:30:00+09:00",
    "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-05_1630_penandatanganan-atas-nama-dan-untuk-beli",
    "publish_at": "2026-12-05T16:30:00+09:00",
    "topic": "Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-05_1930_cara-cepat-menyusun-kerangka-acuan-kerja",
    "publish_at": "2026-12-05T19:30:00+09:00",
    "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-05_2130_strategi-pengelolaan-kinerja-dan-skp-bag",
    "publish_at": "2026-12-05T21:30:00+09:00",
    "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   }
  ],
@@ -350,56 +350,56 @@
  "jadwal": {
   "hari": [
    {
-    "tanggal": "2026-12-05",
-    "label": "Sabtu, 5 Desember 2026",
+    "tanggal": "2026-12-06",
+    "label": "Minggu, 6 Desember 2026",
     "items": [
      {
       "jam": "08:00",
-      "topik": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-      "status": "terjadwal",
-      "folder": "2026-12-05_0800_cara-cepat-menyusun-kerangka-acuan-kerja",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "11:00",
-      "topik": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
-      "status": "terjadwal",
-      "folder": "2026-12-05_1100_strategi-penyusunan-rencana-kerja-pemeri",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "13:30",
-      "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-      "status": "terjadwal",
-      "folder": "2026-12-05_1330_strategi-pengelolaan-kinerja-dan-skp-bag",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "16:30",
-      "topik": "Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas",
-      "status": "terjadwal",
-      "folder": "2026-12-05_1630_penandatanganan-atas-nama-dan-untuk-beli",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "19:30",
-      "topik": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-      "status": "terjadwal",
-      "folder": "2026-12-05_1930_cara-cepat-menyusun-kerangka-acuan-kerja",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "21:30",
-      "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-      "status": "terjadwal",
-      "folder": "2026-12-05_2130_strategi-pengelolaan-kinerja-dan-skp-bag",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      }
     ]
    },
    {
-    "tanggal": "2026-12-06",
-    "label": "Minggu, 6 Desember 2026",
+    "tanggal": "2026-12-07",
+    "label": "Senin, 7 Desember 2026",
     "items": [
      {
       "jam": "08:00",
