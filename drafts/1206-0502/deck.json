@@ -1,0 +1,135 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village shop, cash money, small business, local market, financial report",
+  "accounting book, financial report, village shop, cash money, small business",
+  "local market, village shop, small business, cash money, financial report",
+  "cash money, accounting book, financial report, village shop, small business",
+  "small business, local market, village shop, cash money, financial report"
+ ],
+ "cover": {
+  "title": "BUMDES",
+  "badge": "PENGURUS WAJIB PAHAM!",
+  "red": "STRATEGI BUMDES UNTUNG",
+  "navy": "PENDAPATAN ASLI KAMPUNG !",
+  "sub": "Panduan praktis optimalkan potensi lokal demi kemandirian ekonomi desa atau kampung."
+ },
+ "s2": {
+  "title": "STRATEGI:",
+  "pill": "PENGELOLAAN USAHA",
+  "pill2": "KAMPUNG MANDIRI BERKELANJUTAN",
+  "lead": "Langkah nyata tingkatkan laba dan perkuat transparansi keuangan.",
+  "label": "Di antaranya:",
+  "items": [
+   "Evaluasi **unit usaha** yang sedang berjalan",
+   "Petakan **potensi lokal** di desa kampung",
+   "Terapkan **tata kelola** keuangan transparan",
+   "Perkuat **kapasitas SDM** pengurus bisnis",
+   "Jalin **kerja sama** dengan pihak ketiga"
+  ],
+  "note": "Wajib cek regulasi terbaru pembagian hasil usaha."
+ },
+ "s3": {
+  "title": "FOKUS PENGELOLAAN:",
+  "line2": "POTENSI LOKAL DESA",
+  "line3": "KAMPUNG MANDIRI",
+  "lead": "Pastikan setiap langkah pengelolaan berdampak langsung pada kesejahteraan warga.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Analisis laba unit usaha",
+   "Validasi produk unggulan",
+   "Laporan keuangan berkala",
+   "Pelatihan dasar pengurus",
+   "Perluasan jangkauan pasar"
+  ],
+  "note": "Ketentuan pelaporan wajib sesuai musyawarah desa kampung."
+ },
+ "s4": {
+  "title1": "EVALUASI USAHA LAMA",
+  "title2": "KEMBANGKAN POTENSI",
+  "pill": "OPTIMALKAN BUMDES !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "EVALUASI",
+   "items": [
+    {
+     "b": "Analisis",
+     "r": "unit usaha paling potensial"
+    },
+    {
+     "b": "Periksa",
+     "r": "laporan laba rugi berkala"
+    },
+    {
+     "b": "Tutup",
+     "r": "usaha yang tidak produktif"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PENGEMBANGAN",
+   "items": [
+    {
+     "b": "Petakan",
+     "r": "hasil pertanian kerajinan"
+    },
+    {
+     "b": "Latih",
+     "r": "pengurus manajemen bisnis"
+    },
+    {
+     "b": "Jalin",
+     "r": "kerja sama pasar luas"
+    },
+    {
+     "b": "Wujudkan",
+     "r": "kemandirian fiskal desa"
+    }
+   ]
+  },
+  "banner1": "TRANSPARANSI KUNCI UTAMA",
+  "banner2": "KAMPUNG SEJAHTERA TERCAPAI !"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "PENGURUS DESA",
+  "line2": "KEMANDIRIAN KAMPUNG",
+  "line3": "MULAI DARI TATA KELOLA",
+  "label": "Siapkan:",
+  "items": [
+   "Data unit usaha aktif",
+   "Laporan keuangan transparan",
+   "Dokumen musyawarah desa",
+   "Rencana pengembangan pasar",
+   "Komitmen pengurus jujur"
+  ],
+  "box1": "Pastikan seluruh proses sesuai regulasi berlaku.",
+  "box2": "Mari bangun kemandirian ekonomi desa kampung secara",
+  "accent": "berkelanjutan !"
+ },
+ "gaya": [
+  0,
+  0,
+  1,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "village shop, cash money, small business, local market, financial report"
+  },
+  {
+   "q": "accounting book, financial report, village shop, cash money, small business"
+  },
+  {
+   "q": "local market, village shop, small business, cash money, financial report"
+  },
+  {
+   "q": "cash money, accounting book, financial report, village shop, small business"
+  },
+  {
+   "q": "small business, local market, village shop, cash money, financial report"
+  }
+ ]
+}
