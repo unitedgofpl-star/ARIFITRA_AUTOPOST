@@ -1,0 +1,19 @@
+{
+ "pilar": "naskah",
+ "topik": "Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas",
+ "sudut": "Perbandingan cara lama yang sering tertukar antara pendelegasian wewenang atas nama (a.n.) dan mandat untuk beliau (u.b.) vs cara baru yang akurat sesuai kaidah tata naskah dinas.",
+ "hook": "Sering keliru menuliskan singkatan a.n. dan u.b. pada naskah dinas instansi atau desa/kampung? Mari kita bedah perbedaannya agar sah secara administrasi.",
+ "poin": [
+  "Cara lama: Penulisan a.n. dan u.b. sering dicampur aduk atau digunakan bersamaan tanpa melihat pelimpahan wewenang yang sah dari pimpinan.",
+  "Cara baru: Memahami bahwa a.n. (atas nama) digunakan jika pimpinan telah melimpahkan wewenang secara resmi kepada pejabat di bawahnya.",
+  "Cara baru: Memahami bahwa u.b. (untuk beliau) digunakan dalam hal pelimpahan wewenang bersifat mandat kepada pejabat satu tingkat di bawahnya yang diberi mandat.",
+  "Cara lama: Penandatanganan surat sering mengabaikan prinsip akuntabilitas jabatan dan delegasi yang sah.",
+  "Cara baru: Memastikan legitimasi penandatangan surat dinas di lingkungan pemda maupun pemerintah desa/kampung sesuai regulasi kearsipan yang berlaku.",
+  "Gunakan Generator Naskah Dinas dari ASN Go Digital di lynk.id/asngodigital untuk membantu menyusun format surat sesuai aturan, atau hubungi WhatsApp 081389491337 untuk informasi aktivasi."
+ ],
+ "harus_dicek": [
+  "Peraturan Menteri Dalam Negeri atau Peraturan Kepala Daerah yang berlaku tentang Tata Naskah Dinas di instansi masing-masing.",
+  "Ketentuan pendelegasian wewenang penandatanganan naskah dinas dalam struktur organisasi."
+ ],
+ "alasan": "Topik ini sangat praktis dan krusial bagi ASN dan perangkat desa/kampung karena kesalahan penandatanganan surat dapat membatalkan keabsahan administrasi dan hukum sebuah dokumen dinas."
+}

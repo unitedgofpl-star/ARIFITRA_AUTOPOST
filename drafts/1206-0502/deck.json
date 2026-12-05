@@ -1,0 +1,135 @@
+{
+ "pilar": "naskah",
+ "foto": [
+  "signing official letter",
+  "stamp ink pad",
+  "filing metal cabinet",
+  "pen writing paper",
+  "digital tablet screen"
+ ],
+ "cover": {
+  "title": "KADES & ASN",
+  "badge": "WAJIB PAHAM",
+  "red": "ATURAN A.N. DAN U.B.",
+  "navy": "JANGAN SALAH LAGI !",
+  "sub": "Sering tertukar dalam naskah dinas desa atau instansi. Mari bedah agar sah secara hukum."
+ },
+ "s2": {
+  "title": "BEDAH ATURAN:",
+  "pill": "ASPEK ADMINISTRASI",
+  "pill2": "PRINSIP PENANDATANGANAN",
+  "lead": "Kesalahan penulisan singkatan dapat membatalkan keabsahan dokumen resmi.",
+  "label": "Di antaranya:",
+  "items": [
+   "Jangan campur **a.n. dan u.b.** tanpa pelimpahan sah.",
+   "Gunakan **atas nama** jika wewenang sudah dilimpahkan.",
+   "Gunakan **untuk beliau** khusus sifat mandat bawahan.",
+   "Patuhi **prinsip akuntabilitas** jabatan struktural.",
+   "Pastikan **legitimasi surat** desa dan instansi."
+  ],
+  "note": "Periksa kembali aturan tata naskah dinas instansi Anda."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA:",
+  "line2": "KEABSAHAN DOKUMEN",
+  "line3": "TATA NASKAH DINAS",
+  "lead": "Pahami perbedaan mendasar delegasi wewenang dan mandat penandatanganan.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Validasi delegasi wewenang pimpinan",
+   "Ketentuan mandat satu tingkat",
+   "Akuntabilitas penandatangan",
+   "Format surat desa dan daerah",
+   "Kepatuhan regulasi kearsipan"
+  ],
+  "note": "Perhatikan ketentuan pendelegasian dalam struktur organisasi."
+ },
+ "s4": {
+  "title1": "CARA LAMA YANG KELIRU",
+  "title2": "CARA BARU YANG AKURAT",
+  "pill": "EVALUASI TATA NASKAH !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PRAKTIK LAMA",
+   "items": [
+    {
+     "b": "Mencampur",
+     "r": "penggunaan a.n. dan u.b."
+    },
+    {
+     "b": "Mengabaikan",
+     "r": "pelimpahan wewenang resmi"
+    },
+    {
+     "b": "Menulis",
+     "r": "tanpa dasar delegasi"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "ATURAN TATA NASKAH",
+   "items": [
+    {
+     "b": "Memahami",
+     "r": "delegasi wewenang a.n."
+    },
+    {
+     "b": "Menerapkan",
+     "r": "mandat u.b. yang tepat"
+    },
+    {
+     "b": "Menjaga",
+     "r": "keabsahan hukum dokumen"
+    },
+    {
+     "b": "Menyusun",
+     "r": "sesuai regulasi berlaku"
+    }
+   ]
+  },
+  "banner1": "DOKUMEN DINAS HARUS VALID",
+  "banner2": "HINDARI SALAH WEWENANG !"
+ },
+ "s5": {
+  "title": "TINDAK",
+  "pill": "LANGKAH PRAKTIS",
+  "line2": "PERBAIKI FORMAT",
+  "line3": "SURAT DINAS SEKARANG",
+  "label": "Siapkan:",
+  "items": [
+   "Peraturan tata naskah terbaru",
+   "Daftar pejabat pelimpahan",
+   "Format surat yang benar",
+   "Ketentuan arsip instansi",
+   "Alat bantu digital desa"
+  ],
+  "box1": "Gunakan Generator Naskah Dinas untuk format akurat",
+  "box2": "Hubungi WhatsApp 081389491337 untuk aktivasi bantuan",
+  "accent": "bantuan digital !"
+ },
+ "gaya": [
+  2,
+  0,
+  1,
+  0,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "signing letter"
+  },
+  {
+   "q": "stamp ink pad"
+  },
+  {
+   "q": "filing metal cabinet"
+  },
+  {
+   "q": "pen writing paper"
+  },
+  {
+   "q": "digital tablet screen"
+  }
+ ]
+}
