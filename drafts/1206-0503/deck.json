@@ -1,0 +1,135 @@
+{
+ "pilar": "ai",
+ "foto": [
+  "laptop computer desk typing",
+  "printer paper document office",
+  "computer screen code text",
+  "modern office desk study",
+  "digital tablet screen business"
+ ],
+ "cover": {
+  "title": "PERANGKAT",
+  "badge": "JANGAN BINGUNG!",
+  "red": "SUSUN KAK KEGIATAN",
+  "navy": "LEBIH CEPAT DENGAN AI!",
+  "sub": "Pusing menyusun Kerangka Acuan Kerja kegiatan desa karena tenggat waktu sudah dekat?"
+ },
+ "s2": {
+  "title": "LANGKAH KAK:",
+  "pill": "PANDUAN PRAKTIS",
+  "pill2": "STRATEGI PENYUSUNAN MUDAH",
+  "lead": "Ikuti tahapan sistematis untuk menyusun dokumen KAK kegiatan desa atau kampung secara efisien.",
+  "label": "Di antaranya:",
+  "items": [
+   "Pahami **struktur dasar** KAK kegiatan secara utuh",
+   "Gunakan **AI sebagai asisten** penulisan draf awal",
+   "Lakukan **peninjauan ulang** isi dokumen program",
+   "Sesuaikan **regulasi desa** dan ketentuan lokal",
+   "Manfaatkan **solusi digital** untuk administrasi"
+  ],
+  "note": "Pastikan seluruh tahapan sesuai dengan aturan pengelolaan keuangan yang berlaku."
+ },
+ "s3": {
+  "title": "FOKUS MATERI KAK",
+  "line2": "PENYUSUNAN DOKUMEN",
+  "line3": "PROGRAM DESA KAMPUNG",
+  "lead": "Perhatikan komponen penting agar dokumen perencanaan kegiatan desa sah dan akurat.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Latar belakang kegiatan",
+   "Maksud dan tujuan program",
+   "Ruang lingkup pekerjaan",
+   "Perkiraan anggaran biaya",
+   "Keluaran yang diharapkan"
+  ],
+  "note": "Keselarasan komponen dokumen menjamin kelancaran pelaksanaan program."
+ },
+ "s4": {
+  "title1": "PENYUSUNAN MANUAL",
+  "title2": "PENYUSUNAN DENGAN AI",
+  "pill": "PILIH CARA TEPAT!",
+  "left": {
+   "head1": "CARA",
+   "head2": "MANUAL",
+   "items": [
+    {
+     "b": "Menulis",
+     "r": "semua kalimat secara mandiri"
+    },
+    {
+     "b": "Menyusun",
+     "r": "format dari lembar kosong"
+    },
+    {
+     "b": "Mencari",
+     "r": "referensi secara konvensional"
+    }
+   ]
+  },
+  "right": {
+   "head1": "CARA",
+   "head2": "DIGITAL AI",
+   "items": [
+    {
+     "b": "Membuat",
+     "r": "draf awal lewat perintah"
+    },
+    {
+     "b": "Merangkai",
+     "r": "kalimat formal secara cepat"
+    },
+    {
+     "b": "Menyunting",
+     "r": "hasil AI agar lebih akurat"
+    },
+    {
+     "b": "Menyesuaikan",
+     "r": "dengan aturan keuangan desa"
+    }
+   ]
+  },
+  "banner1": "EFISIENSI WAKTU KERJA",
+  "banner2": "HASIL DOKUMEN LEBIH RAPI!"
+ },
+ "s5": {
+  "title": "PANDUAN",
+  "pill": "SIAPKAN DOKUMEN",
+  "line2": "MULAI SUSUN KAK",
+  "line3": "DENGAN BANTUAN DIGITAL",
+  "label": "Siapkan:",
+  "items": [
+   "Data program kegiatan",
+   "Rencana anggaran biaya",
+   "Perangkat komputer",
+   "Koneksi internet stabil",
+   "Panduan regulasi desa"
+  ],
+  "box1": "Tingkatkan efisiensi administrasi desa bersama kami sekarang",
+  "box2": "Kunjungi tautan di bio untuk solusi naskah digital",
+  "accent": "Digital!"
+ },
+ "gaya": [
+  0,
+  0,
+  1,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "laptop computer desk typing"
+  },
+  {
+   "q": "printer paper document office"
+  },
+  {
+   "q": "computer screen code text"
+  },
+  {
+   "q": "modern office desk study"
+  },
+  {
+   "q": "digital tablet screen business"
+  }
+ ]
+}
