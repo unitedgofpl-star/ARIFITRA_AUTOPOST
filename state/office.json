@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-06T05:02+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-06T05:02+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-06T05:02+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-06T05:02+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Produksi 1205-0501 dimulai"
   }
  ],
- "updated": "2026-12-06T05:02:36+09:00",
+ "updated": "2026-12-06T05:02:39+09:00",
  "queue": [
   {
    "folder": "2026-12-02_1330_strategi-pengelolaan-kinerja-dan-skp-bag",
