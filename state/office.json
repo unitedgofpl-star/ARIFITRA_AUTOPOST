@@ -1,59 +1,50 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "Terjadwal 07/12 13:30",
-   "at": "2026-12-07T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "on",
+   "text": "Meriset topik",
    "at": "2026-12-07T05:02+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "on",
+   "text": "Meriset topik",
    "at": "2026-12-07T05:02+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
-   "at": "2026-12-07T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
-   "at": "2026-12-07T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
-   "at": "2026-12-07T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-07T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-07T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-07T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-07T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-07T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "putri": {
    "state": "idle",
@@ -65,6 +56,10 @@
   }
  },
  "log": [
+  {
+   "at": "07/12 05:02",
+   "text": "Produksi 1207-0502 dimulai"
+  },
   {
    "at": "07/12 05:02",
    "text": "Disetujui: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun → 07/12 13:30 WIT"
@@ -180,13 +175,9 @@
   {
    "at": "06/12 05:01",
    "text": "Produksi 1206-0501 dimulai"
-  },
-  {
-   "at": "06/12 05:01",
-   "text": "Autopilot: 6 slot untuk 06/12"
   }
  ],
- "updated": "2026-12-07T05:02:21+09:00",
+ "updated": "2026-12-07T05:02:25+09:00",
  "queue": [
   {
    "folder": "2026-12-03_1330_cara-cepat-menyusun-kerangka-acuan-kerja",
