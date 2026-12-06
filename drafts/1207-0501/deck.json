@@ -1,0 +1,131 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "employee typing laptop",
+  "document pile desk",
+  "clipboard pen desk",
+  "calendar desk clock"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "SIAP TUTUP TAHUN!",
+  "red": "SKP AKHIR TAHUN",
+  "navy": "SUDAH SIAP DILAPORKAN ?",
+  "sub": "Panduan taktis menuntaskan evaluasi kinerja pegawai tepat waktu."
+ },
+ "s2": {
+  "title": "PANDUAN KINERJA:",
+  "pill": "EVALUASI AKHIR TAHUN",
+  "pill2": "LANGKAH TEPAT CAPAI TARGET",
+  "lead": "Pahami ketentuan umum dan inventarisasi bukti dukung kinerja Anda.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Pahami ketentuan** pengelolaan kinerja ASN yang berlaku",
+   "**Inventarisasi bukti** dukung pelaksanaan tugas tahun ini",
+   "**Sinkronkan capaian** kinerja utama dengan target instansi",
+   "**Diskusikan evaluasi** secara berkala bersama atasan langsung",
+   "**Merapikan administrasi** kepegawaian jelang tutup tahun"
+  ],
+  "note": "Pastikan seluruh target tahunan tercapai sesuai rencana instansi."
+ },
+ "s3": {
+  "title": "FOKUS EVALUASI",
+  "line2": "KINERJA PEGAWAI",
+  "line3": "AKHIR TAHUN",
+  "lead": "Pastikan seluruh tahapan penilaian terlaksana tanpa kendala administratif.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Ketentuan umum kinerja",
+   "Inventarisasi bukti",
+   "Sinkronisasi target",
+   "Diskusi atasan",
+   "Administrasi akhir"
+  ],
+  "note": "Manfaatkan waktu menjelang tutup tahun untuk merapikan laporan."
+ },
+ "s4": {
+  "title1": "LANGKAH TEPAT",
+  "title2": "PENGELOLAAN SKP",
+  "pill": "MINIMALISIR KENDALA !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PERSIAPAN AWAL",
+   "items": [
+    {
+     "b": "Pahami",
+     "r": "ketentuan pengelolaan kinerja"
+    },
+    {
+     "b": "Inventarisasi",
+     "r": "bukti dukung tugas"
+    },
+    {
+     "b": "Sinkronkan",
+     "r": "capaian target instansi"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "TAHAPAN AKHIR",
+   "items": [
+    {
+     "b": "Diskusikan",
+     "r": "hasil bersama atasan"
+    },
+    {
+     "b": "Rasikan",
+     "r": "administrasi kepegawaian"
+    },
+    {
+     "b": "Unggah",
+     "r": "dokumen pada sistem"
+    }
+   ]
+  },
+  "banner1": "SELESAIKAN TEPAT WAKTU",
+  "banner2": "KINERJA TAHUNAN TUNTAS !"
+ },
+ "s5": {
+  "title": "TINDAKAN",
+  "pill": "FINALISASI SKP",
+  "line2": "SEGERA LAKUKAN",
+  "line3": "EVALUASI PEGAWAI",
+  "label": "Siapkan:",
+  "items": [
+   "Dokumen Sasaran Kinerja",
+   "Bukti dukung tugas",
+   "Hasil diskusi atasan",
+   "Catatan pencapaian",
+   "Aplikasi kepegawaian"
+  ],
+  "box1": "Pastikan seluruh dokumen final terunggah dengan benar.",
+  "box2": "Laporkan kinerja tepat waktu untuk hasil penilaian yang objektif",
+  "accent": "Tepat Waktu!"
+ },
+ "gaya": [
+  2,
+  1,
+  2,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "employee typing laptop"
+  },
+  {
+   "q": "document pile desk"
+  },
+  {
+   "q": "clipboard pen desk"
+  },
+  {
+   "q": "calendar desk clock"
+  }
+ ]
+}
