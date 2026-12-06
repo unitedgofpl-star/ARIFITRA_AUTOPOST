@@ -1,0 +1,135 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village hall blueprint",
+  "calendar clock desk",
+  "calculator financial report",
+  "official filing cabinet",
+  "computer document screen"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "WAJIB PAHAM!",
+  "red": "RENCANA KERJA DESA",
+  "navy": "AKHIR TAHUN",
+  "sub": "Panduan praktis mengebut dokumen perencanaan tahunan secara tepat waktu dan sesuai regulasi."
+ },
+ "s2": {
+  "title": "TAHAPAN:",
+  "pill": "STRATEGI PERENCANAAN",
+  "pill2": "MENGEBUT DOKUMEN AKHIR TAHUN",
+  "lead": "Selesaikan dokumen perencanaan tahunan desa atau kampung tepat waktu.",
+  "label": "Di antaranya:",
+  "items": [
+   "Lakukan **evaluasi menyeluruh** pelaksanaan tahun berjalan",
+   "Tinjau prioritas **Dana Desa** selaras kebijakan",
+   "Libatkan lembaga **perwakilan kampung** secara aktif",
+   "Pastikan target program dan **anggaran wajar**",
+   "Periksa kesesuaian draf dengan **tata naskah**"
+  ],
+  "note": "Pastikan jadwal mengikuti peraturan bupati terbaru."
+ },
+ "s3": {
+  "title": "FOKUS KERJA:",
+  "line2": "EVALUASI DAN TARGET",
+  "line3": "ANGGARAN TEPAT WAKTU",
+  "lead": "Fokuskan penyusunan dokumen pada ketepatan data dan aturan.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Evaluasi program berjalan",
+   "Validasi data usulan warga",
+   "Sinkronisasi Dana Desa",
+   "Penyusunan rincian anggaran",
+   "Verifikasi akhir camat"
+  ],
+  "note": "Pastikan batas akhir penyerahan dokumen ke kecamatan dipatuhi."
+ },
+ "s4": {
+  "title1": "LANGKAH TEPAT",
+  "title2": "PENGELOLAAN DESA",
+  "pill": "BERTINDAK SEKARANG!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "SISI EVALUASI",
+   "items": [
+    {
+     "b": "Periksa",
+     "r": "capaian program tahun lalu"
+    },
+    {
+     "b": "Kaji",
+     "r": "penyerapan anggaran desa"
+    },
+    {
+     "b": "Catat",
+     "r": "kendala lapangan utama"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "SISI PERENCANAAN",
+   "items": [
+    {
+     "b": "Susun",
+     "r": "kegiatan prioritas kampung"
+    },
+    {
+     "b": "Rinci",
+     "r": "target keluaran jelas"
+    },
+    {
+     "b": "Validasi",
+     "r": "kesesuaian format surat"
+    },
+    {
+     "b": "Serahkan",
+     "r": "dokumen tepat waktu"
+    }
+   ]
+  },
+  "banner1": "OPTIMALKAN KINERJA APARATUR",
+  "banner2": "SELESAIKAN TEPAT WAKTU !"
+ },
+ "s5": {
+  "title": "TINDAKAN",
+  "pill": "SIAPKAN DOKUMEN",
+  "line2": "FINALKAN RENCANA",
+  "line3": "KAMPUNG ANDA SEKARANG",
+  "label": "Siapkan:",
+  "items": [
+   "Data realisasi tahun berjalan",
+   "Hasil musyawarah kampung",
+   "Draf RKP desa tersusun",
+   "Rincian anggaran kegiatan",
+   "Surat pengantar camat"
+  ],
+  "box1": "Gunakan format dokumen resmi sesuai aturan daerah.",
+  "box2": "Permudah penyusunan administrasi desa dengan Generator Naskah Dinas",
+  "accent": "SEGERA!"
+ },
+ "gaya": [
+  0,
+  1,
+  1,
+  0,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "village hall blueprint"
+  },
+  {
+   "q": "calendar clock desk"
+  },
+  {
+   "q": "calculator financial report"
+  },
+  {
+   "q": "filing cabinet"
+  },
+  {
+   "q": "computer document screen"
+  }
+ ]
+}
