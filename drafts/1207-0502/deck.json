@@ -1,0 +1,135 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office desk calendar",
+  "employee working laptop",
+  "document filing cabinet",
+  "focused office worker",
+  "desk archive folder"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "JANGAN PANIK!",
+  "red": "SKP AKHIR TAHUN",
+  "navy": "SUDAH SIAP DILAPORKAN?",
+  "sub": "Langkah praktis menuntaskan evaluasi kinerja akhir tahun tanpa panik bagi pegawai instansi daerah."
+ },
+ "s2": {
+  "title": "Langkah:",
+  "pill": "PANDUAN EVALUASI",
+  "pill2": "KINERJA PEGAWAI DAERAH",
+  "lead": "Ikuti lima langkah praktis ini untuk menuntaskan dokumen kinerja tepat waktu.",
+  "label": "Di antaranya:",
+  "items": [
+   "Rekapitulasi seluruh **bukti dukung** kegiatan tahunan",
+   "Koordinasi target dengan **atasan langsung** secara tepat",
+   "Periksa kesesuaian **rencana aksi** dan laporan harian",
+   "Gunakan aplikasi **e-kinerja** instansi secara disiplin",
+   "Simpan **arsip digital** dokumen untuk tahun depan"
+  ],
+  "note": "Periksa batas waktu resmi pengunggahan dokumen dari instansi."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA:",
+  "line2": "EVALUASI KINERJA",
+  "line3": "PEGAWAI DAERAH",
+  "lead": "Pastikan seluruh aspek administratif dan substansi laporan telah sesuai standar.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Validasi bukti dukung",
+   "Kesesuaian target output",
+   "Koordinasi penilai",
+   "Kepatuhan tenggat waktu",
+   "Arsip dokumen kinerja"
+  ],
+  "note": "Ketelitian dalam penyusunan dokumen sangat menentukan hasil penilaian."
+ },
+ "s4": {
+  "title1": "STRATEGI TEPAT",
+  "title2": "SKP AKHIR TAHUN",
+  "pill": "PILIH LANGKAHNYA!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "KONDISI IDEAL",
+   "items": [
+    {
+     "b": "Lakukan",
+     "r": "rekapitulasi data secara berkala"
+    },
+    {
+     "b": "Koordinasi",
+     "r": "atasan sebelum batas waktu"
+    },
+    {
+     "b": "Simpan",
+     "r": "arsip digital dengan rapi"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "SITUASI MENDESAK",
+   "items": [
+    {
+     "b": "Prioritaskan",
+     "r": "bukti dukung utama dulu"
+    },
+    {
+     "b": "Konsultasi",
+     "r": "cepat kepada penilai"
+    },
+    {
+     "b": "Manfaatkan",
+     "r": "sistem online instansi"
+    },
+    {
+     "b": "Periksa",
+     "r": "format instrumen terbaru"
+    }
+   ]
+  },
+  "banner1": "KETELITIAN KUNCI UTAMA",
+  "banner2": "SELESAIKAN TEPAT WAKTU !"
+ },
+ "s5": {
+  "title": "SIAPKAN",
+  "pill": "DOKUMEN KINERJA",
+  "line2": "YANG LENGKAP DAN",
+  "line3": "VALID SEKARANG",
+  "label": "Siapkan:",
+  "items": [
+   "Rekapitulasi kegiatan",
+   "Bukti dukung valid",
+   "Catatan harian",
+   "Persetujuan atasan",
+   "Arsip digital"
+  ],
+  "box1": "Tuntaskan evaluasi kinerja instansi tanpa ragu.",
+  "box2": "Wujudkan tata kelola administrasi kepegawaian yang profesional,",
+  "accent": "AKURAT !"
+ },
+ "gaya": [
+  0,
+  1,
+  1,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "office desk calendar"
+  },
+  {
+   "q": "employee working laptop"
+  },
+  {
+   "q": "document filing cabinet"
+  },
+  {
+   "q": "focused office worker"
+  },
+  {
+   "q": "desk archive folder"
+  }
+ ]
+}
