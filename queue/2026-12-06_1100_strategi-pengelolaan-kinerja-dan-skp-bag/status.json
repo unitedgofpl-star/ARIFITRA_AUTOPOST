@@ -1,0 +1,14 @@
+{
+  "instagram": {
+    "error": "Menunggu token baru (token lama ditolak Meta)",
+    "at": "2026-12-06T02:01:11.446036+00:00"
+  },
+  "threads": {
+    "error": "Menunggu token baru (token lama ditolak Meta)",
+    "at": "2026-12-06T02:01:11.446053+00:00"
+  },
+  "facebook_page": {
+    "error": "Menunggu token baru (token lama ditolak Meta)",
+    "at": "2026-12-06T02:01:11.446059+00:00"
+  }
+}
