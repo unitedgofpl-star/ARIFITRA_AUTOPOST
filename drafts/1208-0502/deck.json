@@ -1,0 +1,135 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village map document",
+  "village hall interior",
+  "laptop on desk",
+  "financial ledger book",
+  "filing cabinet drawer"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "PANDUAN AKHIR TAHUN",
+  "red": "SUSUN RENCANA KERJA",
+  "navy": "KAMPUNG TEPAT SASARAN!",
+  "sub": "Evaluasi program dan rumuskan prioritas desa/kampung jelang tutup tahun anggaran."
+ },
+ "s2": {
+  "title": "LANGKAH KAMPUNG:",
+  "pill": "EVALUASI DAN RENCANA",
+  "pill2": "TAHAPAN PENYUSUNAN PROGRAM",
+  "lead": "Lakukan langkah terstruktur agar program kerja desa/kampung efektif dan akuntabel.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Evaluasi** capaian program tahun berjalan secara menyeluruh.",
+   "Tampung aspirasi **musyawarah** kampung secara transparan.",
+   "Selaraskan program dengan **kebijakan** pembangunan.",
+   "Pastikan alokasi **anggaran** terencana secara efektif.",
+   "Susun dokumen **perencanaan** siap ditetapkan."
+  ],
+  "note": "Pastikan tahapan sesuai peraturan daerah setempat."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "PERENCANAAN KAMPUNG",
+  "line3": "JELANG TUTUP TAHUN",
+  "lead": "Perhatikan aspek krusial dalam menyusun dokumen perencanaan program.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Capaian program tahun berjalan",
+   "Aspirasi musyawarah kampung",
+   "Arah kebijakan pembangunan",
+   "Alokasi anggaran akuntabel",
+   "Dokumen perencanaan sistematis"
+  ],
+  "note": "Periksa batas waktu pengesahan dokumen sesuai regulasi."
+ },
+ "s4": {
+  "title1": "STRATEGI LAMA",
+  "title2": "STRATEGI BARU",
+  "pill": "PILIH CARA TEPAT!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "MANUAL",
+   "items": [
+    {
+     "b": "Catat",
+     "r": "secara konvensional"
+    },
+    {
+     "b": "Kumpul",
+     "r": "data secara manual"
+    },
+    {
+     "b": "Tulis",
+     "r": "draf dengan lambat"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "DIGITAL",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "perangkat digital"
+    },
+    {
+     "b": "Analisis",
+     "r": "data secara cepat"
+    },
+    {
+     "b": "Manfaatkan",
+     "r": "teknologi perencanaan"
+    },
+    {
+     "b": "Wujudkan",
+     "r": "efisiensi kerja"
+    }
+   ]
+  },
+  "banner1": "OPTIMALKAN PROSES",
+  "banner2": "KERJA LEBIH CEPAT!"
+ },
+ "s5": {
+  "title": "SIAPKAN",
+  "pill": "DOKUMEN UTAMA",
+  "line2": "RENCANA KERJA",
+  "line3": "PEMERINTAH KAMPUNG",
+  "label": "Siapkan:",
+  "items": [
+   "Data capaian program",
+   "Hasil musyawarah",
+   "Regulasi terbaru",
+   "Draf dokumen",
+   "Referensi digital"
+  ],
+  "box1": "Susun dokumen perencanaan secara sistematis.",
+  "box2": "Pastikan semua tahapan sesuai dengan aturan yang berlaku.",
+  "accent": "SEKARANG!"
+ },
+ "gaya": [
+  1,
+  1,
+  0,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "village map document"
+  },
+  {
+   "q": "village hall interior"
+  },
+  {
+   "q": "laptop on desk"
+  },
+  {
+   "q": "financial ledger book"
+  },
+  {
+   "q": "filing cabinet drawer"
+  }
+ ]
+}
