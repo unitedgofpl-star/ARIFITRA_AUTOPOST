@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-08T05:01+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-08T05:02+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-08T05:01+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-08T05:02+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-08T05:02+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-08T05:02+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Disetujui: Strategi Pengelolaan BUMDes atau BUMKam yang Efektif untuk Pendapatan Asli Kampung → 06/12 16:30 WIT"
   }
  ],
- "updated": "2026-12-08T05:01:27+09:00",
+ "updated": "2026-12-08T05:02:06+09:00",
  "queue": [
   {
    "folder": "2026-12-03_2130_penandatanganan-atas-nama-dan-untuk-beli",
