@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-08T05:05+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-08T05:06+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-08T05:05+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-08T05:06+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-08T05:06+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-08T05:06+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Draf 1207-0501 siap: Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas"
   }
  ],
- "updated": "2026-12-08T05:05:22+09:00",
+ "updated": "2026-12-08T05:06:58+09:00",
  "queue": [
   {
    "folder": "2026-12-05_1330_strategi-pengelolaan-kinerja-dan-skp-bag",
