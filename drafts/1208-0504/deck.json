@@ -1,0 +1,131 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village shop, accounting book, cash money, small business, financial graph"
+ ],
+ "cover": {
+  "title": "BUMDES",
+  "badge": "WAJIB PAHAM!",
+  "red": "TRANSPARANSI KEUANGAN",
+  "navy": "KUNCI UTAMA KEMAJUAN!",
+  "sub": "Membangun kepercayaan warga melalui keterbukaan laporan keuangan dan operasional BUMDes."
+ },
+ "s2": {
+  "title": "PRINSIP KELOLA:",
+  "pill": "AKUNTABILITAS",
+  "pill2": "TRANSPARANSI KEUANGAN",
+  "lead": "Pengelolaan badan usaha harus dapat dipertanggungjawabkan kepada masyarakat.",
+  "label": "Di antaranya:",
+  "items": [
+   "Menyusun **laporan berkala** yang mudah diakses",
+   "Melibatkan **badan musyawarah** dalam evaluasi",
+   "Mengumumkan **unit usaha** dan laba bersih",
+   "Menggunakan **pencatatan tertib** untuk publik",
+   "Memanfaatkan **musyawarah kampung** resmi"
+  ],
+  "note": "Keterbukaan informasi memperkuat partisipasi aktif seluruh warga."
+ },
+ "s3": {
+  "title": "ASPEK PENTING:",
+  "line2": "PENGELOLAAN KEUANGAN",
+  "line3": "BADAN USAHA KAMPUNG",
+  "lead": "Fokus penguatan tata kelola usaha demi kesejahteraan masyarakat desa.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Penyusunan laporan berkala",
+   "Pelibatan pengawas aktif",
+   "Keterbukaan laba usaha",
+   "Tertib administrasi kas",
+   "Pertanggungjawaban terbuka"
+  ],
+  "note": "Pengelolaan yang transparan menghindari kesalahpahaman dan konflik."
+ },
+ "s4": {
+  "title1": "PENGELOLAAN SALAH",
+  "title2": "PENGELOLAAN BENAR",
+  "pill": "BUKA LAPORAN KEUANGAN!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PRAKTIK BURUK",
+   "items": [
+    {
+     "b": "Menutupi",
+     "r": "informasi laba usaha"
+    },
+    {
+     "b": "Mengabaikan",
+     "r": "musyawarah berkala"
+    },
+    {
+     "b": "Mencatat",
+     "r": "keuangan tidak tertib"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PRAKTIK TEPAT",
+   "items": [
+    {
+     "b": "Menyusun",
+     "r": "laporan transparan"
+    },
+    {
+     "b": "Melibatkan",
+     "r": "pengawas kampung"
+    },
+    {
+     "b": "Mengumumkan",
+     "r": "hasil usaha terbuka"
+    },
+    {
+     "b": "Melaporkan",
+     "r": "kinerja secara resmi"
+    }
+   ]
+  },
+  "banner1": "JAGA KEPERCAYAAN WARGA",
+  "banner2": "WUJUDKAN USAHA MANDIRI !"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "PANDUAN PRAKTIS",
+  "line2": "EVALUASI USAHA",
+  "line3": "PENGELOLAAN KEUANGAN",
+  "label": "Siapkan:",
+  "items": [
+   "Data laporan keuangan",
+   "Catatan unit usaha",
+   "Dokumen evaluasi",
+   "Buku kas harian",
+   "Bahan musyawarah"
+  ],
+  "box1": "Pastikan seluruh proses pengelolaan keuangan usaha berjalan terbuka",
+  "box2": "Wujudkan kemandirian ekonomi desa melalui tata kelola yang",
+  "accent": "AKUNTABEL!"
+ },
+ "gaya": [
+  2,
+  1,
+  1,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "village shop, accounting book, cash money, small business, financial graph"
+  },
+  {
+   "q": "rice field"
+  },
+  {
+   "q": "traditional market"
+  },
+  {
+   "q": "documents calculator"
+  },
+  {
+   "q": "village road"
+  }
+ ]
+}
