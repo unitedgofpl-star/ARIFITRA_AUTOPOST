@@ -1,0 +1,135 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "employee contract, office desk, official badge, medical report, calendar leave",
+  "office document, signature pen, business paper, stamp seal, female worker",
+  "laptop typing, performance chart, personnel file, work agreement, evaluation report",
+  "hospital certificate, annual leave form, employee handbook, checklist board, desk clock",
+  "digital tablet, certified document, planning binder, modern office, writing notebook"
+ ],
+ "cover": {
+  "title": "PPPK",
+  "badge": "WAJIB PAHAM!",
+  "red": "HAK CUTI DAN EVALUASI",
+  "navy": "KONTRAK ITU JELAS!",
+  "sub": "Pahami aturan resmi manajemen PPPK agar tidak terjebak mitos keliru soal masa kerja."
+ },
+ "s2": {
+  "title": "MITOS NYATA:",
+  "pill": "HAK DAN KINERJA",
+  "pill2": "REGULASI ASN BERLAKU",
+  "lead": "Banyak kekeliruan beredar terkait hak cuti dan status perpanjangan kontrak kerja PPPK.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Bukan tanpa cuti**, PPPK punya hak cuti tahunan",
+   "**Perpanjangan kontrak** berbasis evaluasi SKP nyata",
+   "**Cuti sakit resmi** dilindungi aturan kepegawaian",
+   "**Kinerja dinilai** selaras prinsip manajemen ASN",
+   "**Pengembangan diri** tetap menjadi hak tiap pegawai"
+  ],
+  "note": "Semua hak dan kewajiban diatur tegas dalam regulasi kepegawaian negara."
+ },
+ "s3": {
+  "title": "DASAR ATURAN:",
+  "line2": "PEDOMAN MANAJEMEN",
+  "line3": "PEGAWAI KONTRAK",
+  "lead": "Regulasi nasional menjamin kepastian status serta pemenuhan hak seluruh aparatur sipil.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Syarat pengajuan cuti tahunan",
+   "Ketentuan cuti sakit dan melahirkan",
+   "Indikator utama penilaian SKP tahunan",
+   "Kebutuhan organisasi bagi kontrak",
+   "Hak akses pengembangan kompetensi"
+  ],
+  "note": "Pemahaman aturan yang utuh melindungi hak pegawai sekaligus menjamin disiplin kerja."
+ },
+ "s4": {
+  "title1": "BEDAKAN DUA HAL",
+  "title2": "CUTI DAN EVALUASI",
+  "pill": "JANGAN KELIRU LAGI!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "HAK CUTI",
+   "items": [
+    {
+     "b": "Ajukan",
+     "r": "permohonan secara tertulis"
+    },
+    {
+     "b": "Lampirkan",
+     "r": "surat dokter saat sakit"
+    },
+    {
+     "b": "Patuhi",
+     "r": "batas waktu sesuai aturan"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PERPANJANGAN KONTRAK",
+   "items": [
+    {
+     "b": "Penuhi",
+     "r": "target capaian SKP tahunan"
+    },
+    {
+     "b": "Jaga",
+     "r": "disiplin serta etika kerja"
+    },
+    {
+     "b": "Tingkatkan",
+     "r": "kompetensi tugas jabatan"
+    },
+    {
+     "b": "Pastikan",
+     "r": "kebutuhan formasi instansi"
+    }
+   ]
+  },
+  "banner1": "Kinerja baik jamin kelanjutan",
+  "banner2": "Kontrak kerja aman terkendali!"
+ },
+ "s5": {
+  "title": "LANGKAH",
+  "pill": "TERTIB KERJA",
+  "line2": "JAGA PROFESIONAL",
+  "line3": "SEBAGAI APARATUR",
+  "label": "Siapkan:",
+  "items": [
+   "Dokumen riwayat perjanjian kerja",
+   "Bukti fisik capaian kinerja SKP",
+   "Surat izin atau keterangan cuti",
+   "Sertifikat pelatihan kedinasan",
+   "Laporan berkala hasil penugasan"
+  ],
+  "box1": "Pahami regulasi agar karier aparatur makin terarah.",
+  "box2": "Format surat dinas cuti kini makin rapi bersama generator",
+  "accent": "Naskah Dinas!"
+ },
+ "gaya": [
+  1,
+  0,
+  1,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "employee contract, office desk, badge, medical report, calendar leave"
+  },
+  {
+   "q": "office document, signature pen, business paper, stamp seal, female worker"
+  },
+  {
+   "q": "laptop typing, performance chart, personnel file, work agreement, evaluation report"
+  },
+  {
+   "q": "hospital certificate, annual leave form, employee handbook, checklist board, desk clock"
+  },
+  {
+   "q": "digital tablet, certified document, planning binder, modern office, writing notebook"
+  }
+ ]
+}
