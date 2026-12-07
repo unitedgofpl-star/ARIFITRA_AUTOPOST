@@ -15,38 +15,44 @@
    "at": "2026-12-08T05:04+09:00"
   },
   "rizky": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-08T05:04+09:00"
+   "state": "done",
+   "text": "Naskah siap",
+   "at": "2026-12-08T05:05+09:00"
   },
   "ratna": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-08T05:04+09:00"
+   "state": "done",
+   "text": "Naskah siap",
+   "at": "2026-12-08T05:05+09:00"
   },
   "dewi": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "done",
+   "text": "Desain siap",
+   "at": "2026-12-08T05:05+09:00"
   },
   "yoga": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-08T05:05+09:00"
   },
   "laras": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-08T05:05+09:00"
   },
   "fajar": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-08T05:05+09:00"
   },
   "maya": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-08T05:05+09:00"
   },
   "hendra": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-08T05:05+09:00"
   },
   "putri": {
    "state": "idle",
@@ -179,7 +185,7 @@
    "text": "Draf 1207-0501 siap: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun"
   }
  ],
- "updated": "2026-12-08T05:04:59+09:00",
+ "updated": "2026-12-08T05:05:11+09:00",
  "queue": [
   {
    "folder": "2026-12-05_1100_strategi-penyusunan-rencana-kerja-pemeri",
