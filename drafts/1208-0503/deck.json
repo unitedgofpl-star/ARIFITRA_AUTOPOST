@@ -1,0 +1,134 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "uniform employee",
+  "filing cabinet",
+  "laptop screen",
+  "accounting book"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "WAJIB PAHAM!",
+  "red": "SKP AKHIR TAHUN",
+  "navy": "SUDAH BERES BELUM?",
+  "sub": "Bulan Desember sudah di depan mata, selesaikan evaluasi kinerja tepat waktu."
+ },
+ "s2": {
+  "title": "PANDUAN.",
+  "pill": "TAKTIS KINERJA",
+  "pill2": "LANGKAH PENYELESAIAN SKP",
+  "lead": "Lakukan inventarisasi target kerja dan realisasi pencapaian secara berkala.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Inventarisasi** target kerja dan realisasi tahun berjalan.",
+   "**Koordinasikan** bukti dukung kegiatan dengan penilai.",
+   "**Evaluasi** capaian indikator pelayanan publik.",
+   "**Gunakan** aplikasi e-Kinerja untuk hindari penumpukan.",
+   "**Manfaatkan** panduan praktis untuk laporan akhir."
+  ],
+  "note": "Pastikan batas waktu pengunggahan sesuai surat edaran terbaru."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA.",
+  "line2": "EVALUASI KINERJA",
+  "line3": "PEGAWAI DAERAH",
+  "lead": "Perhatikan fokus penyusunan laporan agar terhindar dari sanksi administratif.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Validasi data realisasi",
+   "Kelengkapan eviden",
+   "Kesesuaian target",
+   "Kepatuhan tenggat",
+   "Koordinasi penilai"
+  ]
+ },
+ "s4": {
+  "title1": "STRATEGI TEPAT",
+  "title2": "HASIL MAKSIMAL",
+  "pill": "TINDAKAN KUNCI !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PERSIAPAN",
+   "items": [
+    {
+     "b": "Inventarisasi",
+     "r": "seluruh dokumen target kerja"
+    },
+    {
+     "b": "Koordinasi",
+     "r": "bukti dukung kegiatan"
+    },
+    {
+     "b": "Evaluasi",
+     "r": "capaian indikator utama"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PENYELESAIAN",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "aplikasi e-Kinerja secara rutin"
+    },
+    {
+     "b": "Manfaatkan",
+     "r": "panduan ringkas pelaporan"
+    },
+    {
+     "b": "Unggah",
+     "r": "dokumen sebelum batas akhir"
+    },
+    {
+     "b": "Periksa",
+     "r": "kembali kelengkapan berkas"
+    }
+   ]
+  },
+  "banner1": "SELESAIKAN LAPORAN KINERJA",
+  "banner2": "TEPAT WAKTU DI AKHIR TAHUN !"
+ },
+ "s5": {
+  "title": "PENUTUP.",
+  "pill": "LANGKAH AKHIR",
+  "line2": "SIAPKAN LAPORAN",
+  "line3": "KINERJA ANDA SEKARANG",
+  "label": "Siapkan:",
+  "items": [
+   "Dokumen rencana kerja",
+   "Eviden kegiatan",
+   "Data e-Kinerja",
+   "Catatan capaian",
+   "Panduan ringkas"
+  ],
+  "box1": "Gunakan panduan ASN Go Digital untuk mempercepat tugas.",
+  "box2": "Kunjungi lynk.id/asngodigital untuk kemudahan administrasi",
+  "accent": "DIGITAL !"
+ },
+ "gaya": [
+  1,
+  0,
+  2,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "uniform employee"
+  },
+  {
+   "q": "filing cabinet"
+  },
+  {
+   "q": "laptop screen"
+  },
+  {
+   "q": "accounting book"
+  }
+ ]
+}
