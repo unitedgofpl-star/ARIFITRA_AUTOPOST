@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-09T05:04+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-09T05:05+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-09T05:04+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-09T05:05+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-09T05:05+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-09T05:05+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Autopilot: 6 slot untuk 08/12"
   }
  ],
- "updated": "2026-12-09T05:04:53+09:00",
+ "updated": "2026-12-09T05:05:30+09:00",
  "queue": [
   {
    "folder": "2026-12-06_0800_transparansi-pengelolaan-bumkam-untuk-ke",
