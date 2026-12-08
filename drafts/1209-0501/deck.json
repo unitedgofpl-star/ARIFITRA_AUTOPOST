@@ -1,0 +1,131 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village office desk",
+  "village administration book",
+  "program planning document",
+  "community discussion notes",
+  "laptop keyboard typing"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "EVALUASI AKHIR!",
+  "red": "WAKTU TERUS BERJALAN",
+  "navy": "SIAPKAN RENCANA KERJA",
+  "sub": "Panduan praktis evaluasi dan perumusan program prioritas desa/kampung menjelang akhir tahun."
+ },
+ "s2": {
+  "title": "LANGKAH STRATEGIS:",
+  "pill": "TAHAPAN EVALUASI",
+  "pill2": "PROGRAM DESA/KAMPUNG",
+  "lead": "Lakukan tindakan terukur untuk memastikan efektivitas program berjalan.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Evaluasi capaian** program dan kegiatan secara menyeluruh",
+   "**Identifikasi sisa kegiatan** yang memerlukan penyesuaian",
+   "**Paduserasikan rencana** dengan arah kebijakan daerah",
+   "**Libatkan lembaga** desa/kampung dalam musyawarah",
+   "**Susun dokumen** administratif secara rapi dan tertib"
+  ],
+  "note": "Ketelitian dalam penyusunan laporan menentukan keberhasilan anggaran."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA:",
+  "line2": "PENGELOLAAN KEUANGAN",
+  "line3": "DAN PROGRAM KAMPUNG",
+  "lead": "Perhatikan aspek krusial dalam menyelesaikan program kerja akhir tahun.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Penyerapan anggaran",
+   "Capaian fisik kegiatan",
+   "Kesesuaian dokumen",
+   "Transparansi laporan",
+   "Validasi data program"
+  ],
+  "note": "Pastikan seluruh kegiatan sesuai dengan ketentuan regulasi berlaku."
+ },
+ "s4": {
+  "title1": "STRATEGI LAMA",
+  "title2": "STRATEGI TEPAT",
+  "pill": "PERUBAHAN SIKAP !",
+  "left": {
+   "head1": "YANG",
+   "head2": "DIHINDARI",
+   "items": [
+    {
+     "b": "Menunda",
+     "r": "penyusunan laporan kegiatan"
+    },
+    {
+     "b": "Mengabaikan",
+     "r": "kesesuaian dokumen"
+    },
+    {
+     "b": "Melupakan",
+     "r": "evaluasi capaian berkala"
+    }
+   ]
+  },
+  "right": {
+   "head1": "YANG",
+   "head2": "HARUS DILAKUKAN",
+   "items": [
+    {
+     "b": "Menyelesaikan",
+     "r": "administrasi tepat waktu"
+    },
+    {
+     "b": "Menyesuaikan",
+     "r": "anggaran secara cermat"
+    },
+    {
+     "b": "Memanfaatkan",
+     "r": "teknologi perencanaan"
+    }
+   ]
+  },
+  "banner1": "EVALUASI TEPAT WAKTU",
+  "banner2": "KAMPUNG MAJU TERUS !"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "DAFTAR CEK",
+  "line2": "KESEPAKATAN AKHIR",
+  "line3": "TAHUN ANGGARAN INI",
+  "label": "Siapkan:",
+  "items": [
+   "Data capaian program",
+   "Dokumen perencanaan",
+   "Laporan keuangan",
+   "Berita acara musyawarah",
+   "Catatan evaluasi"
+  ],
+  "box1": "Periksa kembali regulasi terbaru di daerah setempat",
+  "box2": "Pastikan kepatuhan terhadap jadwal pengesahan dokumen",
+  "accent": "PENTING !"
+ },
+ "gaya": [
+  2,
+  1,
+  1,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "village office desk"
+  },
+  {
+   "q": "village administration book"
+  },
+  {
+   "q": "program planning document"
+  },
+  {
+   "q": "community discussion notes"
+  },
+  {
+   "q": "laptop keyboard typing"
+  }
+ ]
+}
