@@ -1,0 +1,131 @@
+{
+ "pilar": "naskah",
+ "foto": [
+  "official letter desk",
+  "signing document pen",
+  "filing cabinet office",
+  "stamp document paper",
+  "official letter archive"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "WAJIB PAHAM!",
+  "red": "SALAH TULIS A.N. DAN U.B.",
+  "navy": "SURAT BISA CACAT HUKUM!",
+  "sub": "Mari ulas aturan pelimpahan wewenang penandatanganan agar administrasi kantor sah secara hukum."
+ },
+ "s2": {
+  "title": "ATURAN:",
+  "pill": "ADMINISTRASI KANTOR",
+  "pill2": "PELIMPAHAN WEWENANG SURAT",
+  "lead": "Kenali perbedaan mendasar singkatan dalam surat resmi instansi dan desa.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Atas nama** dipakai untuk limpahan wewenang langsung",
+   "**Untuk beliau** digunakan lewat satu tingkat perantara",
+   "Pejabat **a.n.** tetap bertanggung jawab penuh",
+   "Penggunaan **u.b.** wajib didahului oleh aturan a.n.",
+   "Kesalahan format picu **cacat administrasi** surat"
+  ],
+  "note": "Pastikan format penandatanganan sudah sesuai pedoman tata naskah."
+ },
+ "s3": {
+  "title": "FOKUS ATURAN:",
+  "line2": "ADMINISTRASI SURAT",
+  "line3": "DESA DAN KANTOR",
+  "lead": "Pahami rincian teknis penandatanganan agar tidak salah wewenang.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Definisi singkatan atas nama",
+   "Aturan penggunaan untuk beliau",
+   "Tanggung jawab pejabat penanda",
+   "Keterkaitan format a.n. dan u.b.",
+   "Dampak kesalahan wewenang surat"
+  ],
+  "note": "Cek kembali peraturan kepala daerah terkait naskah dinas."
+ },
+ "s4": {
+  "title1": "ATURAN LAMA",
+  "title2": "ATURAN BARU",
+  "pill": "BANDINGKAN FORMAT !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "SURAT LAMA",
+   "items": [
+    {
+     "b": "Gabung",
+     "r": "tanpa urutan benar"
+    },
+    {
+     "b": "Tulis",
+     "r": "tanpa dasar wewenang"
+    },
+    {
+     "b": "Asal",
+     "r": "gunakan singkatan"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "SURAT BARU",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "format a.n. tepat"
+    },
+    {
+     "b": "Sertakan",
+     "r": "pejabat perantara"
+    },
+    {
+     "b": "Patuhi",
+     "r": "pedoman naskah dinas"
+    }
+   ]
+  },
+  "banner1": "TELITI SEBELUM",
+  "banner2": "MENANDATANGANI SURAT !"
+ },
+ "s5": {
+  "title": "SOLUSI",
+  "pill": "TATA NASKAH",
+  "line2": "SURAT RESMI",
+  "line3": "INSTANSI DAN DESA",
+  "label": "Siapkan:",
+  "items": [
+   "Peraturan tata naskah daerah",
+   "Buku pedoman instansi",
+   "Format surat keluar",
+   "Daftar pejabat berwenang",
+   "Contoh paraf hierarki"
+  ],
+  "box1": "Pastikan administrasi perkantoran sesuai aturan yang berlaku.",
+  "box2": "Susun naskah dinas secara otomatis pakai Generator Naskah",
+  "accent": "Dinas!"
+ },
+ "gaya": [
+  1,
+  1,
+  0,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "letter desk"
+  },
+  {
+   "q": "signing document pen"
+  },
+  {
+   "q": "filing cabinet office"
+  },
+  {
+   "q": "stamp document paper"
+  },
+  {
+   "q": "letter archive"
+  }
+ ]
+}
