@@ -2,7 +2,7 @@
  "agents": {
   "sinta": {
    "state": "done",
-   "text": "Menunggu persetujuan",
+   "text": "Terjadwal 09/12 11:00",
    "at": "2026-12-09T05:03+09:00"
   },
   "bagas": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "09/12 05:03",
+   "text": "Disetujui: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun → 09/12 11:00 WIT"
+  },
   {
    "at": "09/12 05:03",
    "text": "Draf 1209-0503 siap: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun"
@@ -180,21 +184,10 @@
   {
    "at": "07/12 05:03",
    "text": "Disetujui: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI → 07/12 19:30 WIT"
-  },
-  {
-   "at": "07/12 05:02",
-   "text": "Draf 1207-0502 siap: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI"
   }
  ],
- "updated": "2026-12-09T05:03:47+09:00",
+ "updated": "2026-12-09T05:03:49+09:00",
  "queue": [
-  {
-   "folder": "2026-12-05_1930_cara-cepat-menyusun-kerangka-acuan-kerja",
-   "publish_at": "2026-12-05T19:30:00+09:00",
-   "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-   "status": "gagal sebagian",
-   "done": []
-  },
   {
    "folder": "2026-12-05_2130_strategi-pengelolaan-kinerja-dan-skp-bag",
    "publish_at": "2026-12-05T21:30:00+09:00",
@@ -327,6 +320,13 @@
    "topic": "Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun",
    "status": "terjadwal",
    "done": []
+  },
+  {
+   "folder": "2026-12-09_1100_strategi-pengelolaan-kinerja-dan-skp-bag",
+   "publish_at": "2026-12-09T11:00:00+09:00",
+   "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
+   "status": "terjadwal",
+   "done": []
   }
  ],
  "drafts": [
@@ -344,11 +344,6 @@
    "id": "1203-2153",
    "topic": "Strategi Menyusun Target Kinerja SKP Jabatan Fungsional agar Tepat Sasaran dan Mudah Dievaluasi",
    "at": "2026-12-03T21:54+09:00"
-  },
-  {
-   "id": "1209-0503",
-   "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-   "at": "2026-12-09T05:03+09:00"
   }
  ],
  "last_reply": "Hendra: Pekerjaan menumpuk tapi ingin tetap santai di akhir pekan? Yuk, permudah tugas kantor dan desa/kampung minggu ini. \n\nGunakan Generator Naskah Dinas dari ASN Go Digital untuk buat surat resmi, nota dinas, atau laporan tanpa ribet format. Cocok untuk ASN daerah dan perangkat desa/kampung yang ingin kerja lebih cepat.\n\nMau coba sekarang? Cek link di bio Instagram @arifitra_muhammad atau langsung chat WhatsApp kami di 081389491337 untuk aktivasi produknya.",
@@ -368,9 +363,9 @@
      {
       "jam": "11:00",
       "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-      "status": "draf",
-      "folder": "",
-      "id": "1209-0503"
+      "status": "terjadwal",
+      "folder": "2026-12-09_1100_strategi-pengelolaan-kinerja-dan-skp-bag",
+      "id": ""
      },
      {
       "jam": "13:30",
