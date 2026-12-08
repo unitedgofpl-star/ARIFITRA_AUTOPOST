@@ -1,0 +1,135 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "signing contract document",
+  "employee performance review",
+  "calendar schedule planner",
+  "training seminar room"
+ ],
+ "cover": {
+  "title": "PPPK",
+  "badge": "WAJIB PAHAM!",
+  "red": "MITOS ATAU FAKTA",
+  "navy": "HAK CUTI DAN KONTRAK !",
+  "sub": "Luruskan kesalahpahaman tentang cuti dan evaluasi kerja pegawai."
+ },
+ "s2": {
+  "title": "KEBENARAN.",
+  "pill": "FAKTOR KEPEGAWAIAN",
+  "pill2": "ATURAN HAK DAN EVALUASI",
+  "lead": "Berikut adalah klarifikasi resmi mengenai hak dan kewajiban pegawai.",
+  "label": "Di antaranya:",
+  "items": [
+   "1. **Hak cuti** tetap ada sesuai aturan berlaku.",
+   "2. Kontrak berdasar **kinerja dan kebutuhan**.",
+   "3. Penilaian wajib mengacu **target SKP** terukur.",
+   "4. Akumulasi cuti **tidak bebas** diuangkan.",
+   "5. Akses **pengembangan kompetensi** setara."
+  ],
+  "note": "Pastikan selalu merujuk pada regulasi instansi masing-masing."
+ },
+ "s3": {
+  "title": "ASPEK UTAMA:",
+  "line2": "HAK KEPEGAWAIAN",
+  "line3": "DAN EVALUASI KERJA",
+  "lead": "Pahami batasan dan ketentuan teknis dalam pengelolaan pegawai.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Jenis dan ketentuan cuti",
+   "Mekanisme perpanjangan kontrak",
+   "Standar penilaian kinerja",
+   "Aturan akumulasi cuti tahunan",
+   "Hak pengembangan kompetensi"
+  ],
+  "note": "Perhatikan aturan turunan manajemen kepegawaian yang berlaku."
+ },
+ "s4": {
+  "title1": "HAK DAN KONTRAK",
+  "title2": "YANG BENAR",
+  "pill": "AMBIL TINDAKAN !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PENGAMBILAN",
+   "items": [
+    {
+     "b": "Ajukan",
+     "r": "cuti sesuai prosedur instansi"
+    },
+    {
+     "b": "Penuhi",
+     "r": "target kerja dalam SKP"
+    },
+    {
+     "b": "Ikuti",
+     "r": "pelatihan kompetensi wajib"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "EVALUASI KERJA",
+   "items": [
+    {
+     "b": "Catat",
+     "r": "pencapaian kinerja bulanan"
+    },
+    {
+     "b": "Pahami",
+     "r": "syarat perpanjangan kontrak"
+    },
+    {
+     "b": "Pantau",
+     "r": "regulasi cuti terbaru"
+    },
+    {
+     "b": "Konsultasi",
+     "r": "pada bagian kepegawaian"
+    }
+   ]
+  },
+  "banner1": "PAHAMI ATURAN KEPEGAWAIAN",
+  "banner2": "TINGKATKAN KINERJA TERUS !"
+ },
+ "s5": {
+  "title": "CATAT",
+  "pill": "LANGKAH LANJUT",
+  "line2": "SIAPKAN DIRI",
+  "line3": "MENGHADAPI EVALUASI",
+  "label": "Siapkan:",
+  "items": [
+   "Dokumen SKP tahunan",
+   "Catatan kehadiran kerja",
+   "Pemahaman regulasi cuti",
+   "Bukti pengembangan diri",
+   "Rencana target kinerja"
+  ],
+  "box1": "Pastikan seluruh target kerja tercapai dengan baik.",
+  "box2": "Konsultasikan setiap kendala kepegawaian secara berkala dengan",
+  "accent": "instansi!"
+ },
+ "gaya": [
+  2,
+  0,
+  1,
+  0,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "signing contract document"
+  },
+  {
+   "q": "employee performance review"
+  },
+  {
+   "q": "calendar schedule planner"
+  },
+  {
+   "q": "training seminar room"
+  }
+ ]
+}
