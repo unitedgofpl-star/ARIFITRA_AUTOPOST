@@ -1,0 +1,139 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "employee uniform id",
+  "contract paper pen",
+  "performance chart graph",
+  "official rule book"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "WAJIB PAHAM!",
+  "red": "MITOS CUTI PPPK",
+  "navy": "DAN EVALUASI KONTRAK",
+  "sub": "Mari luruskan kesalahpahaman umum seputar hak cuti dan evaluasi PPPK."
+ },
+ "s2": {
+  "title": "FAKTA:",
+  "pill": "HAK PEGAWAI",
+  "pill2": "MANAJEMEN KINERJA KONTRAK",
+  "lead": "Memahami aturan kepegawaian secara tepat sesuai regulasi ASN.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Cuti tahunan** dan hak cuti lain dijamin regulasi.",
+   "**Evaluasi kinerja** berkala tentukan kontrak kerja.",
+   "**Standar disiplin** mengacu aturan manajemen ASN.",
+   "**Gaji dan tunjangan** diatur setara jabatan resmi.",
+   "**Pembaruan data** dari sumber instansi resmi."
+  ],
+  "note": "Pastikan selalu merujuk pada peraturan kepegawaian terbaru."
+ },
+ "s3": {
+  "title": "POIN UTAMA:",
+  "line2": "KEBIJAKAN KONTRAK",
+  "line3": "PEGAWAI PEMERINTAH",
+  "lead": "Batasan dan ketentuan resmi yang harus dipahami setiap pegawai.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Jenis cuti pegawai",
+   "Aturan cuti melahirkan",
+   "Target kinerja pegawai",
+   "Standar disiplin kerja",
+   "Hak keuangan pegawai"
+  ],
+  "note": "Kepatuhan terhadap aturan menjaga profesionalisme kerja instansi."
+ },
+ "s4": {
+  "title1": "MITOS KELIRU",
+  "title2": "FAKTA ATURAN",
+  "pill": "MARI LURUSKAN!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "ANGGAPAN UMUM",
+   "items": [
+    {
+     "b": "Mengira",
+     "r": "cuti tidak ada"
+    },
+    {
+     "b": "Menilai",
+     "r": "kontrak otomatis"
+    },
+    {
+     "b": "Menyebut",
+     "r": "sanksi berbeda"
+    },
+    {
+     "b": "Menganggap",
+     "r": "tunjangan nihil"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "KETENTUAN RESMI",
+   "items": [
+    {
+     "b": "Menjamin",
+     "r": "hak cuti pegawai"
+    },
+    {
+     "b": "Menguji",
+     "r": "kinerja berkala"
+    },
+    {
+     "b": "Menegakkan",
+     "r": "standar disiplin"
+    },
+    {
+     "b": "Menyesuaikan",
+     "r": "hak keuangan"
+    }
+   ]
+  },
+  "banner1": "PAHAMI ATURAN KEPEGAWAIAN",
+  "banner2": "PATUHI KETENTUAN RESMI !"
+ },
+ "s5": {
+  "title": "CATAT",
+  "pill": "LANGKAH LANJUT",
+  "line2": "PERSIAPAN PEGAWAI",
+  "line3": "MENGHADAPI SELEKSI",
+  "label": "Siapkan:",
+  "items": [
+   "Pemahaman regulasi ASN",
+   "Dokumen persyaratan",
+   "Target Sasaran Kinerja",
+   "Informasi instansi",
+   "Konsultasi kepegawaian"
+  ],
+  "box1": "Pastikan persiapan seleksi dan regulasi dilakukan tepat.",
+  "box2": "Pelajari pedoman manajemen ASN agar karier semakin maju",
+  "accent": "sukses !"
+ },
+ "gaya": [
+  1,
+  1,
+  2,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "employee uniform id"
+  },
+  {
+   "q": "contract paper pen"
+  },
+  {
+   "q": "performance chart graph"
+  },
+  {
+   "q": "rule book"
+  }
+ ]
+}
