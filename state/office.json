@@ -2,7 +2,7 @@
  "agents": {
   "sinta": {
    "state": "done",
-   "text": "Menunggu persetujuan",
+   "text": "Terjadwal 10/12 13:30",
    "at": "2026-12-10T05:03+09:00"
   },
   "bagas": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "10/12 05:03",
+   "text": "Disetujui: Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung → 10/12 13:30 WIT"
+  },
   {
    "at": "10/12 05:03",
    "text": "Draf 1210-0503 siap: Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung"
@@ -180,21 +184,10 @@
   {
    "at": "08/12 05:10",
    "text": "Disetujui: Mitos vs Fakta Hak Cuti dan Evaluasi Kontrak PPPK → 08/12 21:30 WIT"
-  },
-  {
-   "at": "08/12 05:10",
-   "text": "Draf 1208-0505 siap: Mitos vs Fakta Hak Cuti dan Evaluasi Kontrak PPPK"
   }
  ],
- "updated": "2026-12-10T05:03:41+09:00",
+ "updated": "2026-12-10T05:03:43+09:00",
  "queue": [
-  {
-   "folder": "2026-12-06_1930_strategi-pengelolaan-kinerja-dan-skp-bag",
-   "publish_at": "2026-12-06T19:30:00+09:00",
-   "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-   "status": "gagal sebagian",
-   "done": []
-  },
   {
    "folder": "2026-12-06_2130_cara-cepat-menyusun-kerangka-acuan-kerja",
    "publish_at": "2026-12-06T21:30:00+09:00",
@@ -327,6 +320,13 @@
    "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
    "status": "terjadwal",
    "done": []
+  },
+  {
+   "folder": "2026-12-10_1330_transparansi-pengelolaan-bumkam-untuk-ke",
+   "publish_at": "2026-12-10T13:30:00+09:00",
+   "topic": "Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung",
+   "status": "terjadwal",
+   "done": []
   }
  ],
  "drafts": [
@@ -344,11 +344,6 @@
    "id": "1203-2153",
    "topic": "Strategi Menyusun Target Kinerja SKP Jabatan Fungsional agar Tepat Sasaran dan Mudah Dievaluasi",
    "at": "2026-12-03T21:54+09:00"
-  },
-  {
-   "id": "1210-0503",
-   "topic": "Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung",
-   "at": "2026-12-10T05:03+09:00"
   }
  ],
  "last_reply": "Hendra: Pekerjaan menumpuk tapi ingin tetap santai di akhir pekan? Yuk, permudah tugas kantor dan desa/kampung minggu ini. \n\nGunakan Generator Naskah Dinas dari ASN Go Digital untuk buat surat resmi, nota dinas, atau laporan tanpa ribet format. Cocok untuk ASN daerah dan perangkat desa/kampung yang ingin kerja lebih cepat.\n\nMau coba sekarang? Cek link di bio Instagram @arifitra_muhammad atau langsung chat WhatsApp kami di 081389491337 untuk aktivasi produknya.",
@@ -375,9 +370,9 @@
      {
       "jam": "13:30",
       "topik": "Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung",
-      "status": "draf",
-      "folder": "",
-      "id": "1210-0503"
+      "status": "terjadwal",
+      "folder": "2026-12-10_1330_transparansi-pengelolaan-bumkam-untuk-ke",
+      "id": ""
      },
      {
       "jam": "16:30",
