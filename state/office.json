@@ -15,38 +15,44 @@
    "at": "2026-12-10T05:03+09:00"
   },
   "rizky": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-10T05:03+09:00"
+   "state": "done",
+   "text": "Naskah siap",
+   "at": "2026-12-10T05:04+09:00"
   },
   "ratna": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-10T05:03+09:00"
+   "state": "done",
+   "text": "Naskah siap",
+   "at": "2026-12-10T05:04+09:00"
   },
   "dewi": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "done",
+   "text": "Desain siap",
+   "at": "2026-12-10T05:04+09:00"
   },
   "yoga": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-10T05:04+09:00"
   },
   "laras": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-10T05:04+09:00"
   },
   "fajar": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-10T05:04+09:00"
   },
   "maya": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-10T05:04+09:00"
   },
   "hendra": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-10T05:04+09:00"
   },
   "putri": {
    "state": "idle",
@@ -179,7 +185,7 @@
    "text": "Autopilot selesai: 5/6 carousel"
   }
  ],
- "updated": "2026-12-10T05:03:59+09:00",
+ "updated": "2026-12-10T05:04:24+09:00",
  "queue": [
   {
    "folder": "2026-12-06_2130_cara-cepat-menyusun-kerangka-acuan-kerja",
