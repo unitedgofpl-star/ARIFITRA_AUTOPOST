@@ -2,8 +2,8 @@
  "agents": {
   "sinta": {
    "state": "done",
-   "text": "Menunggu persetujuan",
-   "at": "2026-12-10T05:02+09:00"
+   "text": "Terjadwal 10/12 11:00",
+   "at": "2026-12-10T05:03+09:00"
   },
   "bagas": {
    "state": "done",
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "10/12 05:03",
+   "text": "Disetujui: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI → 10/12 11:00 WIT"
+  },
   {
    "at": "10/12 05:02",
    "text": "Draf 1210-0502 siap: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI"
@@ -180,21 +184,10 @@
   {
    "at": "08/12 05:05",
    "text": "Disetujui: Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung → 08/12 19:30 WIT"
-  },
-  {
-   "at": "08/12 05:05",
-   "text": "Draf 1208-0504 siap: Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung"
   }
  ],
- "updated": "2026-12-10T05:02:59+09:00",
+ "updated": "2026-12-10T05:03:00+09:00",
  "queue": [
-  {
-   "folder": "2026-12-06_1630_strategi-pengelolaan-bumdes-atau-bumkam-",
-   "publish_at": "2026-12-06T16:30:00+09:00",
-   "topic": "Strategi Pengelolaan BUMDes atau BUMKam yang Efektif untuk Pendapatan Asli Kampung",
-   "status": "gagal sebagian",
-   "done": []
-  },
   {
    "folder": "2026-12-06_1930_strategi-pengelolaan-kinerja-dan-skp-bag",
    "publish_at": "2026-12-06T19:30:00+09:00",
@@ -327,6 +320,13 @@
    "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
    "status": "terjadwal",
    "done": []
+  },
+  {
+   "folder": "2026-12-10_1100_cara-cepat-menyusun-kerangka-acuan-kerja",
+   "publish_at": "2026-12-10T11:00:00+09:00",
+   "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
+   "status": "terjadwal",
+   "done": []
   }
  ],
  "drafts": [
@@ -344,11 +344,6 @@
    "id": "1203-2153",
    "topic": "Strategi Menyusun Target Kinerja SKP Jabatan Fungsional agar Tepat Sasaran dan Mudah Dievaluasi",
    "at": "2026-12-03T21:54+09:00"
-  },
-  {
-   "id": "1210-0502",
-   "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-   "at": "2026-12-10T05:02+09:00"
   }
  ],
  "last_reply": "Hendra: Pekerjaan menumpuk tapi ingin tetap santai di akhir pekan? Yuk, permudah tugas kantor dan desa/kampung minggu ini. \n\nGunakan Generator Naskah Dinas dari ASN Go Digital untuk buat surat resmi, nota dinas, atau laporan tanpa ribet format. Cocok untuk ASN daerah dan perangkat desa/kampung yang ingin kerja lebih cepat.\n\nMau coba sekarang? Cek link di bio Instagram @arifitra_muhammad atau langsung chat WhatsApp kami di 081389491337 untuk aktivasi produknya.",
@@ -368,9 +363,9 @@
      {
       "jam": "11:00",
       "topik": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
-      "status": "draf",
-      "folder": "",
-      "id": "1210-0502"
+      "status": "terjadwal",
+      "folder": "2026-12-10_1100_cara-cepat-menyusun-kerangka-acuan-kerja",
+      "id": ""
      },
      {
       "jam": "13:30",
