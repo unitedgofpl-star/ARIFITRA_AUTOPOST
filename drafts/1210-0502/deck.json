@@ -1,0 +1,135 @@
+{
+ "pilar": "ai",
+ "foto": [
+  "laptop desk",
+  "office stationery",
+  "writing desk",
+  "document folder",
+  "computer screen"
+ ],
+ "cover": {
+  "title": "PERANGKAT",
+  "badge": "TUTORIAL AI!",
+  "red": "BIKIN KAK DESA",
+  "navy": "JADI LEBIH CEPAT!",
+  "sub": "Susun Kerangka Acuan Kerja kegiatan desa atau kampung tanpa pusing dengan bantuan teknologi kecerdasan buatan."
+ },
+ "s2": {
+  "title": "SALAH CARA:",
+  "pill": "BANYAK KENDALA",
+  "pill2": "BIAYA TIDAK TEPAT GUNA",
+  "lead": "Penyusunan dokumen perencanaan sering terkendala kesalahan mendasar yang berulang setiap tahun.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Langsung mengetik** tanpa latar belakang yang jelas",
+   "**Mengabaikan** struktur standar Kerangka Acuan Kerja",
+   "**Hasil rancangan** tidak sesuai prioritas Dana Desa",
+   "**Tidak merumuskan** indikator keberhasilan kegiatan",
+   "**Lupa meninjau** keselarasan dengan aturan daerah"
+  ],
+  "note": "Hindari kesalahan tersebut agar dokumen sah secara hukum."
+ },
+ "s3": {
+  "title": "LANGKAH PRAKTIS:",
+  "line2": "OPTIMALKAN PERAN AI",
+  "line3": "UNTUK DOKUMEN DESA",
+  "lead": "Gunakan perintah yang tepat agar hasil keluaran kecerdasan buatan sesuai dengan format baku.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Tulis perintah yang spesifik",
+   "Sertakan format baku daerah",
+   "Periksa kesesuaian anggaran",
+   "Validasi indikator kegiatan",
+   "Simpan templat siap pakai"
+  ],
+  "note": "Pastikan dokumen akhir tetap melalui proses verifikasi manual."
+ },
+ "s4": {
+  "title1": "PENYUSUNAN MANUAL",
+  "title2": "PENGGUNAAN AI",
+  "pill": "HASIL LEBIH CEPAT!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "CARA LAMA",
+   "items": [
+    {
+     "b": "Mengetik",
+     "r": "dari awal tanpa acuan baku"
+    },
+    {
+     "b": "Menyusun",
+     "r": "tujuan secara manual"
+    },
+    {
+     "b": "Mencari",
+     "r": "format secara acak"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "CARA MODERN",
+   "items": [
+    {
+     "b": "Membuat",
+     "r": "draf otomatis dari sistem"
+    },
+    {
+     "b": "Menyusun",
+     "r": "jadwal secara sistematis"
+    },
+    {
+     "b": "Merumuskan",
+     "r": "biaya dengan akurat"
+    },
+    {
+     "b": "Meninjau",
+     "r": "kesesuaian regulasi desa"
+    }
+   ]
+  },
+  "banner1": "TINGKATKAN KINERJA PEMERINTAHAN DESA",
+  "banner2": "MANFAATKAN TEKNOLOGI SEKARANG!"
+ },
+ "s5": {
+  "title": "MULAI",
+  "pill": "LANGKAH NYATA",
+  "line2": "WUJUDKAN TATA KELOLA",
+  "line3": "YANG LEBIH EFISIEN",
+  "label": "Siapkan:",
+  "items": [
+   "Komputer kerja",
+   "Koneksi internet",
+   "Data kegiatan",
+   "Format baku",
+   "Panduan daerah"
+  ],
+  "box1": "Gunakan alat bantu digital untuk percepat administrasi desa",
+  "box2": "Kuasai pemanfaatan teknologi demi kemajuan",
+  "accent": "desa mandiri!"
+ },
+ "gaya": [
+  2,
+  0,
+  1,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "laptop desk"
+  },
+  {
+   "q": "office stationery"
+  },
+  {
+   "q": "writing desk"
+  },
+  {
+   "q": "document folder"
+  },
+  {
+   "q": "computer screen"
+  }
+ ]
+}
