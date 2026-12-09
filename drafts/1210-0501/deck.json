@@ -1,0 +1,131 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office desk calendar timer",
+  "employee working laptop stack",
+  "desk documents pen computer",
+  "archive folders filing cabinet",
+  "office desk computer notepad"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "JELANG TUTUP TAHUN!",
+  "red": "TARGET KINERJA AKHIR TAHUN",
+  "navy": "SUDAH BERES BELUM?",
+  "sub": "Panduan praktis menuntaskan SKP dan eviden tepat waktu tanpa panik bagi instansi daerah."
+ },
+ "s2": {
+  "title": "Langkah Tepat:",
+  "pill": "PANDUAN PRAKTIS",
+  "pill2": "TAHAPAN PENYELESAIAN SKP",
+  "lead": "Pastikan seluruh target dan dokumen pendukung kinerja Anda tersusun rapi.",
+  "label": "Di antaranya:",
+  "items": [
+   "1. Lakukan inventarisasi **Rencana Hasil Kerja**",
+   "2. Kumpulkan seluruh **dokumen pendukung** fisik",
+   "3. Lakukan koordinasi dan **dialog kinerja**",
+   "4. Unggah dokumen eviden ke **platform resmi**",
+   "5. Periksa kembali **status persetujuan**"
+  ],
+  "note": "Periksa batas tanggal akhir pengumpulan di instansi masing-masing."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA KINERJA",
+  "line2": "EVALUASI DAN EVIDEN",
+  "line3": "BATAS AKHIR TAHUN",
+  "lead": "Perhatikan beberapa fokus penting sebelum batas waktu pelaporan kinerja ditutup.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Inventarisasi RHK awal periode",
+   "Kumpukan eviden fisik digital",
+   "Koordinasi dialog kinerja atasan",
+   "Unggah dokumen platform resmi",
+   "Periksa status persetujuan SKP"
+  ],
+  "note": "Pastikan tidak ada tahapan evaluasi kinerja yang terlewat."
+ },
+ "s4": {
+  "title1": "PERSIAPAN AKHIR TAHUN",
+  "title2": "TAHAPAN EVALUASI",
+  "pill": "TINDAKAN TEPAT!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PERENCANAAN",
+   "items": [
+    {
+     "b": "Inventarisasi",
+     "r": "seluruh target Rencana Hasil Kerja"
+    },
+    {
+     "b": "Kumpulkan",
+     "r": "dokumen pendukung fisik digital"
+    },
+    {
+     "b": "Koordinasi",
+     "r": "dengan atasan langsung instansi"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PELAPORAN",
+   "items": [
+    {
+     "b": "Unggah",
+     "r": "eviden ke platform resmi daerah"
+    },
+    {
+     "b": "Periksa",
+     "r": "status persetujuan SKP berkala"
+    },
+    {
+     "b": "Simulasi",
+     "r": "latihan penjenjangan karier"
+    }
+   ]
+  },
+  "banner1": "SELESAIKAN TEPAT WAKTU",
+  "banner2": "HINDARI KETERLAMBATAN LAPORAN !"
+ },
+ "s5": {
+  "title": "TINDAK",
+  "pill": "LANGKAH LANJUT",
+  "line2": "FOKUS TUNTASKAN SKP",
+  "line3": "DAN EVIDEN TEPAT WAKTU",
+  "label": "Siapkan:",
+  "items": [
+   "Rencana Hasil Kerja awal periode",
+   "Dokumen pendukung fisik digital",
+   "Catatan dialog kinerja atasan",
+   "Akses login platform resmi",
+   "Waktu konsisten latihan CAT"
+  ],
+  "box1": "Manfaatkan waktu luang untuk konsisten berlatih simulasi CAT.",
+  "box2": "Kunjungi lynk.id/asngodigital atau hubungi WhatsApp 081389491337 sekarang juga untuk informasi penunjang karier ASN!",
+  "accent": "karier ASN!"
+ },
+ "gaya": [
+  1,
+  0,
+  1,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "office desk calendar timer"
+  },
+  {
+   "q": "employee working laptop stack"
+  },
+  {
+   "q": "desk documents pen computer"
+  },
+  {
+   "q": "archive folders filing cabinet"
+  },
+  {
+   "q": "office desk computer notepad"
+  }
+ ]
+}
