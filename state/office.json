@@ -2,7 +2,7 @@
  "agents": {
   "sinta": {
    "state": "done",
-   "text": "Menunggu persetujuan",
+   "text": "Terjadwal 10/12 19:30",
    "at": "2026-12-10T05:05+09:00"
   },
   "bagas": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "10/12 05:05",
+   "text": "Disetujui: Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas → 10/12 19:30 WIT"
+  },
   {
    "at": "10/12 05:05",
    "text": "Draf 1210-0504 siap: Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas"
@@ -180,21 +184,10 @@
   {
    "at": "09/12 05:03",
    "text": "Produksi 1209-0503 dimulai"
-  },
-  {
-   "at": "09/12 05:03",
-   "text": "Disetujui: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun → 09/12 08:00 WIT"
   }
  ],
- "updated": "2026-12-10T05:05:18+09:00",
+ "updated": "2026-12-10T05:05:20+09:00",
  "queue": [
-  {
-   "folder": "2026-12-07_0800_strategi-pengelolaan-kinerja-dan-skp-bag",
-   "publish_at": "2026-12-07T08:00:00+09:00",
-   "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-   "status": "gagal sebagian",
-   "done": []
-  },
   {
    "folder": "2026-12-07_1100_penandatanganan-atas-nama-dan-untuk-beli",
    "publish_at": "2026-12-07T11:00:00+09:00",
@@ -327,6 +320,13 @@
    "topic": "Mitos vs Fakta Hak Cuti dan Evaluasi Kontrak PPPK",
    "status": "terjadwal",
    "done": []
+  },
+  {
+   "folder": "2026-12-10_1930_penandatanganan-atas-nama-dan-untuk-beli",
+   "publish_at": "2026-12-10T19:30:00+09:00",
+   "topic": "Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas",
+   "status": "terjadwal",
+   "done": []
   }
  ],
  "drafts": [
@@ -344,11 +344,6 @@
    "id": "1203-2153",
    "topic": "Strategi Menyusun Target Kinerja SKP Jabatan Fungsional agar Tepat Sasaran dan Mudah Dievaluasi",
    "at": "2026-12-03T21:54+09:00"
-  },
-  {
-   "id": "1210-0504",
-   "topic": "Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas",
-   "at": "2026-12-10T05:05+09:00"
   }
  ],
  "last_reply": "Hendra: Pekerjaan menumpuk tapi ingin tetap santai di akhir pekan? Yuk, permudah tugas kantor dan desa/kampung minggu ini. \n\nGunakan Generator Naskah Dinas dari ASN Go Digital untuk buat surat resmi, nota dinas, atau laporan tanpa ribet format. Cocok untuk ASN daerah dan perangkat desa/kampung yang ingin kerja lebih cepat.\n\nMau coba sekarang? Cek link di bio Instagram @arifitra_muhammad atau langsung chat WhatsApp kami di 081389491337 untuk aktivasi produknya.",
@@ -389,9 +384,9 @@
      {
       "jam": "19:30",
       "topik": "Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas",
-      "status": "draf",
-      "folder": "",
-      "id": "1210-0504"
+      "status": "terjadwal",
+      "folder": "2026-12-10_1930_penandatanganan-atas-nama-dan-untuk-beli",
+      "id": ""
      },
      {
       "jam": "21:30",
