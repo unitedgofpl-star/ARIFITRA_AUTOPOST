@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-10T05:04+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-10T05:04+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-10T05:04+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-10T05:04+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Draf 1209-0501 siap: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun"
   }
  ],
- "updated": "2026-12-10T05:04:42+09:00",
+ "updated": "2026-12-10T05:04:58+09:00",
  "queue": [
   {
    "folder": "2026-12-07_0800_strategi-pengelolaan-kinerja-dan-skp-bag",
