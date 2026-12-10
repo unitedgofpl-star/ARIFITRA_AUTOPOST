@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-11T05:02+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-11T05:03+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
-   "at": "2026-12-11T05:02+09:00"
+   "state": "done",
+   "text": "Riset selesai",
+   "at": "2026-12-11T05:03+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-11T05:03+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-11T05:03+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Disetujui: Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas → 09/12 21:30 WIT"
   }
  ],
- "updated": "2026-12-11T05:02:57+09:00",
+ "updated": "2026-12-11T05:03:15+09:00",
  "queue": [
   {
    "folder": "2026-12-07_1930_cara-cepat-menyusun-kerangka-acuan-kerja",
