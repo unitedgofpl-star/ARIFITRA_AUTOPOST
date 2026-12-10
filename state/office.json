@@ -1,59 +1,50 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "Terjadwal 11/12 16:30",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-12-11T05:04+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-12-11T05:04+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-11T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "putri": {
    "state": "idle",
@@ -65,6 +56,10 @@
   }
  },
  "log": [
+  {
+   "at": "11/12 05:04",
+   "text": "Produksi 1211-0504 dimulai"
+  },
   {
    "at": "11/12 05:03",
    "text": "Disetujui: Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas → 11/12 16:30 WIT"
@@ -180,13 +175,9 @@
   {
    "at": "10/12 05:02",
    "text": "Draf 1210-0501 siap: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun"
-  },
-  {
-   "at": "10/12 05:01",
-   "text": "Produksi 1210-0501 dimulai"
   }
  ],
- "updated": "2026-12-11T05:03:57+09:00",
+ "updated": "2026-12-11T05:04:01+09:00",
  "queue": [
   {
    "folder": "2026-12-07_2130_strategi-penyusunan-rencana-kerja-pemeri",
