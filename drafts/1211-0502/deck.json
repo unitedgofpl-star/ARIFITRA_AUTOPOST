@@ -1,0 +1,135 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village desk calendar",
+  "rural budget document",
+  "community meeting room",
+  "regional map chart",
+  "village archive binder"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "URGENSI AKHIR TAHUN",
+  "red": "WAKTU TINGGAL MENGHITUNG",
+  "navy": "HARI, APAKAH RKP DESA",
+  "sub": "Pastikan rencana kerja desa dan kampung Anda siap disahkan sebelum akhir tahun anggaran."
+ },
+ "s2": {
+  "title": "TAHAPAN:",
+  "pill": "PANDUAN LENGKAP",
+  "pill2": "RENCANA KERJA KAMPUNG",
+  "lead": "Langkah taktis menyusun RKP agar tidak keteteran di ujung tahun anggaran.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Evaluasi capaian** pelaksanaan kegiatan tahun berjalan",
+   "Gelar **musyawarah desa** melibatkan perwakilan warga",
+   "Pastikan **pagu indikatif** Dana Desa terakomodasi",
+   "**Sinkronkan program** kerja dengan kebijakan daerah",
+   "Susun **dokumen akhir** lengkap dengan berita acara"
+  ],
+  "note": "Pastikan jadwal tahapan sesuai ketentuan daerah terbaru."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "PENYUSUNAN RENCANA",
+  "line3": "PEMBANGUNAN DESA",
+  "lead": "Perhatikan hal krusial ini agar anggaran dan program tetap tepat sasaran.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Capaian sisa anggaran tahun lalu",
+   "Transparansi aspirasi warga",
+   "Kesesuaian pagu indikatif",
+   "Sinkronisasi kebijakan daerah",
+   "Kelengkapan berita acara"
+  ],
+  "note": "Verifikasi kesesuaian nominal dengan alokasi resmi dinas."
+ },
+ "s4": {
+  "title1": "STRATEGI AKHIR",
+  "title2": "TAHUN ANGGARAN",
+  "pill": "CHECKLIST KADES!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PERENCANAAN",
+   "items": [
+    {
+     "b": "Lakukan",
+     "r": "evaluasi capaian kegiatan lama"
+    },
+    {
+     "b": "Gelar",
+     "r": "musyawarah serap aspirasi"
+    },
+    {
+     "b": "Pastikan",
+     "r": "pagu indikatif terakomodasi"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PENYUSUNAN DOKUMEN",
+   "items": [
+    {
+     "b": "Sinkronkan",
+     "r": "program dengan daerah"
+    },
+    {
+     "b": "Susun",
+     "r": "dokumen akhir rapi"
+    },
+    {
+     "b": "Lengkapi",
+     "r": "berita acara musyawarah"
+    },
+    {
+     "b": "Verifikasi",
+     "r": "nominal pagu resmi"
+    }
+   ]
+  },
+  "banner1": "Rencana kerja matang",
+  "banner2": "Kunci sukses pembangunan desa!"
+ },
+ "s5": {
+  "title": "PANDUAN",
+  "pill": "SIAPKAN SEGERA",
+  "line2": "DOKUMEN RENCANA",
+  "line3": "PEMBANGUNAN DESA",
+  "label": "Siapkan:",
+  "items": [
+   "Data capaian kegiatan berjalan",
+   "Daftar aspirasi warga",
+   "Pagu indikatif resmi",
+   "Dokumen kebijakan daerah",
+   "Draft berita acara"
+  ],
+  "box1": "Pastikan seluruh tahapan sesuai aturan bupati terbaru.",
+  "box2": "Dokumen yang matang adalah kunci pencairan",
+  "accent": "anggaran !"
+ },
+ "gaya": [
+  0,
+  1,
+  1,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "village desk calendar"
+  },
+  {
+   "q": "rural budget document"
+  },
+  {
+   "q": "community room"
+  },
+  {
+   "q": "regional map chart"
+  },
+  {
+   "q": "village archive binder"
+  }
+ ]
+}
