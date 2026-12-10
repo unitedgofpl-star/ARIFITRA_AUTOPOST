@@ -1,8 +1,9 @@
 {
  "agents": {
   "sinta": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "done",
+   "text": "Menunggu persetujuan",
+   "at": "2026-12-11T05:05+09:00"
   },
   "bagas": {
    "state": "done",
@@ -21,8 +22,8 @@
   },
   "ratna": {
    "state": "done",
-   "text": "Naskah siap",
-   "at": "2026-12-11T05:04+09:00"
+   "text": "Menunggu persetujuan",
+   "at": "2026-12-11T05:05+09:00"
   },
   "dewi": {
    "state": "done",
@@ -30,29 +31,29 @@
    "at": "2026-12-11T05:04+09:00"
   },
   "yoga": {
-   "state": "on",
-   "text": "Menulis caption",
-   "at": "2026-12-11T05:04+09:00"
+   "state": "done",
+   "text": "Caption siap",
+   "at": "2026-12-11T05:05+09:00"
   },
   "laras": {
-   "state": "on",
-   "text": "Menulis caption",
-   "at": "2026-12-11T05:04+09:00"
+   "state": "done",
+   "text": "Caption siap",
+   "at": "2026-12-11T05:05+09:00"
   },
   "fajar": {
-   "state": "on",
-   "text": "Menulis caption",
-   "at": "2026-12-11T05:04+09:00"
+   "state": "done",
+   "text": "Caption siap",
+   "at": "2026-12-11T05:05+09:00"
   },
   "maya": {
-   "state": "on",
-   "text": "Menulis caption",
-   "at": "2026-12-11T05:04+09:00"
+   "state": "done",
+   "text": "Caption siap",
+   "at": "2026-12-11T05:05+09:00"
   },
   "hendra": {
-   "state": "on",
-   "text": "Menulis caption",
-   "at": "2026-12-11T05:04+09:00"
+   "state": "done",
+   "text": "Caption siap",
+   "at": "2026-12-11T05:05+09:00"
   },
   "putri": {
    "state": "idle",
@@ -64,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "11/12 05:05",
+   "text": "Draf 1211-0504 siap: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun"
+  },
   {
    "at": "11/12 05:04",
    "text": "Produksi 1211-0504 dimulai"
@@ -179,13 +184,9 @@
   {
    "at": "10/12 05:03",
    "text": "Disetujui: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI → 10/12 11:00 WIT"
-  },
-  {
-   "at": "10/12 05:02",
-   "text": "Draf 1210-0502 siap: Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI"
   }
  ],
- "updated": "2026-12-11T05:04:57+09:00",
+ "updated": "2026-12-11T05:05:03+09:00",
  "queue": [
   {
    "folder": "2026-12-08_0800_penandatanganan-atas-nama-dan-untuk-beli",
@@ -343,6 +344,11 @@
    "id": "1203-2153",
    "topic": "Strategi Menyusun Target Kinerja SKP Jabatan Fungsional agar Tepat Sasaran dan Mudah Dievaluasi",
    "at": "2026-12-03T21:54+09:00"
+  },
+  {
+   "id": "1211-0504",
+   "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
+   "at": "2026-12-11T05:05+09:00"
   }
  ],
  "last_reply": "Hendra: Pekerjaan menumpuk tapi ingin tetap santai di akhir pekan? Yuk, permudah tugas kantor dan desa/kampung minggu ini. \n\nGunakan Generator Naskah Dinas dari ASN Go Digital untuk buat surat resmi, nota dinas, atau laporan tanpa ribet format. Cocok untuk ASN daerah dan perangkat desa/kampung yang ingin kerja lebih cepat.\n\nMau coba sekarang? Cek link di bio Instagram @arifitra_muhammad atau langsung chat WhatsApp kami di 081389491337 untuk aktivasi produknya.",
@@ -389,10 +395,10 @@
      },
      {
       "jam": "21:30",
-      "topik": "",
-      "status": "kosong",
+      "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
+      "status": "draf",
       "folder": "",
-      "id": ""
+      "id": "1211-0504"
      }
     ]
    },
