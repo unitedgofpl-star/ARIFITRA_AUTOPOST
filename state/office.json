@@ -5,24 +5,22 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "on",
+   "text": "Meriset topik",
    "at": "2026-12-12T05:03+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "on",
+   "text": "Meriset topik",
    "at": "2026-12-12T05:03+09:00"
   },
   "rizky": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-12T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "ratna": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-12T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "dewi": {
    "state": "idle",
@@ -58,6 +56,10 @@
   }
  },
  "log": [
+  {
+   "at": "12/12 05:03",
+   "text": "Produksi 1212-0503 dimulai"
+  },
   {
    "at": "12/12 05:03",
    "text": "Produksi 1212-0503 dimulai"
@@ -173,13 +175,9 @@
   {
    "at": "10/12 05:05",
    "text": "Disetujui: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun → 10/12 21:30 WIT"
-  },
-  {
-   "at": "10/12 05:05",
-   "text": "Draf 1210-0505 siap: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun"
   }
  ],
- "updated": "2026-12-12T05:03:16+09:00",
+ "updated": "2026-12-12T05:03:22+09:00",
  "queue": [
   {
    "folder": "2026-12-08_1930_transparansi-pengelolaan-bumkam-untuk-ke",
