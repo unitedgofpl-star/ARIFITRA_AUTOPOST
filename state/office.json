@@ -1,59 +1,50 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "Terjadwal 12/12 11:00",
-   "at": "2026-12-12T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-12-12T05:02+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-12-12T05:03+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
-   "at": "2026-12-12T05:02+09:00"
+   "state": "on",
+   "text": "Meriset topik",
+   "at": "2026-12-12T05:03+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
-   "at": "2026-12-12T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
-   "at": "2026-12-12T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
-   "at": "2026-12-12T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-12T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-12T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-12T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-12T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
-   "at": "2026-12-12T05:03+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "putri": {
    "state": "idle",
@@ -65,6 +56,10 @@
   }
  },
  "log": [
+  {
+   "at": "12/12 05:03",
+   "text": "Produksi 1212-0503 dimulai"
+  },
   {
    "at": "12/12 05:03",
    "text": "Disetujui: Mitos vs Fakta Hak Cuti dan Evaluasi Kontrak PPPK → 12/12 11:00 WIT"
@@ -180,13 +175,9 @@
   {
    "at": "10/12 05:05",
    "text": "Produksi 1210-0505 dimulai"
-  },
-  {
-   "at": "10/12 05:05",
-   "text": "Disetujui: Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas → 10/12 19:30 WIT"
   }
  ],
- "updated": "2026-12-12T05:03:01+09:00",
+ "updated": "2026-12-12T05:03:04+09:00",
  "queue": [
   {
    "folder": "2026-12-08_1930_transparansi-pengelolaan-bumkam-untuk-ke",
