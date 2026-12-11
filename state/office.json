@@ -15,38 +15,44 @@
    "at": "2026-12-12T05:02+09:00"
   },
   "rizky": {
-   "state": "on",
-   "text": "Menulis naskah",
+   "state": "done",
+   "text": "Naskah siap",
    "at": "2026-12-12T05:02+09:00"
   },
   "ratna": {
-   "state": "on",
-   "text": "Menulis naskah",
+   "state": "done",
+   "text": "Naskah siap",
    "at": "2026-12-12T05:02+09:00"
   },
   "dewi": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "done",
+   "text": "Desain siap",
+   "at": "2026-12-12T05:02+09:00"
   },
   "yoga": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-12T05:02+09:00"
   },
   "laras": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-12T05:02+09:00"
   },
   "fajar": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-12T05:02+09:00"
   },
   "maya": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-12T05:02+09:00"
   },
   "hendra": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis caption",
+   "at": "2026-12-12T05:02+09:00"
   },
   "putri": {
    "state": "idle",
@@ -179,7 +185,7 @@
    "text": "Produksi 1210-0503 dimulai"
   }
  ],
- "updated": "2026-12-12T05:02:08+09:00",
+ "updated": "2026-12-12T05:02:25+09:00",
  "queue": [
   {
    "folder": "2026-12-08_1100_strategi-penyusunan-rencana-kerja-pemeri",
