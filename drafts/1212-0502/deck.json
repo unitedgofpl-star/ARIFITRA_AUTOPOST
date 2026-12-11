@@ -1,0 +1,135 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office worker desk",
+  "employee file folder",
+  "human resources desk",
+  "performance report chart",
+  "contract document sign"
+ ],
+ "cover": {
+  "title": "PPPK",
+  "badge": "WAJIB PAHAM!",
+  "red": "MITOS DAN FAKTA",
+  "navy": "CUTI DAN KONTRAK KERJA !",
+  "sub": "Mari luruskan kesalahpahaman umum seputar hak cuti dan evaluasi kinerja pegawai."
+ },
+ "s2": {
+  "title": "PENTING:",
+  "pill": "HAK DAN KINERJA",
+  "pill2": "ATURAN KEPEGAWAIAN TERBARU",
+  "lead": "Berikut adalah pelurusan atas kesalahpahaman seputar status pegawai kontrak.",
+  "label": "Di antaranya:",
+  "items": [
+   "Mitos bahwa **PPPK tidak memiliki** hak cuti tahunan.",
+   "Fakta bahwa **pegawai berhak** atas cuti sesuai aturan.",
+   "Mitos bahwa **evaluasi kerja** dilakukan secara subjektif.",
+   "Fakta bahwa **penilaian kinerja** berdasarkan target SKP.",
+   "Mitos bahwa **kontrak kerja** diperpanjang otomatis."
+  ],
+  "note": "Pastikan merujuk pada regulasi manajemen kepegawaian yang berlaku."
+ },
+ "s3": {
+  "title": "PRINSIP UTAMA:",
+  "line2": "EVALUASI DAN KINERJA",
+  "line3": "PEGAWAI KONTRAK",
+  "lead": "Pahami mekanisme pengelolaan dan hak pegawai instansi pemerintah.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Hak cuti tahunan dan sakit",
+   "Cuti melahirkan pegawai",
+   "Standar pencapaian SKP",
+   "Kebutuhan formasi instansi",
+   "Ketersediaan anggaran kerja"
+  ],
+  "note": "Evaluasi berkala menjamin kepastian status kepegawaian daerah."
+ },
+ "s4": {
+  "title1": "HAK DAN CUTI",
+  "title2": "EVALUASI KERJA",
+  "pill": "PAHAMI ATURANNYA !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "SITUASI CUTI",
+   "items": [
+    {
+     "b": "Ajukan",
+     "r": "sesuai jenis cuti resmi"
+    },
+    {
+     "b": "Gunakan",
+     "r": "hak cuti dengan tertib"
+    },
+    {
+     "b": "Patuhi",
+     "r": "ketentuan instansi daerah"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PROSES EVALUASI",
+   "items": [
+    {
+     "b": "Capai",
+     "r": "target sasaran kinerja"
+    },
+    {
+     "b": "Penuhi",
+     "r": "standar perjanjian kerja"
+    },
+    {
+     "b": "Ikuti",
+     "r": "penilaian berkala tahunan"
+    },
+    {
+     "b": "Perbarui",
+     "r": "kontrak sesuai aturan"
+    }
+   ]
+  },
+  "banner1": "CEK KETENTUAN KEPEGAWAIAN",
+  "banner2": "PAHAMI HAK DAN KEWAJIBAN !"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "FINAL EVALUASI",
+  "line2": "STATUS PEGAWAI",
+  "line3": "KONTRAK KERJA DAERAH",
+  "label": "Siapkan:",
+  "items": [
+   "Dokumen SKP tahunan",
+   "Catatan kehadiran kerja",
+   "Surat pengajuan cuti",
+   "Persetujuan pimpinan",
+   "Laporan kinerja instansi"
+  ],
+  "box1": "Pastikan merujuk pada peraturan kepegawaian resmi daerah.",
+  "box2": "Pahami selalu aturan dan mekanisme kerja untuk kepastian",
+  "accent": "karier!"
+ },
+ "gaya": [
+  1,
+  0,
+  1,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office worker desk"
+  },
+  {
+   "q": "employee file folder"
+  },
+  {
+   "q": "human resources desk"
+  },
+  {
+   "q": "performance report chart"
+  },
+  {
+   "q": "contract document sign"
+  }
+ ]
+}
