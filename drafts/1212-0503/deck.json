@@ -1,0 +1,135 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office desk calendar timer",
+  "employee reviewing document files",
+  "laptop computer screen table",
+  "stacked report papers desk",
+  "digital tablet checklist app"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "JELANG TUTUP TAHUN",
+  "red": "SKP DAN KINERJA",
+  "navy": "JANGAN DIKEBUT DI AKHIR !",
+  "sub": "Pengelolaan Sasaran Kinerja Pegawai harus terarah setiap bulan untuk menghindari masalah administrasi."
+ },
+ "s2": {
+  "title": "FAKTOR:",
+  "pill": "EVALUASI TAHUNAN",
+  "pill2": "PENGELOLAAN KINERJA ASN",
+  "lead": "Catat poin penting pengelolaan kinerja pegawai menjelang batas akhir pelaporan.",
+  "label": "Di antaranya:",
+  "items": [
+   "Susun dan kumpulkan **bukti dukung** secara berkala.",
+   "Lakukan pemantauan **secara bertahap** setiap bulan.",
+   "Fokus pada **capaian nyata** bukan tumpukan kertas.",
+   "Ukur kualitas dan **perilaku kerja** sesuai standar.",
+   "Pastikan dokumen **selaras target** organisasi."
+  ],
+  "note": "Hindari penyusunan dokumen secara mendadak.",
+  "s3": {
+   "title": "FOKUS KINERJA",
+   "line2": "PENGELOLAAN SASARAN",
+   "line3": "PEGAWAI DAERAH",
+   "lead": "Perhatikan aspek krusial dalam menyusun laporan kinerja agar sesuai ketentuan.",
+   "label": "Fokus pembahasan:",
+   "items": [
+    "Validasi bukti dukung kinerja",
+    "Kepatuhan batas waktu pelaporan",
+    "Kesesuaian target organisasi",
+    "Pemanfaatan sistem digital",
+    "Evaluasi perilaku kerja"
+   ],
+   "note": "Ketelitian dalam penyusunan dokumen sangat menentukan hasil akhir."
+  },
+  "s4": {
+   "title1": "CARA LAMA",
+   "title2": "CARA BARU",
+   "pill": "STRATEGI TEPAT !",
+   "left": {
+    "head1": "DALAM",
+    "head2": "MASA LALU",
+    "items": [
+     {
+      "b": "Mengebut",
+      "r": "pengumpulan dokumen mendadak"
+     },
+     {
+      "b": "Mengandalkan",
+      "r": "tumpukan kertas administratif"
+     },
+     {
+      "b": "Mengabaikan",
+      "r": "pencatatan progres bulanan"
+     }
+    ]
+   },
+   "right": {
+    "head1": "DALAM",
+    "head2": "SISTEM MODERN",
+    "items": [
+     {
+      "b": "Mengunggah",
+      "r": "bukti bertahap tiap bulan"
+     },
+     {
+      "b": "Mengukur",
+      "r": "dampak nyata kegiatan"
+     },
+     {
+      "b": "Memanfaatkan",
+      "r": "teknologi digital kerja"
+     },
+     {
+      "b": "Memastikan",
+      "r": "selaras target instansi"
+     }
+    ]
+   },
+   "banner1": "TINGGALKAN CARA REAKTIF",
+   "banner2": "TERAPKAN SISTEM BERBASIS BUKTI !"
+  },
+  "s5": {
+   "title": "PENUTUP",
+   "pill": "LANGKAH LANJUT",
+   "line2": "FINALISASI LAPORAN",
+   "line3": "KINERJA PEGAWAI DAERAH",
+   "label": "Siapkan:",
+   "items": [
+    "Dokumen bukti dukung sah",
+    "Rekapitulasi kegiatan bulanan",
+    "Akses aplikasi sistem kerja",
+    "Koordinasi dengan atasan",
+    "Catatan target organisasi"
+   ],
+   "box1": "Pastikan seluruh dokumen laporan kinerja telah lengkap",
+   "box2": "Periksa kembali batas waktu pengumpulan laporan kinerja",
+   "accent": "SEKARANG !"
+  }
+ },
+ "gaya": [
+  2,
+  1,
+  1,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "office desk calendar timer"
+  },
+  {
+   "q": "employee reviewing document files"
+  },
+  {
+   "q": "laptop computer screen table"
+  },
+  {
+   "q": "stacked report papers desk"
+  },
+  {
+   "q": "digital tablet checklist app"
+  }
+ ]
+}
