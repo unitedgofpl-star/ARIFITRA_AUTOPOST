@@ -1,0 +1,135 @@
+{
+ "pilar": "naskah",
+ "foto": [
+  "official letter stack desk pen",
+  "signing document office desk",
+  "stamp document ink pad",
+  "filing cabinet folder drawer",
+  "computer desk office paper"
+ ],
+ "cover": {
+  "title": "ADMINISTRASI",
+  "badge": "JANGAN KELIRU",
+  "red": "KESALAHAN PENULISAN SURAT",
+  "navy": "FATAL DALAM PEMERIKSAAN !",
+  "sub": "Pahami aturan penandatanganan atas nama dan untuk beliau agar terhindar dari temuan administrasi."
+ },
+ "s2": {
+  "title": "PRINSIP KUNCI:",
+  "pill": "DELEGASI WEWENANG",
+  "pill2": "TATA NASKAH DINAS",
+  "lead": "Pendelegasian wewenang harus sesuai dengan ketentuan peraturan yang berlaku.",
+  "label": "Di antaranya:",
+  "items": [
+   "Gunakan **atas nama** untuk satu tingkat di bawah.",
+   "Gunakan **untuk beliau** untuk dua tingkat di bawah.",
+   "Pejabat **mandat** tetap bertanggung jawab penuh.",
+   "Kesalahan **urutan** memicu temuan pengawasan.",
+   "Periksa **pedoman** tata naskah wilayah."
+  ],
+  "note": "Ketelitian dalam penandatanganan dokumen menjaga keabsahan hukum."
+ },
+ "s3": {
+  "title": "ATURAN PENULISAN",
+  "line2": "SURAT KANTOR DAN",
+  "line3": "DESA KAMPUNG",
+  "lead": "Setiap instansi pemerintah wajib mematuhi pedoman naskah dinas resmi.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Prinsip dasar pendelegasian",
+   "Ketentuan singkatan atas nama",
+   "Ketentuan singkatan untuk beliau",
+   "Tanggung jawab pejabat mandat",
+   "Kepatuhan arsip administrasi"
+  ],
+  "note": "Kesalahan kecil pada singkatan sering menjadi temuan pemeriksaan."
+ },
+ "s4": {
+  "title1": "ATURAN PENANDATANGANAN",
+  "title2": "YANG BENAR",
+  "pill": "BANDINGKAN !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "ATURAN",
+   "items": [
+    {
+     "b": "Pahami",
+     "r": "ketentuan pelimpahan wewenang."
+    },
+    {
+     "b": "Gunakan",
+     "r": "singkatan sesuai tingkat."
+    },
+    {
+     "b": "Pastikan",
+     "r": "mandat tercatat jelas."
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PRAKTEK KANTOR",
+   "items": [
+    {
+     "b": "Hindari",
+     "r": "penulisan asal-asalan."
+    },
+    {
+     "b": "Periksa",
+     "r": "kembali format surat."
+    },
+    {
+     "b": "Cegah",
+     "r": "temuan administrasi."
+    },
+    {
+     "b": "Patuhi",
+     "r": "pedoman daerah."
+    }
+   ]
+  },
+  "banner1": "KEDISIPLINAN ADMINISTRASI",
+  "banner2": "MENGHINDARI TEMUAN PENGAWASAN !"
+ },
+ "s5": {
+  "title": "PENUTUP",
+  "pill": "LANGKAH LANJUT",
+  "line2": "MARI PERBAIKI",
+  "line3": "KUALITAS ADMINISTRASI",
+  "label": "Siapkan:",
+  "items": [
+   "Pedoman tata naskah terbaru",
+   "Daftar pejabat pelimpahan",
+   "Format surat yang benar",
+   "Ketelitian penulisan",
+   "Konsultasi aturan instansi"
+  ],
+  "box1": "Pastikan naskah dinas kantor Anda sudah sesuai aturan.",
+  "box2": "Gunakan selalu referensi resmi dan tingkatkan kepatuhan",
+  "accent": "ADMINISTRASI !"
+ },
+ "gaya": [
+  1,
+  0,
+  1,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "letter stack desk pen"
+  },
+  {
+   "q": "signing document office desk"
+  },
+  {
+   "q": "stamp document ink pad"
+  },
+  {
+   "q": "filing cabinet folder drawer"
+  },
+  {
+   "q": "computer desk office paper"
+  }
+ ]
+}
