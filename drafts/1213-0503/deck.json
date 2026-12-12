@@ -1,0 +1,135 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village hall desk",
+  "budget plan paper",
+  "community hall stage",
+  "archive document box",
+  "village office desk"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "JANGAN MENUNDA!",
+  "red": "RPLAN AKHIR TAHUN",
+  "navy": "HARUS SEGERA BERES !",
+  "sub": "Panduan taktis merampungkan dokumen perencanaan desa tepat waktu sesuai regulasi."
+ },
+ "s2": {
+  "title": "TAHAPAN:",
+  "pill": "LANGKAH STRATEGIS",
+  "pill2": "PENYUSUNAN RENCANA DESA",
+  "lead": "Selesaikan dokumen perencanaan akhir tahun tanpa hambatan birokrasi.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Evaluasi capaian** program desa/kampung yang belum tuntas",
+   "**Gelar musyawarah** untuk menyerap aspirasi warga secara transparan",
+   "**Sinkronkan program** prioritas dengan kebijakan kabupaten",
+   "**Susun draf dokumen** Rencana Kerja secara rinci dan terarah",
+   "**Sahkan dokumen final** bersama Badan Permusyawaratan"
+  ],
+  "note": "Perhatikan jadwal tahapan sesuai ketentuan daerah."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA:",
+  "line2": "PENGELOLAAN DANA DESA",
+  "line3": "DAN PERENCANAAN",
+  "lead": "Pastikan seluruh tahapan perencanaan memenuhi standar administrasi.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Kesesuaian nomenklatur kegiatan",
+   "Ketepatan waktu pengesahan",
+   "Transparansi anggaran publik",
+   "Keterlibatan warga kampung",
+   "Tertib administrasi arsip"
+  ],
+  "note": "Periksa kembali aturan keuangan terbaru sebelum finalisasi."
+ },
+ "s4": {
+  "title1": "STRATEGI TEPAT",
+  "title2": "WAKTU",
+  "pill": "KUNCI SUKSES !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PENYUSUNAN",
+   "items": [
+    {
+     "b": "Lakukan",
+     "r": "evaluasi program berjalan"
+    },
+    {
+     "b": "Gelar",
+     "r": "musyawarah warga transparan"
+    },
+    {
+     "b": "Susun",
+     "r": "draf perencanaan rinci"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PENGESAHAN",
+   "items": [
+    {
+     "b": "Padukan",
+     "r": "kebijakan kabupaten"
+    },
+    {
+     "b": "Sahkam",
+     "r": "bersama badan perwakilan"
+    },
+    {
+     "b": "Simpan",
+     "r": "arsip administrasi resmi"
+    },
+    {
+     "b": "Patuhi",
+     "r": "tenggat waktu daerah"
+    }
+   ]
+  },
+  "banner1": "Perencanaan matang",
+  "banner2": "Cegah kendala administrasi !"
+ },
+ "s5": {
+  "title": "SEGERA",
+  "pill": "SIAPKAN DOKUMEN",
+  "line2": "AKHIR TAHUN DESA",
+  "line3": "AGAR TEPAT WAKTU",
+  "label": "Siapkan:",
+  "items": [
+   "Data capaian program",
+   "Draf rencana kerja",
+   "Berita acara musyawarah",
+   "Dokumen anggaran",
+   "Catatan arsip"
+  ],
+  "box1": "Gunakan format naskah dinas resmi yang berlaku.",
+  "box2": "Permudah administrasi desa dengan generator otomatis",
+  "accent": "praktis !"
+ },
+ "gaya": [
+  0,
+  1,
+  1,
+  0,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "village hall desk"
+  },
+  {
+   "q": "budget plan paper"
+  },
+  {
+   "q": "community hall stage"
+  },
+  {
+   "q": "archive document box"
+  },
+  {
+   "q": "village office desk"
+  }
+ ]
+}
