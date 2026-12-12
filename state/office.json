@@ -5,22 +5,24 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-13T05:01+09:00"
   },
   "nadia": {
-   "state": "on",
-   "text": "Meriset topik",
+   "state": "done",
+   "text": "Riset selesai",
    "at": "2026-12-13T05:01+09:00"
   },
   "rizky": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-13T05:01+09:00"
   },
   "ratna": {
-   "state": "idle",
-   "text": "Siaga"
+   "state": "on",
+   "text": "Menulis naskah",
+   "at": "2026-12-13T05:01+09:00"
   },
   "dewi": {
    "state": "idle",
@@ -177,7 +179,7 @@
    "text": "Disetujui: Strategi Penyusunan Rencana Kerja Pemerintah Kampung Menjelang Akhir Tahun → 11/12 11:00 WIT"
   }
  ],
- "updated": "2026-12-13T05:01:23+09:00",
+ "updated": "2026-12-13T05:01:27+09:00",
  "queue": [
   {
    "folder": "2026-12-09_0800_strategi-penyusunan-rencana-kerja-pemeri",
