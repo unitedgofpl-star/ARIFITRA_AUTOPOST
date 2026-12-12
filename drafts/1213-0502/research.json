@@ -1,0 +1,19 @@
+{
+ "pilar": "ai",
+ "topik": "Cara Cepat Menyusun Kerangka Acuan Kerja (KAK) Kegiatan Desa Menggunakan AI",
+ "sudut": "Efisiensi penyusunan dokumen perencanaan desa/kampung menggunakan kecerdasan buatan tanpa mengurangi substansi aturan yang berlaku",
+ "hook": "Beban laporan akhir tahun dan perencanaan kegiatan desa/kampung menumpuk? Mari manfaatkan AI untuk menyusun draf Kerangka Acuan Kerja lebih cepat.",
+ "poin": [
+  "Tentukan tujuan kegiatan desa/kampung secara spesifik sebelum mulai menyusun draf.",
+  "Gunakan formula prompt yang jelas dengan memasukkan latar belakang, maksud dan tujuan, serta sasaran kegiatan.",
+  "Minta AI untuk membuat kerangka penulisan mulai dari pendahuluan, pelaksanaan, hingga jadwal kegiatan.",
+  "Selalu tinjau ulang hasil dari AI dan sesuaikan dengan regulasi keuangan desa/kampung yang berlaku.",
+  "Periksa kembali kesesuaian istilah teknis pemerintahan agar dokumen tetap profesional dan sesuai standar.",
+  "Simpan template prompt yang berhasil agar bisa digunakan kembali untuk program kegiatan berikutnya."
+ ],
+ "harus_dicek": [
+  "Kesesuaian format KAK dengan pedoman tata naskah dinas instansi daerah setempat",
+  "Validitas peraturan terkait pengelolaan keuangan desa/kampung yang menjadi acuan kegiatan"
+ ],
+ "alasan": "Topik ini sangat praktis dan menjawab kebutuhan nyata perangkat desa/kampung serta pendamping desa dalam mempercepat pekerjaan administratif, sehingga konten berpotensi tinggi untuk disimpan dan dibagikan."
+}
