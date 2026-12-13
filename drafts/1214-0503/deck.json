@@ -1,0 +1,135 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village shop ledger money",
+  "accounting book pen calculator",
+  "community board paper announcement",
+  "local market product balance",
+  "village store financial report"
+ ],
+ "cover": {
+  "title": "BUMDES",
+  "badge": "JANGAN ABAIKAN!",
+  "red": "PENGELOLAAN BUMKAM",
+  "navy": "HARUS TRANSPARAN !",
+  "sub": "Langkah praktis mewujudkan tata kelola yang transparan dan akuntabel untuk pendapatan kampung."
+ },
+ "s2": {
+  "title": "LANGKAH KUNCI:",
+  "pill": "PRINSIP DASAR",
+  "pill2": "TATA KELOLA BUMKAM",
+  "lead": "Penerapan prinsip keterbukaan dimulai dari dasar hukum dan musyawarah.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Landasan hukum** sesuai regulasi dan musyawarah warga",
+   "**Pencatatan keuangan** terpisah dari kekayaan kampung",
+   "**Publisitas laporan** laba rugi lewat papan pengumuman",
+   "**Evaluasi berkala** melibatkan pengurus dan warga",
+   "**Pemanfaatan teknologi** sederhana untuk pelaporan"
+  ],
+  "note": "Transparansi adalah fondasi utama kepercayaan masyarakat."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "PENGELOLAAN KEUANGAN",
+  "line3": "DAN UNIT USAHA",
+  "lead": "Pastikan setiap alur dana dan aset tercatat dengan benar.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Legalitas badan usaha",
+   "Pemisahan aset kampung",
+   "Arus kas harian",
+   "Laporan rugi laba",
+   "Pajak dan retribusi"
+  ],
+  "note": "Konsultasikan format pelaporan untuk memudahkan penyusunan pertanggungjawaban."
+ },
+ "s4": {
+  "title1": "STRATEGI PENGELOLAAN",
+  "title2": "BUMDES TEPAT",
+  "pill": "PILIH LANGKAHNYA !",
+  "left": {
+   "head1": "YANG",
+   "head2": "DIANJURKAN",
+   "items": [
+    {
+     "b": "Lakukan",
+     "r": "pencatatan terpisah aset usaha"
+    },
+    {
+     "b": "Publisitas",
+     "r": "laporan keuangan terbuka"
+    },
+    {
+     "b": "Libatkan",
+     "r": "masyarakat dalam evaluasi"
+    }
+   ]
+  },
+  "right": {
+   "head1": "YANG",
+   "head2": "DIHINDARI",
+   "items": [
+    {
+     "b": "Campurkan",
+     "r": "dana pribadi dan kas usaha"
+    },
+    {
+     "b": "Tutup",
+     "r": "informasi laporan rugi laba"
+    },
+    {
+     "b": "Abaikan",
+     "r": "musyawarah warga kampung"
+    },
+    {
+     "b": "Tunda",
+     "r": "penyetoran hasil usaha"
+    }
+   ]
+  },
+  "banner1": "AKUNTABILITAS TINGKATKAN",
+  "banner2": "KEMANDIRIAN EKONOMI KAMPUNG !"
+ },
+ "s5": {
+  "title": "PENUTUP",
+  "pill": "MARI BERBENAH",
+  "line2": "WUJUDKAN BUMDES",
+  "line3": "MAJU DAN MANDIRI",
+  "label": "Siapkan:",
+  "items": [
+   "Dokumen pendirian resmi",
+   "Buku kas dan catatan aset",
+   "Papan transparansi laporan",
+   "Jadwal musyawarah warga",
+   "Format pelaporan sederhana"
+  ],
+  "box1": "Kelola keuangan usaha kampung dengan transparan.",
+  "box2": "Bangun kepercayaan warga demi kemajuan",
+  "accent": "bersama!"
+ },
+ "gaya": [
+  1,
+  0,
+  1,
+  0,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "village shop ledger money"
+  },
+  {
+   "q": "accounting book pen calculator"
+  },
+  {
+   "q": "community board paper announcement"
+  },
+  {
+   "q": "local market product balance"
+  },
+  {
+   "q": "village store financial report"
+  }
+ ]
+}
