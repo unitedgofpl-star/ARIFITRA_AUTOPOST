@@ -5,24 +5,22 @@
    "text": "Siaga"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "on",
+   "text": "Meriset topik",
    "at": "2026-12-14T05:02+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "on",
+   "text": "Meriset topik",
    "at": "2026-12-14T05:02+09:00"
   },
   "rizky": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-14T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "ratna": {
-   "state": "on",
-   "text": "Menulis naskah",
-   "at": "2026-12-14T05:02+09:00"
+   "state": "idle",
+   "text": "Siaga"
   },
   "dewi": {
    "state": "idle",
@@ -58,6 +56,10 @@
   }
  },
  "log": [
+  {
+   "at": "14/12 05:02",
+   "text": "Produksi 1214-0502 dimulai"
+  },
   {
    "at": "14/12 05:02",
    "text": "Produksi 1214-0502 dimulai"
@@ -173,13 +175,9 @@
   {
    "at": "12/12 05:04",
    "text": "Produksi 1212-0504 dimulai"
-  },
-  {
-   "at": "12/12 05:03",
-   "text": "Disetujui: Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun → 12/12 19:30 WIT"
   }
  ],
- "updated": "2026-12-14T05:02:15+09:00",
+ "updated": "2026-12-14T05:02:24+09:00",
  "queue": [
   {
    "folder": "2026-12-10_1330_transparansi-pengelolaan-bumkam-untuk-ke",
