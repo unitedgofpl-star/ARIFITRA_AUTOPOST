@@ -1,0 +1,131 @@
+{
+ "pilar": "ai",
+ "foto": [
+  "laptop desk typing screen",
+  "numbered list notebook pen",
+  "document review magnifying glass",
+  "structured planning whiteboard",
+  "modern office workspace"
+ ],
+ "cover": {
+  "title": "KADES",
+  "badge": "WAJIB PAHAM!",
+  "red": "CARA CEPAT SUSUN KAK DESA",
+  "navy": "DENGAN BANTUAN TEKNOLOGI AI",
+  "sub": "Gunakan kecerdasan buatan sebagai asisten penyusunan perencanaan kegiatan desa/kampung."
+ },
+ "s2": {
+  "title": "LANGKAH PENYUSUNAN:",
+  "pill": "PANDUAN PRAKTIS",
+  "pill2": "STRATEGI PEMBUATAN DOKUMEN",
+  "lead": "Ikuti langkah sistematis untuk menyusun Kerangka Acuan Kerja secara efisien.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Pahami komponen** esensial dalam Kerangka Acuan Kerja",
+   "**Siapkan prompt** spesifik dengan peran ahli perencanaan",
+   "**Masukkan detail** kegiatan beserta pagu anggaran sasaran",
+   "**Minta AI** membuat draf awal struktur dokumen resmi",
+   "**Lakukan penyuntingan** menyeluruh sesuai regulasi desa"
+  ],
+  "note": "Pastikan hasil draf sesuai dengan kondisi riil di lapangan."
+ },
+ "s3": {
+  "title": "PRINSIP UTAMA:",
+  "line2": "EFISIENSI DAN KETEPATAN",
+  "line3": "PERENCANAAN PEMBANGUNAN",
+  "lead": "Fokuskan penyusunan dokumen pada kualitas substansi dan kepatuhan aturan.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Komponen esensial KAK",
+   "Penyusunan prompt spesifik",
+   "Pemasukan detail anggaran",
+   "Pembuatan draf awal AI",
+   "Penyuntingan dan tinjauan"
+  ],
+  "note": "Periksa kembali kesesuaian format dengan standar daerah setempat."
+ },
+ "s4": {
+  "title1": "METODE LAMA",
+  "title2": "METODE TERBARU",
+  "pill": "BANDINGKAN PROSESNYA!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PROSES MANUAL",
+   "items": [
+    {
+     "b": "Menulis",
+     "r": "memakan waktu lama"
+    },
+    {
+     "b": "Menyusun",
+     "r": "sering merasa bingung"
+    },
+    {
+     "b": "Membuat",
+     "r": "struktur dari awal"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PENGGUNAAN AI",
+   "items": [
+    {
+     "b": "Meminta",
+     "r": "draf awal instan"
+    },
+    {
+     "b": "Menggunakan",
+     "r": "prompt terstruktur"
+    },
+    {
+     "b": "Menyunting",
+     "r": "hasil dengan cepat"
+    }
+   ]
+  },
+  "banner1": "OPTIMALKAN WAKTU PERENCANAAN",
+  "banner2": "TINGKATKAN KUALITAS DOKUMEN DESA!"
+ },
+ "s5": {
+  "title": "PANDUAN",
+  "pill": "CHECKLIST AKHIR",
+  "line2": "SIAPKAN DOKUMEN ANDA",
+  "line3": "SEBELUM DISAHKAN RESMI",
+  "label": "Siapkan:",
+  "items": [
+   "Komponen lengkap KAK",
+   "Prompt AI yang spesifik",
+   "Detail pagu anggaran",
+   "Draf awal dokumen",
+   "Catatan hasil penyuntingan"
+  ],
+  "box1": "Pastikan seluruh substansi telah sesuai regulasi.",
+  "box2": "Periksa kembali dokumen kegiatan desa/kampung agar",
+  "accent": "SEMPURNA!"
+ },
+ "gaya": [
+  1,
+  0,
+  0,
+  0,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "laptop desk typing screen"
+  },
+  {
+   "q": "numbered list notebook pen"
+  },
+  {
+   "q": "document review magnifying glass"
+  },
+  {
+   "q": "structured planning whiteboard"
+  },
+  {
+   "q": "modern office workspace"
+  }
+ ]
+}
