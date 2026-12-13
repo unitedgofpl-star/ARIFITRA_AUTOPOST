@@ -1,0 +1,139 @@
+{
+ "pilar": "naskah",
+ "foto": [
+  "signing official letter",
+  "stamp document folder",
+  "filing cabinet drawer",
+  "desk pen paper",
+  "rubber stamp ink"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "WAJIB PAHAM!",
+  "red": "KELIRU TANDA TANGAN",
+  "navy": "SURAT DINAS TIDAK SAH!",
+  "sub": "Pelajari aturan penandatanganan atas nama dan untuk beliu agar terhindar dari temuan administrasi."
+ },
+ "s2": {
+  "title": "ATURAN SURAT:",
+  "pill": "PEDOMAN ADMINISTRASI",
+  "pill2": "PENGGUNAAN SINGKATAN RESMI",
+  "lead": "Kesalahan penulisan kode penandatanganan sering menjadi temuan pemeriksaan.",
+  "label": "Di antaranya:",
+  "items": [
+   "Pahami definisi **atas nama**",
+   "Pahami fungsi **untuk beliu**",
+   "Hindari **penggabungan** salah",
+   "Sesuaikan **format** jabatan",
+   "Gunakan **panduan** resmi"
+  ],
+  "note": "Pastikan administrasi perkantoran sesuai ketentuan yang berlaku."
+ },
+ "s3": {
+  "title": "PRINSIP DASAR",
+  "line2": "TATA NASKAH",
+  "line3": "YANG BENAR",
+  "lead": "Ketepatan penandatanganan mencerminkan tertib administrasi instansi.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Pelimpahan wewenang",
+   "Hierarki penandatangan",
+   "Format penulisan NIP",
+   "Stempel instansi resmi",
+   "Pemeriksaan berkala"
+  ],
+  "note": "Tertib administrasi menyelamatkan instansi dari kesalahan fatal."
+ },
+ "s4": {
+  "title1": "PRAKTIK SALAH",
+  "title2": "PRAKTIK BENAR",
+  "pill": "PATUHI ATURAN !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "KANTOR",
+   "items": [
+    {
+     "b": "Gabung",
+     "r": "penulisan singkatan keliru"
+    },
+    {
+     "b": "Salah",
+     "r": "penempatan nama pejabat"
+    },
+    {
+     "b": "Abaikan",
+     "r": "hierarki wewenang"
+    },
+    {
+     "b": "Lupa",
+     "r": "pemeriksaan berkala"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PEMERINTAHAN",
+   "items": [
+    {
+     "b": "Gunakan",
+     "r": "singkatan sesuai aturan"
+    },
+    {
+     "b": "Tulis",
+     "r": "nama pejabat tepat"
+    },
+    {
+     "b": "Patuhi",
+     "r": "hierarki pelimpahan"
+    },
+    {
+     "b": "Periksa",
+     "r": "format naskah dinas"
+    }
+   ]
+  },
+  "banner1": "Tertib administrasi perkantoran",
+  "banner2": "Wujudkan tata naskah sah !"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "DAFTAR CEK",
+  "line2": "ADMINISTRASI",
+  "line3": "YANG WAJIB DITELITI",
+  "label": "Siapkan:",
+  "items": [
+   "Peraturan kepala daerah",
+   "Buku pedoman naskah",
+   "Format surat resmi",
+   "Draf tanda tangan",
+   "Arsip surat keluar"
+  ],
+  "box1": "Konsultasikan aturan tata naskah dinas dengan",
+  "box2": "unit pengelola kepegawaian atau bagian hukum di",
+  "accent": "instansi Anda!"
+ },
+ "gaya": [
+  0,
+  0,
+  1,
+  0,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "signing letter"
+  },
+  {
+   "q": "stamp document folder"
+  },
+  {
+   "q": "filing cabinet drawer"
+  },
+  {
+   "q": "desk pen paper"
+  },
+  {
+   "q": "rubber stamp ink"
+  }
+ ]
+}
