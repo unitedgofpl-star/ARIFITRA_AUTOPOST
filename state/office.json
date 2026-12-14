@@ -1,58 +1,58 @@
 {
  "agents": {
   "sinta": {
-   "state": "done",
-   "text": "5 konten terjadwal",
-   "at": "2026-12-14T05:04+09:00"
+   "state": "on",
+   "text": "Menyusun jadwal harian",
+   "at": "2026-12-15T05:01+09:00"
   },
   "bagas": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:03+09:00"
   },
   "nadia": {
-   "state": "done",
-   "text": "Riset selesai",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:03+09:00"
   },
   "rizky": {
-   "state": "done",
-   "text": "Naskah siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:04+09:00"
   },
   "ratna": {
-   "state": "done",
-   "text": "Menunggu persetujuan",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:04+09:00"
   },
   "dewi": {
-   "state": "done",
-   "text": "Desain siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:04+09:00"
   },
   "yoga": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:04+09:00"
   },
   "laras": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:04+09:00"
   },
   "fajar": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:04+09:00"
   },
   "maya": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:04+09:00"
   },
   "hendra": {
-   "state": "done",
-   "text": "Caption siap",
+   "state": "idle",
+   "text": "Siaga",
    "at": "2026-12-14T05:04+09:00"
   },
   "putri": {
@@ -65,6 +65,10 @@
   }
  },
  "log": [
+  {
+   "at": "15/12 05:01",
+   "text": "Autopilot: 6 slot untuk 15/12"
+  },
   {
    "at": "14/12 05:04",
    "text": "Autopilot selesai: 5/6 carousel"
@@ -180,13 +184,9 @@
   {
    "at": "13/12 05:02",
    "text": "Disetujui: Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung → 13/12 13:30 WIT"
-  },
-  {
-   "at": "13/12 05:02",
-   "text": "Draf 1213-0502 siap: Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung"
   }
  ],
- "updated": "2026-12-14T05:04:15+09:00",
+ "updated": "2026-12-15T05:01:26+09:00",
  "queue": [
   {
    "folder": "2026-12-11_0800_cara-cepat-menyusun-kerangka-acuan-kerja",
@@ -297,35 +297,35 @@
    "folder": "2026-12-14_0800_penandatanganan-atas-nama-dan-untuk-beli",
    "publish_at": "2026-12-14T08:00:00+09:00",
    "topic": "Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-14_1330_strategi-pengelolaan-kinerja-dan-skp-bag",
    "publish_at": "2026-12-14T13:30:00+09:00",
    "topic": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-14_1630_cara-cepat-menyusun-kerangka-acuan-kerja",
    "publish_at": "2026-12-14T16:30:00+09:00",
    "topic": "Cara Cepat Menyusun Kerangka Acuan Kerja KAK Kegiatan Desa Menggunakan AI",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-14_1930_transparansi-pengelolaan-bumkam-untuk-ke",
    "publish_at": "2026-12-14T19:30:00+09:00",
    "topic": "Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   },
   {
    "folder": "2026-12-14_2130_mitos-vs-fakta-hak-cuti-dan-evaluasi-kon",
    "publish_at": "2026-12-14T21:30:00+09:00",
    "topic": "Mitos vs Fakta Hak Cuti dan Evaluasi Kontrak PPPK",
-   "status": "terjadwal",
+   "status": "gagal sebagian",
    "done": []
   }
  ],
@@ -350,14 +350,14 @@
  "jadwal": {
   "hari": [
    {
-    "tanggal": "2026-12-14",
-    "label": "Senin, 14 Desember 2026",
+    "tanggal": "2026-12-15",
+    "label": "Selasa, 15 Desember 2026",
     "items": [
      {
       "jam": "08:00",
-      "topik": "Penandatanganan Atas Nama dan Untuk Beliau dalam Tata Naskah Dinas",
-      "status": "terjadwal",
-      "folder": "2026-12-14_0800_penandatanganan-atas-nama-dan-untuk-beli",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
@@ -369,37 +369,37 @@
      },
      {
       "jam": "13:30",
-      "topik": "Strategi Pengelolaan Kinerja dan SKP bagi ASN di Instansi Daerah Menjelang Tutup Tahun",
-      "status": "terjadwal",
-      "folder": "2026-12-14_1330_strategi-pengelolaan-kinerja-dan-skp-bag",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "16:30",
-      "topik": "Cara Cepat Menyusun Kerangka Acuan Kerja KAK Kegiatan Desa Menggunakan AI",
-      "status": "terjadwal",
-      "folder": "2026-12-14_1630_cara-cepat-menyusun-kerangka-acuan-kerja",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "19:30",
-      "topik": "Transparansi Pengelolaan BUMKam untuk Kemajuan Desa/Kampung",
-      "status": "terjadwal",
-      "folder": "2026-12-14_1930_transparansi-pengelolaan-bumkam-untuk-ke",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      },
      {
       "jam": "21:30",
-      "topik": "Mitos vs Fakta Hak Cuti dan Evaluasi Kontrak PPPK",
-      "status": "terjadwal",
-      "folder": "2026-12-14_2130_mitos-vs-fakta-hak-cuti-dan-evaluasi-kon",
+      "topik": "",
+      "status": "kosong",
+      "folder": "",
       "id": ""
      }
     ]
    },
    {
-    "tanggal": "2026-12-15",
-    "label": "Selasa, 15 Desember 2026",
+    "tanggal": "2026-12-16",
+    "label": "Rabu, 16 Desember 2026",
     "items": [
      {
       "jam": "08:00",
