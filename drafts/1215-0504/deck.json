@@ -1,0 +1,139 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "accounting ledger pen calculator",
+  "community noticeboard paper",
+  "digital tablet screen",
+  "locked wooden box",
+  "village store shelf"
+ ],
+ "cover": {
+  "title": "BUMKAM",
+  "badge": "WAJIB PAHAM!",
+  "red": "TRANSPARANSI KEUANGAN",
+  "navy": "KUNCI UTAMA KEMAJUAN!",
+  "sub": "Langkah praktis mewujudkan pengelolaan keuangan unit usaha yang akuntabel bagi seluruh warga desa."
+ },
+ "s2": {
+  "title": "PANDUAN:",
+  "pill": "PENGELOLAAN USAHA",
+  "pill2": "TRANSPARANSIPENGELOLAAN",
+  "lead": "Terapkan langkah tertib administrasi untuk menjaga kepercayaan masyarakat.",
+  "label": "Di antaranya:",
+  "items": [
+   "Pastikan **pembukuan transaksi** dicatat tertib setiap bulan.",
+   "Lakukan **musyawarah berkala** untuk menyampaikan laporan.",
+   "Gunakan **pencatatan digital** agar data mudah diakses.",
+   "Pisahkan secara tegas **aset pribadi** dan kekayaan unit.",
+   "Publisitas **ringkasan laba** di papan pengumuman kampung."
+  ],
+  "note": "Kepatuhan pada regulasi menjaga kredibilitas pengurus."
+ },
+ "s3": {
+  "title": "ASPEK PENTING:",
+  "line2": "AKUNTABILITAS",
+  "line3": "DAN PENGAWASAN",
+  "lead": "Fokus utama dalam menjaga kesehatan finansial dan operasional unit usaha.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Pencatatan keuangan tertib",
+   "Musyawarah laporan rutin",
+   "Aplikasi pencatatan digital",
+   "Pemisahan aset jelas",
+   "Publikasi laporan laba"
+  ],
+  "note": "Pastikan selalu merujuk pada ketentuan peraturan yang berlaku."
+ },
+ "s4": {
+  "title1": "PENGELOLAAN TERTIB",
+  "title2": "PENGELOLAAN BURUK",
+  "pill": "PILIH YANG TEPAT!",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PENGELOLAAN",
+   "items": [
+    {
+     "b": "Catat",
+     "r": "transaksi secara teratur"
+    },
+    {
+     "b": "Gunakan",
+     "r": "pencatatan digital"
+    },
+    {
+     "b": "Pisahkan",
+     "r": "aset pribadi dan unit"
+    },
+    {
+     "b": "Umumkan",
+     "r": "laporan laba rugi"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PENGELOLAAN",
+   "items": [
+    {
+     "b": "Abaikan",
+     "r": "pembukuan bulanan"
+    },
+    {
+     "b": "Tunda",
+     "r": "musyawarah laporan"
+    },
+    {
+     "b": "Campurkan",
+     "r": "dana pribadi unit"
+    },
+    {
+     "b": "Tutup",
+     "r": "informasi keuangan"
+    }
+   ]
+  },
+  "banner1": "TRANSPARANSI MENINGKATKAN",
+  "banner2": "KEPERCAYAAN WARGA DESA!"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "CHECKLIST",
+  "line2": "PENGELOLAAN",
+  "line3": "USAHA KAMPUNG",
+  "label": "Siapkan:",
+  "items": [
+   "Buku kas transaksi",
+   "Jadwal musyawarah",
+   "Aplikasi pencatatan",
+   "Papan informasi",
+   "Dokumen aturan"
+  ],
+  "box1": "Patuhi ketentuan pelaporan pertanggungjawaban usaha.",
+  "box2": "Wujudkan pengelolaan yang akuntabel demi kemajuan desa.",
+  "accent": "KEMAJUAN!"
+ },
+ "gaya": [
+  1,
+  0,
+  2,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "accounting ledger pen calculator"
+  },
+  {
+   "q": "community noticeboard paper"
+  },
+  {
+   "q": "digital tablet screen"
+  },
+  {
+   "q": "locked wooden box"
+  },
+  {
+   "q": "village store shelf"
+  }
+ ]
+}
