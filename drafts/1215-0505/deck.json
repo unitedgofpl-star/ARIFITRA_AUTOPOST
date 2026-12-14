@@ -1,0 +1,135 @@
+{
+ "pilar": "naskah",
+ "foto": [
+  "signing official document",
+  "stamped paper archive",
+  "desk rubber stamp",
+  "pen writing signature",
+  "office stationery set"
+ ],
+ "cover": {
+  "title": "ASN DESA",
+  "badge": "WAJIB PAHAM!",
+  "red": "KELIRU TANDA TANGAN A.N.",
+  "navy": "DAN U.B. PADA SURAT!",
+  "sub": "Pahami aturan penandatanganan agar naskah dinas sah secara administratif."
+ },
+ "s2": {
+  "title": "ATURAN:",
+  "pill": "TATA NASKAH DINAS",
+  "pill2": "PRINSIP PENANDATANGANAN",
+  "lead": "Kesalahan penulisan kode wewenang membuat dokumen cacat administrasi.",
+  "label": "Di antaranya:",
+  "items": [
+   "**Atas nama** dipakai pelimpahan wewenang resmi",
+   "**Untuk beliau** tingkat satu bawah pelimpahan",
+   "**Kesesuaian jabatan** menjamin keabsahan produk",
+   "**Format penulisan** harus sesuai pedoman teknis",
+   "**Generator naskah** membantu format cepat tepat"
+  ],
+  "note": "Periksa selalu peraturan kepala daerah yang berlaku."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA:",
+  "line2": "VALIDASI WEWENANG",
+  "line3": "SURAT KANTOR",
+  "lead": "Ketelitian dalam penulisan singkatan menjaga akuntabilitas instansi.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Definisi singkatan a.n.",
+   "Penggunaan singkatan u.b.",
+   "Kesesuaian pejabat penanda",
+   "Format baku tata naskah",
+   "Penyusunan surat cepat"
+  ],
+  "note": "Gunakan pedoman tata naskah dinas kabupaten masing-masing."
+ },
+ "s4": {
+  "title1": "PILIHAN PRAKTIS",
+  "title2": "SOP SURAT DINAS",
+  "pill": "CEGAH SALAH KODE !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "ATURAN",
+   "items": [
+    {
+     "b": "Pahami",
+     "r": "arti singkatan wewenang"
+    },
+    {
+     "b": "Sesuaikan",
+     "r": "jabatan penandatangan"
+    },
+    {
+     "b": "Tulis",
+     "r": "format baku persis"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "ADMINISTRASI",
+   "items": [
+    {
+     "b": "Hindari",
+     "r": "kekeliruan kode surat"
+    },
+    {
+     "b": "Gunakan",
+     "r": "pedoman daerah resmi"
+    },
+    {
+     "b": "Manfaatkan",
+     "r": "alat bantu praktis"
+    },
+    {
+     "b": "Pastikan",
+     "r": "dokumen sah hukum"
+    }
+   ]
+  },
+  "banner1": "JALANKAN TATA NASKAH",
+  "banner2": "SESUAI ATURAN RESMI !"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "CEK MANDIRI",
+  "line2": "DOKUMEN KANTOR",
+  "line3": "PASTIKAN SAH KAH",
+  "label": "Siapkan:",
+  "items": [
+   "Peraturan daerah terbaru",
+   "Buku pedoman instansi",
+   "Draf naskah dinas",
+   "Contoh paraf hierarki",
+   "Alat bantu digital"
+  ],
+  "box1": "Periksa peraturan daerah dan pedoman tata naskah dinas.",
+  "box2": "Buat naskah dinas instansi Anda lebih cepat menggunakan",
+  "accent": "Generator Naskah Dinas!"
+ },
+ "gaya": [
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "signing document"
+  },
+  {
+   "q": "stamped paper archive"
+  },
+  {
+   "q": "desk rubber stamp"
+  },
+  {
+   "q": "pen writing signature"
+  },
+  {
+   "q": "office stationery set"
+  }
+ ]
+}
