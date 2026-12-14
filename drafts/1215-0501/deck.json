@@ -1,0 +1,131 @@
+{
+ "pilar": "desa",
+ "foto": [
+  "village shop accounting book",
+  "small business financial report",
+  "cash money ledger book",
+  "village cooperative market",
+  "rural business growth chart"
+ ],
+ "cover": {
+  "title": "BUMDES",
+  "badge": "WAJIB PAHAM!",
+  "red": "KELOLA KEUANGAN KAMPUNG",
+  "navy": "HARUS TRANSPARAN !",
+  "sub": "Membangun kepercayaan warga dan mendongkrak pendapatan asli desa melalui pelaporan akuntabel."
+ },
+ "s2": {
+  "title": "LANGKAH KUNCI:",
+  "pill": "PRINSIP KEUANGAN",
+  "pill2": "AKUNTABILITAS USAHA KAMPUNG",
+  "lead": "Pengelolaan yang transparan memperkuat kepercayaan warga terhadap unit usaha.",
+  "label": "Di antaranya:",
+  "items": [
+   "1. Susun **laporan keuangan** secara berkala.",
+   "2. Pisahkan **aset pribadi** dan kekayaan usaha.",
+   "3. Lakukan **musyawarah** pertanggungjawaban tahunan.",
+   "4. Manfaatkan **pencatatan** transaksi yang rapi.",
+   "5. Perkuat **pengawasan** partisipatif warga."
+  ],
+  "note": "Pastikan regulasi terbaru dipatuhi demi kelancaran usaha."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "PENGELOLAAN BUMKAM",
+  "line3": "YANG AKUNTABEL",
+  "lead": "Kejelasan laporan keuangan menentukan kelanjutan kerja sama dan permodalan.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Transparansi laba rugi berkala",
+   "Pemisahan aset dan kekayaan",
+   "Musyawarah pelaporan tahunan",
+   "Pencatatan transaksi sederhana",
+   "Pengawasan warga dan lembaga"
+  ],
+  "note": "Kepatuhan pajak dan retribusi menjadi dasar hukum yang wajib dipenuhi pengelola."
+ },
+ "s4": {
+  "title1": "PENGELOLAAN USAHA",
+  "title2": "BUMDES KAMPUNG",
+  "pill": "TINDAKAN TEPAT !",
+  "left": {
+   "head1": "YANG",
+   "head2": "DIHINDARI",
+   "items": [
+    {
+     "b": "Campur",
+     "r": "dana pribadi dan usaha"
+    },
+    {
+     "b": "Tutup",
+     "r": "akses laporan keuangan"
+    },
+    {
+     "b": "Abaikan",
+     "r": "musyawarah tahunan"
+    }
+   ]
+  },
+  "right": {
+   "head1": "YANG",
+   "head2": "HARUS DILAKUKAN",
+   "items": [
+    {
+     "b": "Pisah",
+     "r": "aset secara tegas"
+    },
+    {
+     "b": "Publikasi",
+     "r": "laporan secara terbuka"
+    },
+    {
+     "b": "Libatkan",
+     "r": "warga dalam pengawasan"
+    }
+   ]
+  },
+  "banner1": "JAGA INTEGRITAS PENGELOLA",
+  "banner2": "TINGKATKAN PENDAPATAN DESA !"
+ },
+ "s5": {
+  "title": "CATAT",
+  "pill": "PANDUAN PRAKTIS",
+  "line2": "LAPORAN KEUANGAN",
+  "line3": "BUMKAM BERKELANJUTAN",
+  "label": "Siapkan:",
+  "items": [
+   "Buku kas harian usaha",
+   "Dokumen laporan laba rugi",
+   "Catatan inventaris aset",
+   "Berita acara musyawarah",
+   "Arsip bukti transaksi"
+  ],
+  "box1": "Terapkan prinsip akuntabilitas untuk kemajuan kampung.",
+  "box2": "Wujudkan pengelolaan BUMKam yang transparan dan profesional untuk kesejahteraan",
+  "accent": "masyarakat !"
+ },
+ "gaya": [
+  1,
+  1,
+  2,
+  1,
+  0
+ ],
+ "foto_src": [
+  {
+   "q": "village shop accounting book"
+  },
+  {
+   "q": "small business financial report"
+  },
+  {
+   "q": "cash money ledger book"
+  },
+  {
+   "q": "village cooperative market"
+  },
+  {
+   "q": "rural business growth chart"
+  }
+ ]
+}
