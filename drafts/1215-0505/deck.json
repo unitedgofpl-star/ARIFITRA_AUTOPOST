@@ -1,0 +1,135 @@
+{
+ "pilar": "asn",
+ "foto": [
+  "office desk calendar timer",
+  "employee working desk computer",
+  "document file folder stack",
+  "laptop keyboard typing hands",
+  "business planning notes desk"
+ ],
+ "cover": {
+  "title": "ASN",
+  "badge": "WAKTU TERSISA!",
+  "red": "SKP ANDA BELUM AMAN",
+  "navy": "DARI KESALAHAN INI",
+  "sub": "Waktu penutupan tahun instansi daerah sudah di depan mata. Periksa sekarang."
+ },
+ "s2": {
+  "title": "JANGAN:",
+  "pill": "KESALAHAN UMUM",
+  "pill2": "EVALUASI KINERJA AKHIR TAHUN",
+  "lead": "Hindari kesalahan administrasi yang sering terjadi jelang tutup tahun.",
+  "label": "Di antaranya:",
+  "items": [
+   "Menunda **penginputan bukti** dukung kegiatan",
+   "Mengabaikan **sinkronisasi target** dengan atasan",
+   "Kurang **mendokumentasikan** hasil kerja harian",
+   "Tidak **melakukan dialog** berkala dengan penilai",
+   "Menganggap pengisian **hanya formalitas** semata"
+  ],
+  "note": "Periksa kembali dokumen pendukung sebelum batas waktu pengunggahan."
+ },
+ "s3": {
+  "title": "FOKUS UTAMA",
+  "line2": "PENGELOLAAN KINERJA",
+  "line3": "DAN SKP PEGAWAI",
+  "lead": "Pastikan seluruh tahapan evaluasi kinerja terlaksana dengan benar.",
+  "label": "Fokus pembahasan:",
+  "items": [
+   "Ketepatan waktu unggah dokumen",
+   "Kesesuaian target tahunan",
+   "Validitas bukti dukung",
+   "Konsultasi penilai kinerja",
+   "Kualitas hasil output"
+  ],
+  "note": "Perhatikan ketentuan teknis terbaru dari instansi berwenang."
+ },
+ "s4": {
+  "title1": "STRATEGI AMAN",
+  "title2": "EVALUASI SKP",
+  "pill": "AMBIL TINDAKAN !",
+  "left": {
+   "head1": "DALAM",
+   "head2": "PERSIAPAN",
+   "items": [
+    {
+     "b": "Kumpulkan",
+     "r": "dokumen pendukung kegiatan"
+    },
+    {
+     "b": "Jadwalkan",
+     "r": "konsultasi lebih awal"
+    },
+    {
+     "b": "Periksa",
+     "r": "kesesuaian target kinerja"
+    }
+   ]
+  },
+  "right": {
+   "head1": "DALAM",
+   "head2": "PELAKSANAAN",
+   "items": [
+    {
+     "b": "Unggah",
+     "r": "sebelum batas waktu"
+    },
+    {
+     "b": "Sinkronkan",
+     "r": "capaian dengan atasan"
+    },
+    {
+     "b": "Pastikan",
+     "r": "kualitas output terjaga"
+    },
+    {
+     "b": "Simpan",
+     "r": "arsip penilaian resmi"
+    }
+   ]
+  },
+  "banner1": "KINERJA TEPAT WAKTU",
+  "banner2": "ADMINISTRASI AMAN TANPA KENDALA !"
+ },
+ "s5": {
+  "title": "CATATAN",
+  "pill": "DAFTAR CEK",
+  "line2": "EVALUASI KINERJA",
+  "line3": "PEGAWAI DAERAH",
+  "label": "Siapkan:",
+  "items": [
+   "Batas waktu resmi instansi",
+   "Ketentuan teknis aplikasi",
+   "Daftar bukti dukung",
+   "Catatan hasil kerja",
+   "Jadwal konsultasi"
+  ],
+  "box1": "Kelola kinerja secara tertib untuk hasil terbaik.",
+  "box2": "Pastikan administrasi akhir tahun selesai tepat",
+  "accent": "waktu !"
+ },
+ "gaya": [
+  1,
+  0,
+  0,
+  1,
+  1
+ ],
+ "foto_src": [
+  {
+   "q": "office desk calendar timer"
+  },
+  {
+   "q": "employee working desk computer"
+  },
+  {
+   "q": "document file folder stack"
+  },
+  {
+   "q": "laptop keyboard typing hands"
+  },
+  {
+   "q": "business planning notes desk"
+  }
+ ]
+}
